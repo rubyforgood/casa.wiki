@@ -23,10 +23,11 @@ All database tables will have id, created_at, updated_at, and a change tracking 
 
 
 Some UI mockups based on what we know now (28 March 2020)
+![IMG_20200328_152222](https://user-images.githubusercontent.com/578159/77836178-2f4a4280-7111-11ea-94b0-fd9b531afa47.jpg)
+![overview](https://user-images.githubusercontent.com/578159/77836179-2fe2d900-7111-11ea-9a2b-e261d67b3963.jpg)
+
 ![IMG_20200328_152243](https://user-images.githubusercontent.com/578159/77836169-26f20780-7111-11ea-91d9-f479e09f3496.jpg)
 ![IMG_20200328_152241](https://user-images.githubusercontent.com/578159/77836172-2c4f5200-7111-11ea-8905-9af66b4f3054.jpg)
 ![IMG_20200328_152239](https://user-images.githubusercontent.com/578159/77836173-2d807f00-7111-11ea-9fce-32fab607eb11.jpg)
 ![IMG_20200328_152230](https://user-images.githubusercontent.com/578159/77836175-2e191580-7111-11ea-86ac-cf0ca8c809d2.jpg)
-![IMG_20200328_152222](https://user-images.githubusercontent.com/578159/77836178-2f4a4280-7111-11ea-94b0-fd9b531afa47.jpg)
-![overview](https://user-images.githubusercontent.com/578159/77836179-2fe2d900-7111-11ea-9a2b-e261d67b3963.jpg)
 
