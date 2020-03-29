@@ -11,7 +11,7 @@ All database tables will have id, created_at, updated_at, and a change tracking 
 1. case_assignment: volunteer_user_id, case_id, is_active -  since multiple volunteers can be assigned to the same case in different quarters
 1. case: case#, teen_program_eligible
 1. case_update: user_id, case_id, (since a volunteer can switch cases or have multiple), update_type. (youth, school, social worker, therapeutic agency worker contact, therapist, attorney, bio-parent, foster parent, other family contact, supervisor, court, other), other_type_text
-1. uploaded_import: import_json
+1. uploaded_import: import_json (only saved fields?) maybe don't do this at all, in-memory only
 
 ### Planned primary dependencies (as of 28 March 2020)
 
