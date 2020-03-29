@@ -1,6 +1,6 @@
 Welcome to the casa wiki!
 
-### Planned database structure (as of 18 March 2020)
+### Planned database structure (as of 28 March 2020)
 
 All database tables will have id, created_at, updated_at, and a change tracking table (papertrail gem)
 1. casa: name
