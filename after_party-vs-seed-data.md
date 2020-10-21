@@ -18,9 +18,9 @@ heroku runs the Procfile when deploying. the procfile includes a call to afterpa
 Seed is run:
 `rake db:seed`
 `rake db:seed:replant`
-1. on a developer machine to get a little data so viewing the UI locally makes sense
-1. on QA so there are convenient accounts to log in with for testing features from newly merged code
-1. on staging to produce a whole bunch of data so we can give realistic tours to new users, and also find performance problems
+1. manually on a developer machine to get a little data so viewing the UI locally makes sense
+1. manually on QA so there are convenient accounts to log in with for testing features from newly merged code
+1. manually on staging to produce a whole bunch of data so we can give realistic tours to new users, and also find performance problems
 1. NOT on prod!
 
 Seed is for:
