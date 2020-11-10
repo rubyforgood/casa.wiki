@@ -6,10 +6,12 @@ This was current as of 10 November 2020
 * https://github.com/jmkoni
 * https://github.com/littleforest
 
-**Emeritus leads:**
-* Adam
-* Eric
-
 **r4g admin people**
 * https://github.com/polygee
 * https://github.com/seanmarcia
+
+**Emeritus leads:**
+* Adam
+* Eric
+* Ashish
+
