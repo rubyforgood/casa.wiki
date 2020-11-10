@@ -1,4 +1,4 @@
-Afterparty tasks SHOULD run in production. 
+**For CASA**, afterparty tasks SHOULD run in production. 
 Seed should NOT run in production.
 
 afterparty tasks are run:
