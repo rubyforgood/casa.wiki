@@ -6,7 +6,7 @@ This was current as of 10 November 2020
 * https://github.com/jmkoni
 * https://github.com/littleforest
 
-**Emeritus maintainers:**
+**Emeritus leads:**
 * Adam
 * Eric
 
