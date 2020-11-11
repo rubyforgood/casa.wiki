@@ -10,7 +10,7 @@ This was current as of 10 November 2020
 * https://github.com/polygee
 * https://github.com/seanmarcia
 
-**Emeritus leads:**
+**Emeritus:**
 * Adam
 * Eric
 * Ashish
