@@ -9,3 +9,5 @@ For deploying to staging or prod
 1. if the deploy was to prod... manually verify to the extent you feel is reasonable 😅
 1. Post to slack: done deploying to <env>
 1. for a prod deploy: email the stakeholders saying the deploy is done + a list of stuff that changed + screenshots
+
+Case contacts count https://data.heroku.com/dataclips/idfolumrbaubogbmewdoeyahhdtj
