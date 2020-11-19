@@ -6,7 +6,7 @@ Right now, people who sign up to be "team leads" for Ruby for Good events are su
 
 What do we expect maintainers to do?
 1. Currently, only maintainers merge PRs
-1. Currently, only maintainers approve or request changes on and PRs
+1. Currently, only maintainers approve or request changes on PRs
 1. Go thru in-progress issues and touch base with assignees. Unassign after (some amount of) non-responsiveness. TODO- make a guideline just for this...
 1. [backlog grooming] Read thru all the Todo issues and add more details, check it still needs doing, add screenshots
 1. Host weekly “office hours” where contributors can drop in to ask questions, pair program, or just say hi (optional- we don't always have to have office hours, but we like having them)
