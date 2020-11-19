@@ -8,7 +8,7 @@ What do we expect maintainers to do?
 1. Currently, only maintainers merge PRs
 1. Currently, only maintainers approve or request changes on and PRs
 1. Go thru in-progress issues and touch base with assignees. Unassign after (some amount of) non-responsiveness. TODO- make a guideline just for this...
-1. 
+1. [backlog grooming] Read thru all the Todo issues and add more details, check it still needs doing, add screenshots
 1. 
 1. 
 1. 
