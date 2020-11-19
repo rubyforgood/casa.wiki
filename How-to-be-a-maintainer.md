@@ -15,10 +15,11 @@ What do we expect maintainers to do?
 1. [PM] after prod deploy, move all QA tickets to Done column - can we automate that? With github actions
 1. Deploy to prod (currently every friday) - including sending release announcement email to stakeholders
 1. Someday there will be SLA/SRE/oncall responsibilities...
+1. Answer questions on slack
+1. Answer questions on github
 1. 
 1. 
 1. 
-
 
 What can non-maintainers do?
 1. Anyone can (and is encouraged to) comment on a PR
