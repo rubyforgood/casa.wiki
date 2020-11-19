@@ -17,13 +17,17 @@ What do we expect maintainers to do?
 1. Someday there will be SLA/SRE/oncall responsibilities...
 1. Answer questions on slack
 1. Answer questions on github
-1. 
+1. Make sure that CI exists
+1. Make sure that contributor onboarding and setup runs smoothly, somehow
+1. Make sure that issues in TODO column have correct labels (Help Wanted, other tags as appropriate)
 1. 
 1. 
 
 What can non-maintainers do?
-1. Anyone can (and is encouraged to) comment on a PR
-1. Anyone can (and is encouraged to) file a github issue
+1. File a github chore, feature, bug, or other issue
+1. Pick up issues
+1. Open PRs
+1. Comment on a PR
 1. 
 1. 
 1. 
@@ -31,6 +35,6 @@ What can non-maintainers do?
 Things that need to get done, but you don't have to be a maintainer to do it:
 1. QA & bug hunting
 1. Remove "help wanted" tag from issues in QA and beyond project columns https://github.com/rubyforgood/casa/issues/1362
-1. Make sure that issues in TODO column have correct labels (Help Wanted, other tags as appropriate)
+1. 
 1. 
 1. 
