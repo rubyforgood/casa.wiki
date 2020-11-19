@@ -13,6 +13,9 @@ What do we expect maintainers to do?
 1. Attend stakeholder meetings (required for PM maintainers) - not *required* but... really hard to do without (we don't want to exclude potential PMs! We can work something out...) It *is* possible to be a non-maintainer PM!
 1. [PM] move cards to columns
 1. [PM] after prod deploy, move all QA tickets to Done column - can we automate that? With github actions
+1. Deploy to prod (currently every friday) - including sending release announcement email to stakeholders
+1. Someday there will be SLA/SRE/oncall responsibilities...
+1. 
 1. 
 1. 
 
