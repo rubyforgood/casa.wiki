@@ -24,7 +24,7 @@ What can non-maintainers do?
 
 Things that need to get done, but you don't have to be a maintainer to do it:
 1. QA & bug hunting
-1. Remove "help wanted" tag from issues in QA and beyond project columns
-1. 
+1. Remove "help wanted" tag from issues in QA and beyond project columns https://github.com/rubyforgood/casa/issues/1362
+1. Make sure that issues in TODO column have correct labels (Help Wanted, other tags as appropriate)
 1. 
 1. 
