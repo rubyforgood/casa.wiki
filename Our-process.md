@@ -12,3 +12,8 @@ Once the PR is merged, the github issue will auto-move itself from the “in pro
 Then every friday afternoon we check that everything works and deploy, and move everything in “merged to QA” to “Done”
 
 Please do check in on slack if something feels slow or stuck! Or if you want more-realtime-ish help with figuring out a merge conflict or a test or a requirement or something. Github comments are good but slack is faster.
+
+
+If a maintainer merges a PR but there are still comments for cleanup for the PR, the maintainer should make sure that a new github issue is created for cleanup and assigned to the PR creator (the PR creator can do this if that's easier... but the maintainer is responsible for making sure it happens)
+If the PR creator doesn't have time/interest in doing the cleanup, put the cleanup issue back into the general todo queue
+The maintainer could also just wait to merge until the cleanup is done, but sometimes that isn't the best choice. 
