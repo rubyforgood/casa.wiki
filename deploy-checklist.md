@@ -3,15 +3,14 @@ For deploying to staging or prod
 Note: if you click the deploy button, you have responsibility for making sure that any problems that arise are fixed!!
 
 1. If possible, work with a pair!
+1. Announce in slack #casa that you're deploying / reply to the "deploy now" slack reminder
+1. **DATABASE BACKUP:** lTake a heroku database backup [prod](https://data.heroku.com/datastores/8e25aaa1-414a-4908-8de7-57f9a542de8c#durability) If you ever need to restore from backup, see https://devcenter.heroku.com/articles/heroku-postgres-backups#restoring-backups
 1. Check what version is where https://dashboard.heroku.com/teams/rubyforgood/apps
 1. Check that the code in staging looks ok [staging](https://casa-r4g-staging.herokuapp.com/)
-1. **DATABASE BACKUP:** lTake a heroku database backup [prod](https://data.heroku.com/datastores/8e25aaa1-414a-4908-8de7-57f9a542de8c#durability) If you ever need to restore from backup, see https://devcenter.heroku.com/articles/heroku-postgres-backups#restoring-backups
-1. announce in slack #casa that you're deploying
-1. click the "promote" button
-1. if the deploy was to staging, log in and click around- especially volunteer court reports, admin reports, and admin imports
-1. if the deploy was to prod... manually verify to the extent you feel is reasonable 😅
-1. Post to slack: done deploying to <env>
-1. for a prod deploy: email the stakeholders saying the deploy is done + a list of stuff that changed + screenshots
+1. Click the "promote" button
+1. Manually verify to the extent you feel is reasonable 😅
+1. Email the stakeholders **from the casa@rubyforgood email** saying the deploy is done + a list of stuff that changed + screenshots
 1. Move all github issues on the board from QA to Done
+1. Post to slack that you are DONE!
 
 Case contacts count https://data.heroku.com/dataclips/idfolumrbaubogbmewdoeyahhdtj
