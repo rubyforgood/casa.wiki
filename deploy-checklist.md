@@ -5,7 +5,7 @@ Note: if you click the deploy button, you have responsibility for making sure th
 1. If possible, work with a pair!
 1. Check what version is where https://dashboard.heroku.com/teams/rubyforgood/apps
 1. Check that the code in staging looks ok [staging](https://casa-r4g-staging.herokuapp.com/)
-1. **DATABASE BACKUP:** log into [heroku ui](https://dashboard.heroku.com/teams/rubyforgood/apps) and take a heroku database backup [prod](https://data.heroku.com/datastores/8e25aaa1-414a-4908-8de7-57f9a542de8c#durability) If you ever need to restore from backup, see https://devcenter.heroku.com/articles/heroku-postgres-backups#restoring-backups
+1. **DATABASE BACKUP:** lTake a heroku database backup [prod](https://data.heroku.com/datastores/8e25aaa1-414a-4908-8de7-57f9a542de8c#durability) If you ever need to restore from backup, see https://devcenter.heroku.com/articles/heroku-postgres-backups#restoring-backups
 1. announce in slack #casa that you're deploying
 1. click the "promote" button
 1. if the deploy was to staging, log in and click around- especially volunteer court reports, admin reports, and admin imports
