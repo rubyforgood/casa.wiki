@@ -1,5 +1,3 @@
-For deploying to staging or prod
-
 Note: if you click the deploy button, you have responsibility for making sure that any problems that arise are fixed!!
 
 1. If possible, work with a pair!
@@ -13,4 +11,3 @@ Note: if you click the deploy button, you have responsibility for making sure th
 1. Move all github issues on [the board](https://github.com/rubyforgood/casa/projects/1) from QA to Done
 1. Post to slack that you are DONE!
 
-Case contacts count https://data.heroku.com/dataclips/idfolumrbaubogbmewdoeyahhdtj
