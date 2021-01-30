@@ -11,6 +11,7 @@ Note: if you click the deploy button, you have responsibility for making sure th
 1. Manually verify to the extent you feel is reasonable 😅
 1. DELETE your local copy of the database backup if you downloaded it
 1. Email the stakeholders from the **casa@rubyforgood** email saying the deploy is done + a list of stuff that changed + screenshots
+1. check in on email metrics and bugsnag
 1. Move all github issues on [the board](https://github.com/rubyforgood/casa/projects/1) from QA to Done
 1. Post to slack that you are DONE!
 
