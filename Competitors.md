@@ -1,2 +1,2 @@
-1. Optima
-1. casacasemanager (written in ...filepro?)
+1. http://www.simplyoptima.com/
+1. https://www.casamanager.com
