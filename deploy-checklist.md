@@ -8,7 +8,7 @@ Note: if you click the deploy button, you have responsibility for making sure th
 1. Check [staging](https://casa-r4g-staging.herokuapp.com/) looks ok for Volunteer, Supervisor, and CASA Admin users - log in, create case contact, download court report, download 
 1. Check #casa-bots for errors from staging! Even if there is no error on the UI.
 1. Click [the "promote" button](https://dashboard.heroku.com/pipelines/ab5437b7-b7da-4204-bcfc-33bac4466347)
-1. Manually verify to the extent you feel is reasonable 😅
+1. Manually verify to the extent you feel is reasonable 😅 - you can see the logs in heroku or more&searchable at [papertrail](https://my.papertrailapp.com/systems/casa-production/events) (login to heroku to auto-login)
 1. DELETE your local copy of the database backup if you downloaded it
 1. Email the stakeholders from the **casa@rubyforgood** email saying the deploy is done + a list of stuff that changed + screenshots
 1. check in on email metrics and bugsnag
