@@ -4,7 +4,7 @@ PM responsibilities:
 1. keep the [backlog](https://github.com/rubyforgood/casa/projects/1) full and fresh
 1. talk to stakeholders
 1. commitment: ~3-5 hr / wk
-1. weekly stakeholder mtg - 0.5 hr
+1. weekly stakeholder mtg - 0.5 hr -  https://bit.ly/casacal
 1. office hours weekly - good to attend part of
 
 How to pitch:
