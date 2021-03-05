@@ -16,4 +16,4 @@ How to pitch:
 FAQ:
 1. tech stack? rails, postgres, on heroku.
 1. how many users? Currently ~300 volunteers across 2 county-level chapters (900+ in USA)
-1. competitors? Yes. Too expensive, not enough functionality. Partial list: Optima, Salesforce, that one written in the very old language that had the PII breach...
+1. competitors? Yes. Too expensive, not enough functionality. Partial list: http://www.simplyoptima.com/ Salesforce, https://www.casamanager.com/
