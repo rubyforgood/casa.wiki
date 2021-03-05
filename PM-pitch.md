@@ -1,11 +1,16 @@
+PM responsibilities:
+
 1. keep the backlog full and fresh
 1. talk to stakeholders
 1. commitment: 3-5 hr / wk 
 1. weekly stakeholder mtg - 0.5 hr
 1. office hours weekly - good to attend part of
+
+How to pitch:
+1. intros
 1. give a tour of QA
 1. show the github project board
-
+1. open Q&A
 
 FAQ:
 1. tech stack? rails, postgres, on heroku.
