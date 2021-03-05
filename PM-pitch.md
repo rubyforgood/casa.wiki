@@ -11,8 +11,7 @@ How to pitch:
 1. intros
 1. give a tour of QA + mention our recorded demos [on youtube](https://www.youtube.com/channel/UCyUqYNBgm6l9c8vIKCsfCMA/videos)
 1. show the [github project board](https://github.com/rubyforgood/casa/projects/1)
-1. ask us questions!
-1. 
+1. ask us questions! 
 
 FAQ:
 1. tech stack? rails, postgres, on heroku.
