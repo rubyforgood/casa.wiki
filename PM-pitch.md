@@ -1,5 +1,6 @@
 PM responsibilities:
 
+1. be on slack and answer #casa questions https://rubyforgood.herokuapp.com/
 1. keep the backlog full and fresh
 1. talk to stakeholders
 1. commitment: ~3-5 hr / wk
