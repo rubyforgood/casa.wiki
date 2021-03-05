@@ -12,6 +12,7 @@ How to pitch:
 1. give a tour of QA
 1. show the github project board
 1. open Q&A
+1. our demos [on youtube](https://www.youtube.com/channel/UCyUqYNBgm6l9c8vIKCsfCMA/videos)
 
 FAQ:
 1. tech stack? rails, postgres, on heroku.
