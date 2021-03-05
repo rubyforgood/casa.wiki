@@ -1,6 +1,13 @@
 1. keep the backlog full and fresh
+1. talk to stakeholders
+1. commitment: 3-5 hr / wk 
 1. weekly stakeholder mtg - 0.5 hr
-1. 3-5 hr / wk 
 1. office hours weekly - good to attend part of
-1. give a tour
+1. give a tour of QA
 1. show the github project board
+
+
+FAQ:
+1. tech stack? rails, postgres, on heroku.
+1. how many users? Currently ~300 volunteers across 2 county-level chapters (900+ in USA)
+1. competitors? Yes. Too expensive, not enough functionality. Partial list: Optima, Salesforce, that one written in the very old language that had the PII breach...
