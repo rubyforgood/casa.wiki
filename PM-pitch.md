@@ -19,3 +19,12 @@ FAQ:
 1. tech stack? rails, postgres, on heroku.
 1. how many users? Currently ~300 volunteers across 2 county-level chapters (room for growth: 900+ chapters in USA)
 1. competitors? Yes. Too expensive, not enough functionality. Partial list: http://www.simplyoptima.com/ Salesforce, https://www.casamanager.com/
+
+Onboarding plan:
+1. ????
+1. Attend stakeholder meetings
+1. Flesh out some existing issues
+1. Make new issues
+1. Plan new areas of product expansion and design tuning and issue them out
+1. Record more demos?
+1. 
