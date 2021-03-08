@@ -23,6 +23,8 @@ FAQ:
 Onboarding plan:
 1. ????
 1. Attend stakeholder meetings
+1. Lots of pairing w/ other team leads
+1. Click around in QA lots
 1. Flesh out some existing issues
 1. Make new issues
 1. Plan new areas of product expansion and design tuning and issue them out
