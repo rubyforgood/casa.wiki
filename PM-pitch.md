@@ -10,6 +10,7 @@ PM responsibilities:
 How to pitch:
 1. intros
 1. what is https://rubyforgood.org/
+1. time requirements
 1. give a tour of QA + mention our recorded demos [on youtube](https://www.youtube.com/channel/UCyUqYNBgm6l9c8vIKCsfCMA/videos)
 1. show the [backlog](https://github.com/rubyforgood/casa/projects/1)
 1. ask us questions! 
