@@ -4,3 +4,5 @@ Volunteers assigned to supervisors https://data.heroku.com/dataclips/ymbdlyldhii
 
 Hours spent on all case contacts https://data.heroku.com/dataclips/vgblwvzhclatsdxzdbihypqulckq
 
+Active volunteer invitations accepted https://data.heroku.com/dataclips/ghvxsjghcwcmyxbrhrfspemvyrqd
+
