@@ -1,2 +1,4 @@
 1. http://www.simplyoptima.com/
 1. https://www.casamanager.com
+1. Salesforce for nonprofits
+1. people texting each other photos of paper notes
