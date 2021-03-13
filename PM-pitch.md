@@ -6,6 +6,7 @@ PM responsibilities:
 1. commitment: ~3-5 hr / wk
 1. weekly stakeholder mtg - 0.5 hr -  https://bit.ly/casacal
 1. office hours weekly - good to attend part of
+1. reach out to new #casa contributors and help them get started!
 
 How to pitch:
 1. intros
