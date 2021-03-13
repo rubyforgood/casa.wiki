@@ -1,7 +1,6 @@
 This was current as of 10 November 2020
 
 **Current leads:**
-* https://github.com/Zrrrpy - PM
 * https://github.com/compwron
 * https://github.com/jmkoni
 * https://github.com/littleforest
@@ -11,6 +10,7 @@ This was current as of 10 November 2020
 * https://github.com/seanmarcia
 
 **Emeritus:**
+* https://github.com/Zrrrpy - PM 💖💪✨
 * Adam
 * Eric
 * Ashish
