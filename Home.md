@@ -3,7 +3,8 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
 # Getting Started
  - [Overall Workflow](https://github.com/rubyforgood/casa/wiki/Our-process)
  - [Testing](https://github.com/rubyforgood/casa/wiki/Testing)
-# Code Documentation
+# Code Documentation  
+[Afterparty vs Seed Data](https://github.com/rubyforgood/casa/wiki/after_party-vs-seed-data)
 ### Database
  - [Database Diagram](https://github.com/rubyforgood/casa/wiki/Database-diagram)  
  - [Types of Data](https://github.com/rubyforgood/casa/wiki/Types-of-data)  
