@@ -10,7 +10,7 @@ This was current as of 14 April 2021
 * https://github.com/talya19 
 * https://github.com/priyankaerao 
 
-**r4g admin people**
+**r4g admin 💖**
 * https://github.com/polygee
 * https://github.com/seanmarcia
 
