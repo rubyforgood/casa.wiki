@@ -4,11 +4,13 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
  - [Overall Workflow](https://github.com/rubyforgood/casa/wiki/Our-process)
  - [Testing](https://github.com/rubyforgood/casa/wiki/Testing)
 # Code Documentation  
-[Afterparty vs Seed Data](https://github.com/rubyforgood/casa/wiki/after_party-vs-seed-data)
 ### Database
  - [Database Diagram](https://github.com/rubyforgood/casa/wiki/Database-diagram)  
  - [Types of Data](https://github.com/rubyforgood/casa/wiki/Types-of-data)  
- - [Types of Users](https://github.com/rubyforgood/casa/wiki/Types-of-users)
+ - [Types of Users](https://github.com/rubyforgood/casa/wiki/Types-of-users)  
+
+
+[Afterparty vs Seed Data](https://github.com/rubyforgood/casa/wiki/after_party-vs-seed-data)
 # Troubleshooting
  - [Heroku Row Limit Exceeded?](https://github.com/rubyforgood/casa/wiki/heroku-row-limit-exceeded)
 # Metrics
