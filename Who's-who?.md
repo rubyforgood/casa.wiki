@@ -1,4 +1,4 @@
-This was current as of 10 November 2020
+This was current as of 14 April 2021
 
 **Current tech leads:**
 * https://github.com/compwron
@@ -16,7 +16,6 @@ This was current as of 10 November 2020
 
 **Emeritus:**
 * https://github.com/Zrrrpy - PM 💖💪✨
-* Adam
-* Eric
-* Ashish
-
+* https://github.com/abachman
+* https://github.com/Thrillberg
+* https://github.com/tundal45
