@@ -1,4 +1,4 @@
-# WIP
+# Under construction
 
 This was generated on 16 Apr 2021 and it will be out of date as soon as the next db migration is written. You can generate another one at [dbdiagram.io](https://dbdiagram.io) by pasting [db/schema.rb](https://github.com/rubyforgood/casa/blob/main/db/schema.rb) into the site
 
