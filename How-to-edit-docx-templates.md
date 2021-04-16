@@ -10,7 +10,7 @@ Then this window pops up. Select "Mergefield" then click "Field Codes".
 Sablon instructions go in this text box  
 ![code text field](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/field_alt_form.png)
 
-To make mergefields easier, fields can be added to the quick access toolbar by right clicking it.  
+To access mergefields easier, fields can be added to the quick access toolbar by right clicking it.  
 ![right click menu](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/quick_access_mergefield.png)  
 and it will appear in the menu top left  
 ![top left menu](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/bookmark_location.png)
