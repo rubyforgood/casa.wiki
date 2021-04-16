@@ -17,5 +17,12 @@ To make mergefields easier, fields can be added to the quick access toolbar by r
 and it will appear in the menu top left  
 ![top left menu](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/bookmark_location.png)
 
+###❗❗❗Heads Up❗❗❗
+Editing merge field text surrounded by `<<>>` does not change the instruction in the mergefield  
+It is possible to have a mergefield with no text  
+![default mergeview look](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/doc_view_look.png)  
+To toggle seeing the actual mergefield text press `alt` + `f9`  
+![toggled mergeview look](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/code_view.png)
+
 ### Environment
 Microsoft Office 2007 is the earliest version supporting .docx files 
