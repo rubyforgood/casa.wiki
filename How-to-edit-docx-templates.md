@@ -17,7 +17,7 @@ and it will appear in the menu top left
 
 ### ❗❗❗Heads Up❗❗❗
 Editing merge field text surrounded by `<<>>` does not change the instruction in the mergefield  
-It is possible to have a mergefield with no text  
+It is possible to have an invisible mergefield containing no text at all  
 ![default mergeview look](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/doc_view_look.png)  
 To toggle seeing actual mergefields text press `alt` + `f9`  
 ![toggled mergeview look](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/code_view.png)
