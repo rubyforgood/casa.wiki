@@ -1,8 +1,8 @@
 Welcome! Information about stuff should end up here. Buyer beware, there's no way to keep a wiki up to date. 
 
 # Getting Started
- - [Overall Workflow](https://github.com/rubyforgood/casa/wiki/Our-process)
  - [Testing](https://github.com/rubyforgood/casa/wiki/Testing)
+ - [Overall Workflow](https://github.com/rubyforgood/casa/wiki/Our-process)
 # Code Documentation  
 ### Database
  - [Database Diagram](https://github.com/rubyforgood/casa/wiki/Database-diagram)  
