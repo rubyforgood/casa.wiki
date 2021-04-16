@@ -9,7 +9,7 @@ To make a mergefield go to insert>quick parts>field. This was in microsoft offic
 Then this window pops up. Select "Mergefield" then click "Field Codes".  
 ![field menu](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/field_menu.png) 
 
-And then enter your sablon instructions in the text box  
+Sablon instructions go in this text box  
 ![code text field](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/field_alt_form.png)
 
 To make mergefields easier, fields can be added to the quick access toolbar by right clicking it.  
