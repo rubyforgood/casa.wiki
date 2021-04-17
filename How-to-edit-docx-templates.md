@@ -1,7 +1,7 @@
 Word document templates are handled by the gem [sablon](https://github.com/senny/sablon)  
 Sablon looks for mergefields in word documents for instructions.
 
-To make a mergefield go to insert>quick parts>field. This was in microsoft office 2007 I'm sure later versions have something similar.
+To make a mergefield go to insert>quick parts>field. This is in microsoft office 2007. I'm sure later versions have something similar.
 ![mergefield location](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/mergefield_location.png)  
 
 Then this window pops up. Select "Mergefield" then click "Field Codes".  
