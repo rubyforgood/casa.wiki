@@ -13,7 +13,7 @@ Sablon instructions go in this text box
 To access mergefields easier, fields can be added to the quick access toolbar by right clicking it.  
 ![right click menu](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/quick_access_mergefield.png)  
 and it will appear in the menu top left  
-![top left menu](https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/bookmark_location.png)
+![top left menu](https://raw.githubusercontent.com/rubyforgood/casa/main/doc/wiki-images/bookmark_location.png)
 
 ### ❗❗❗Heads Up❗❗❗
 Editing merge field text surrounded by `<<>>` does not change the instruction in the mergefield  
