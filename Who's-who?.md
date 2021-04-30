@@ -2,7 +2,7 @@ This was current as of 14 April 2021
 
 **Current tech leads:**
 * https://github.com/compwron
-* https://github.com/jmkoni
+* https://github.com/FireLemons
 * https://github.com/littleforest
 
 **Current PMs**
@@ -19,3 +19,4 @@ This was current as of 14 April 2021
 * https://github.com/abachman
 * https://github.com/Thrillberg
 * https://github.com/tundal45
+* https://github.com/jmkoni
