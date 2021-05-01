@@ -6,7 +6,10 @@ Note: if you click the deploy button, you have responsibility for making sure th
     - If you ever need to restore from backup, see https://devcenter.heroku.com/articles/heroku-postgres-backups#restoring-backups
 1. Check in on [metrics](https://github.com/rubyforgood/casa/wiki/Metrics-%5Bprod%5D), [email metrics](https://app-smtp.sendinblue.com/statistics) and [bugsnag](https://app.bugsnag.com/ruby-for-good/casa/errors)
 1. Look at heroku and make sure the latest qa is in staging https://dashboard.heroku.com/pipelines/ab5437b7-b7da-4204-bcfc-33bac4466347
-1. Check [staging](https://casa-r4g-staging.herokuapp.com/) looks ok for Volunteer, Supervisor, and CASA Admin users - log in, create case contact, download court report
+1. Check [staging](https://casa-r4g-staging.herokuapp.com/) 
+    - as Volunteer, log in, create case contact, download court report
+    - as Supervisor, check that a volunteer has cases and those cases have case contacts
+    - as Admin, Check that a supervisor has volunteers and repeat the steps for supervisor, If there are changes to imports, test the imports
 1. Check #casa-bots for errors from staging! Even if there is no error on the UI.
 1. Click [the "promote" button](https://dashboard.heroku.com/pipelines/ab5437b7-b7da-4204-bcfc-33bac4466347)
 1. Manually verify to the extent you feel is reasonable 😅 - you can see the logs in heroku or more&searchable at [papertrail](https://my.papertrailapp.com/systems/casa-production/events) (login to heroku to auto-login)
