@@ -16,7 +16,7 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
  - [Heroku Row Limit Exceeded?](https://github.com/rubyforgood/casa/wiki/heroku-row-limit-exceeded)
 # Metrics
  - [Prod Metrics](https://github.com/rubyforgood/casa/wiki/Metrics-%5Bprod%5D)
- - [Prod Metrics Diff Tool](https://firelemons.github.io/casaMetricsComparison/)
+ - [Prod Metrics Viewing and Comparison Tool](https://firelemons.github.io/casaMetricsComparison/)
  - [Code Evolution](https://www.visualsource.net/repo/github.com/rubyforgood/casa)
  - [Competitors](https://github.com/rubyforgood/casa/wiki/Competitors)
 # Roles
