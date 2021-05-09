@@ -6,7 +6,7 @@ Note: if you click the deploy button, you have responsibility for making sure th
     - If you ever need to restore from backup, see https://devcenter.heroku.com/articles/heroku-postgres-backups#restoring-backups
 1. Look at heroku and make sure the latest qa is in staging https://dashboard.heroku.com/pipelines/ab5437b7-b7da-4204-bcfc-33bac4466347
 1. Check [staging](https://casa-r4g-staging.herokuapp.com/) 
-    - as Volunteer, log in, create case contact
+    - as Volunteer, log in, create case contact, follow up on case contact
     - as Supervisor, check that a volunteer has cases and those cases have case contacts
     - as Admin, Check that a supervisor has volunteers and repeat the steps for supervisor, If there are changes to imports, test the imports
 1. Check #casa-bots for errors from staging! Even if there is no error on the UI.
