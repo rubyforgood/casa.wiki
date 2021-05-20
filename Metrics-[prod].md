@@ -1,6 +1,12 @@
 https://firelemons.github.io/casaMetricsComparison/
 
 1. case contact count per org https://data.heroku.com/dataclips/idfolumrbaubogbmewdoeyahhdtj
+```
+select casa_case_id, count(*)
+from case_contacts
+         join casa_cases on case_contacts.casa_case_id = casa_cases.id
+group by casa_case_id
+```
 
 1. volunteers assigned to supervisors per org https://data.heroku.com/dataclips/ymbdlyldhiiqcmsslbjfjdjmzwco
 
