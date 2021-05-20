@@ -24,6 +24,11 @@ group by casa_org_id
 ```
 
 1. volunteer invitations accepted per org https://data.heroku.com/dataclips/ibzctyhepsfsgpiobxrltuhejxds
+```
+select casa_org_id, invitation_accepted_at is not NULL as accepted, count(*)
+from users
+group by casa_org_id, invitation_accepted_at is not NULL
+```
 
 1. number of notifications by org https://data.heroku.com/dataclips/xsikhducnqfdrmfcntvdhtehuuwp
 
