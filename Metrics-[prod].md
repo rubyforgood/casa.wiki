@@ -63,6 +63,14 @@ group by casa_org_id
 select sum(duration_minutes) from case_contacts
 ```
 
+1. total hours in case contacts by org
+```
+select casa_org_id, sum(duration_minutes)
+from case_contacts
+         join casa_cases on case_contacts.casa_case_id = casa_cases.id
+group by casa_org_id
+```
+
 1. x case contacts by y volunteers per casa org https://data.heroku.com/dataclips/zjwklxzqruwfquvzbsovbsodipqd
 ```
 select casa_org_id, sum(volunteer_count), sum(case_contacts_count)
