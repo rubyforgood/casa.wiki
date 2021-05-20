@@ -31,6 +31,12 @@ group by casa_org_id, invitation_accepted_at is not NULL
 ```
 
 1. number of notifications by org https://data.heroku.com/dataclips/xsikhducnqfdrmfcntvdhtehuuwp
+```
+select users.casa_org_id, count(*)
+from notifications
+         join users on recipient_id = users.id
+group by users.casa_org_id
+```
 
 1. cases with emancipation entries per org https://data.heroku.com/dataclips/cnluraqwatwiupkkhkpueonwqcfz
 
