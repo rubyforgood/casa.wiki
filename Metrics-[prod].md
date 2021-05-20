@@ -41,6 +41,7 @@ order by casa_org_id asc, active_volunteer_invitations_accepted desc;
 select users.casa_org_id, count(*)
 from notifications
          join users on recipient_id = users.id
+where recipient_type = 'User'
 group by users.casa_org_id
 ```
 
