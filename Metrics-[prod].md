@@ -59,6 +59,9 @@ group by casa_org_id
 ```
 
 1. total hours in case contacts for ALL orgs https://data.heroku.com/dataclips/vgblwvzhclatsdxzdbihypqulckq
+```
+select sum(duration_minutes) from case_contacts
+```
 
 1. x case contacts by y volunteers per casa org https://data.heroku.com/dataclips/zjwklxzqruwfquvzbsovbsodipqd
 ```
