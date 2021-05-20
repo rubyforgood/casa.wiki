@@ -47,6 +47,16 @@ group by casa_org_id, casa_case_id
 ```
 
 1. cases with mandates per org https://data.heroku.com/dataclips/fairemyutljnkjgwldlaqtpecvvt
+```
+select casa_org_id, count(distinct casa_case_id), sum(mandates_count)
+from (
+         select casa_org_id, casa_case_id, count(*) as mandates_count
+         from case_court_mandates
+                  join casa_cases on case_court_mandates.casa_case_id = casa_cases.id
+         group by casa_org_id, casa_case_id
+     ) as x
+group by casa_org_id
+```
 
 1. total hours in case contacts for ALL orgs https://data.heroku.com/dataclips/vgblwvzhclatsdxzdbihypqulckq
 
