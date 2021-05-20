@@ -39,6 +39,12 @@ group by users.casa_org_id
 ```
 
 1. cases with emancipation entries per org https://data.heroku.com/dataclips/cnluraqwatwiupkkhkpueonwqcfz
+```
+select casa_org_id, count(casa_case_id)
+from casa_case_emancipation_categories
+         join casa_cases on casa_case_emancipation_categories.casa_case_id = casa_cases.id
+group by casa_org_id, casa_case_id
+```
 
 1. cases with mandates per org https://data.heroku.com/dataclips/fairemyutljnkjgwldlaqtpecvvt
 
