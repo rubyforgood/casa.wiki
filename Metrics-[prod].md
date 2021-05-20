@@ -11,17 +11,12 @@ order by casa_cases.casa_org_id
 
 1. volunteers assigned to supervisors per org https://data.heroku.com/dataclips/ymbdlyldhiiqcmsslbjfjdjmzwco
 ```
-select casa_org_id, count(distinct volunteer_id)
-from (
-         select casa_org_id, volunteer_id
-         from supervisor_volunteers
-                  join users on supervisor_volunteers.volunteer_id = users.id
-         where users.type = 'Volunteer'
-           and users.active = true
-           and supervisor_volunteers.is_active = true
-         group by users.casa_org_id, volunteer_id
-     ) x
-group by casa_org_id
+select users.casa_org_id, count(*)
+from supervisor_volunteers
+         join users on supervisor_volunteers.supervisor_id = users.id
+where supervisor_volunteers.is_active = true
+group by users.casa_org_id
+order by users.casa_org_id
 ```
 
 1. volunteer invitations accepted per org https://data.heroku.com/dataclips/ibzctyhepsfsgpiobxrltuhejxds
