@@ -93,3 +93,11 @@ from (
      ) as x
 group by casa_org_id
 ```
+
+1. cases with mandates per org https://data.heroku.com/dataclips/ghrmoqrqwiqwcpngeuzcuadduvnv
+```
+select casa_org_id, count(distinct casa_cases.id)
+from case_court_mandates
+         join casa_cases on case_court_mandates.casa_case_id = casa_cases.id
+group by casa_org_id
+```
