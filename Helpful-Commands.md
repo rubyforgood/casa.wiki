@@ -3,7 +3,7 @@
 `rails s` start the app locally  
 `rake db:reset` reset your test data  
 
-    bundle exec rails server -b 0.0.0.0 -p 4040 -d
+    bundle exec rails server -b 0.0.0.0 -p 4040
     npm run test:cypress --exit-code 0
 run cypress tests
 
