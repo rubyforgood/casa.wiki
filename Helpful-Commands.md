@@ -1,6 +1,7 @@
 ## Terminal Commands
 `rails c` open the rails console  
 `rails s` start the app locally  
+`rails routes`  list all website routes
 `rake db:reset` reset your test data  
 ##### run cypress tests
     bundle exec rails server -b 0.0.0.0 -p 4040
