@@ -3,7 +3,7 @@ This was generated on 28 June 2021 and it will be out of date as soon as the nex
 ### 1/2  
 ![1/2 DB Diagram](https://raw.githubusercontent.com/rubyforgood/casa/main/doc/wiki-images/casa_db_part_1.png)
 ### 2/2  
-right click and view image for a higher resolution
+right click and open image in new tab for a higher resolution
 ![2/2 DB Diagram](https://raw.githubusercontent.com/rubyforgood/casa/main/doc/wiki-images/casa_db_part_2.png)
 
 This image was *restyled* from https://dbdiagram.io
