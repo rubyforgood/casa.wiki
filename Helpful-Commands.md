@@ -10,3 +10,6 @@
 ## Console Commands
 `SupervisorMailer.weekly_digest(Supervisor.first).deliver_now` send a supervisor weekly digest email(opens in new tab)  
 `ActiveStorage::Attachment.all.each { |attachment| attachment.purge }` delete all active storage attachments
+
+## URLs
+http://localhost:3000/rails/mailers An index of examples of every type of email
