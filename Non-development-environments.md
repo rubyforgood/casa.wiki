@@ -30,7 +30,7 @@ https://casa-r4g-staging.herokuapp.com/
 
 We have real users in production!
 
-If you represent a CASA organization which wants to use this, please contact us! polly@rubyforgood.org
+If you represent a CASA organization which wants to use this, please contact us! casa@rubyforgood.org
 
 See https://github.com/rubyforgood/casa/wiki for deploy & SRE notes
 
