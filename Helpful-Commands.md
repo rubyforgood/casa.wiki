@@ -10,7 +10,8 @@
 
 ## Console Commands
 `SupervisorMailer.weekly_digest(Supervisor.first).deliver_now` send a supervisor weekly digest email(opens in new tab)  
-`ActiveStorage::Attachment.all.each { |attachment| attachment.purge }` delete all active storage attachments
+`ActiveStorage::Attachment.all.each { |attachment| attachment.purge }` delete all active storage attachments  
+`casa_org.court_report_template.attach(io: File.new(PATH TO DOCUMENT), filename: "document.docx")` set the court report template for the org
 
 ## URLs
 http://localhost:3000/rails/mailers An index of examples of every type of email
