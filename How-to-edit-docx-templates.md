@@ -21,6 +21,9 @@ It is possible to have an invisible mergefield containing no text at all
 ![default mergeview look](https://raw.githubusercontent.com/rubyforgood/casa/main/doc/wiki-images/doc_view_look.png)  
 To toggle seeing actual mergefields text press `alt` + `f9`  
 ![toggled mergeview look](https://raw.githubusercontent.com/rubyforgood/casa/main/doc/wiki-images/code_view.png)
+  
+**Also**  
+Sometimes syntax errors aren't detected by sablon and the document generated from the template comes out incorrectly. It's best to only add 1 or 2 instructions at a time then test.
 
 ### Environment
 Microsoft Office 2007 is the earliest version supporting .docx files 
