@@ -5,7 +5,7 @@ Steps:
 1. - github maintainer permissions
 1. - slack maintainer channel invite
 1. Tasks:
-1. - deploy weekly
+1. - deploy weekly (we take turns, currently friday afternoons)
 1. - if you have time&energy - review and merge PRs - friendly is good (*someone* needs to do it, but it doesn't have to be you)
 1. - answer questions in slack sometimes
 1. - help out with urgent code changes as needed (if available)
