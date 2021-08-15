@@ -6,10 +6,9 @@ This was current as of 30 April 2021
 * https://github.com/FireLemons
 
 **Current PMs**
-* https://github.com/talya19 
+* https://github.com/CovenantHuman 
 
 **[Ruby for Good](https://rubyforgood.org/) 💖**
-* https://github.com/polygee
 * https://github.com/seanmarcia
 
 **Emeritus:**
@@ -20,3 +19,5 @@ This was current as of 30 April 2021
 * https://github.com/jmkoni
 * https://github.com/kacrank 
 * https://github.com/priyankaerao 
+* https://github.com/talya19 
+* https://github.com/polygee
