@@ -3,7 +3,7 @@
 `rails s` start the app locally  
 `rails routes`  list all website routes  
 `rake db:reset` reset your test data  
-`yarn test`  lint javascript and run [jest](https://jestjs.io/)
+`yarn test`  lint javascript and run [jest](https://jestjs.io/)  
 `heroku run rails c --app casa-production` requires heroku access
 ##### run cypress tests
     bundle exec rails server -b 0.0.0.0 -p 4040
