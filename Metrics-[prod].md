@@ -1,5 +1,8 @@
 https://firelemons.github.io/casaMetricsComparison/
-
+1. emails per org https://data.heroku.com/dataclips/kltzsxjtbjggdjqjcliqgrvbkped
+```
+select casa_org_id, category, count(*) from sent_emails GROUP BY casa_org_id, category order by casa_org_id, category
+```
 1. case contact count per org https://data.heroku.com/dataclips/idfolumrbaubogbmewdoeyahhdtj
 ```
 select casa_org_id, count(*)
