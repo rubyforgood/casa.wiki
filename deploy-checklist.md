@@ -1,5 +1,6 @@
 Note: if you click the deploy button, you have responsibility for making sure that any problems that arise are fixed!!
 
+1. **September 17 - check that all users have a display_name, we are making it required. ** https://github.com/rubyforgood/casa/pull/2570
 1. If possible, work with a pair!
 1. Announce in slack #casa that you're deploying / reply to the "deploy now" slack reminder
 1. **DATABASE BACKUP:** Take a [prod](https://data.heroku.com/datastores/ac706322-f54a-49f4-a077-ac528cd504b0#durability) heroku database backup  
