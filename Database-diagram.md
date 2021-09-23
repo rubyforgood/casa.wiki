@@ -1,4 +1,4 @@
-This was generated on 28 June 2021 and it will be out of date as soon as the next db migration is written([3 commits out of date](https://github.com/rubyforgood/casa/commits/main/db/schema.rb)). You can generate another one at [dbdiagram.io](https://dbdiagram.io) by pasting [db/schema.rb](https://github.com/rubyforgood/casa/blob/main/db/schema.rb) into the site
+This was generated on 28 June 2021 and it will be out of date as soon as the next db migration is written([3 commits outdated](https://github.com/rubyforgood/casa/commits/main/db/schema.rb)). You can generate another one at [dbdiagram.io](https://dbdiagram.io) by pasting [db/schema.rb](https://github.com/rubyforgood/casa/blob/main/db/schema.rb) into the site
 
 ### 1/2  
 ![1/2 DB Diagram](https://raw.githubusercontent.com/rubyforgood/casa/main/doc/wiki-images/casa_db_part_1.png)
