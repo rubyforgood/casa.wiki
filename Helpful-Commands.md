@@ -5,6 +5,7 @@
 `rake db:reset` reset your test data  
 `yarn test`  lint javascript and run [jest](https://jestjs.io/)  
 `heroku run rails c --app casa-production` requires heroku access
+`bundle exec rpsec <PATH>` run all tests in a file or all tests in a directory
 ##### run cypress tests
     bundle exec rails server -b 0.0.0.0 -p 4040
     npm run test:cypress --exit-code 0
