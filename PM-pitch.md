@@ -1,11 +1,13 @@
 PM responsibilities:
+(a single PM does not need to do all of these things- but these are all things that we want!)
 
 1. keep the [backlog](https://github.com/rubyforgood/casa/projects/1) full and fresh
 1. be on slack every day or two to answer #casa questions https://rubyforgood.herokuapp.com/
 1. communicate with stakeholders
-1. commitment: ~3-5 hr / wk
+1. do user interviews with stakeholders
+1. commitment: ~1-5 hr / wk
 1. weekly stakeholder mtg - 0.5 hr -  https://bit.ly/casacal
-1. office hours weekly - good to attend part of
+1. office hours weekly - super optional but nice to attend part of (6-8pm Pacific)
 1. reach out to new #casa contributors and help them get started!
 
 How to pitch:
