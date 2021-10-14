@@ -19,9 +19,8 @@ How to pitch:
 1. ask us questions! 
 
 FAQ:
-1. tech stack? rails, postgres, on heroku.
-1. how many users? Currently ~300 volunteers across 2 county-level chapters (room for growth: 900+ chapters in USA)
-1. competitors? Yes. Too expensive, not enough functionality, not responsive to feature requests. Partial list: http://www.simplyoptima.com/ Salesforce, https://www.casamanager.com/
+1. [Usage / Metrics](https://github.com/rubyforgood/casa/wiki/Metrics-%5Bprod%5D) Currently we have 4 of 900+ chapters
+1. [Competitors](https://github.com/rubyforgood/casa/wiki/Competitors)
 
 Onboarding plan:
 1. Attend stakeholder meetings
