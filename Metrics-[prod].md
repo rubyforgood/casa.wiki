@@ -5,7 +5,7 @@ https://firelemons.github.io/casaMetricsComparison/
 1. users logged in last month https://data.heroku.com/dataclips/zireiafwyjkquxmfuhmlsvlihqbt
 1. casa names https://data.heroku.com/dataclips/smwoegxaxbyciyeynuukymbfmpkv
 1. notes length https://data.heroku.com/dataclips/offxulwauuaqdjxviyugdqaygexw
-1. cases with mandates https://data.heroku.com/dataclips/fairemyutljnkjgwldlaqtpecvvt
+1. cases with court orders https://data.heroku.com/dataclips/fairemyutljnkjgwldlaqtpecvvt
 1. contacts per volunteers https://data.heroku.com/dataclips/ahvopfhogmvuccdzdnncmwlioidd
 1. contacts per casa https://data.heroku.com/dataclips/idfolumrbaubogbmewdoeyahhdtj
 1. volunteers assigned to supervisors https://data.heroku.com/dataclips/ymbdlyldhiiqcmsslbjfjdjmzwco
