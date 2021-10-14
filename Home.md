@@ -24,4 +24,4 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
 # Roles
  - [Who's Who?](https://github.com/rubyforgood/casa/wiki/Who's-who%3F)
  - [How to be a maintainer](https://github.com/rubyforgood/casa/wiki/How-to-be-a-maintainer)
- - [Project Manager Pitch](https://github.com/rubyforgood/casa/wiki/PM-pitch)
+ - [Project Manager / Analyst](https://github.com/rubyforgood/casa/wiki/PM-pitch)
