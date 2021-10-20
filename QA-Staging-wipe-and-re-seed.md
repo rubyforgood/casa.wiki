@@ -1,1 +1,1 @@
-`rails db:seed:replant`
+`DISABLE_DATABASE_ENVIRONMENT_CHECK=1 rails db:seed:replant`
