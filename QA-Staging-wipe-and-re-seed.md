@@ -1,1 +1,1 @@
-`rake db:seed:replant`
+`rails db:seed:replant`
