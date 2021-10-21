@@ -1,4 +1,4 @@
-## `/casa_cases.json`  
+### `/casa_cases.json`  
 ### Params:  
  - **casa_case**  
   Required. Contains all the object containing all the casa case params
