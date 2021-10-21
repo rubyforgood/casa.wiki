@@ -1,11 +1,18 @@
-### `/casa_cases.json`  
-#### Params:  
- - casa_case  
-   - case_number: "1234", 
-   - transition_aged_youth: true,  
-   - birth_month_year_youth: pre_transition_aged_youth_age,
-   - casa_org_id: organization.id,
-   - hearing_type_id: hearing_type.id,
-   - judge_id: judge.id
+## `/casa_cases.json`  
+### Params:  
+ - **casa_case**  
+  Required. Contains all the object containing all the casa case params
+   - **case_number**: "CINA-123-ABC",  
+     Required. A unique string to identify the casa case
+   - **transition_aged_youth**: true,  
+     A boolean marking the case as transitioning or not. Currently in the process of deprecating this field
+   - **birth_month_year_youth**: pre_transition_aged_youth_age,
+     Required. A date determining if the case as transitioning or not.
+   - **casa_org_id**: 1,
+     Required. The id of the casa org of the case. 
+   - **hearing_type_id**: 1,
+     The id of the hearing type for the next court date.
+   - **judge_id**: 1
+     The id of the case judge
 
 BRB
