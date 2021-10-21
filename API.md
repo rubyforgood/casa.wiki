@@ -6,13 +6,13 @@
      Required. A unique string to identify the casa case
    - **transition_aged_youth**: true,  
      A boolean marking the case as transitioning or not. Currently in the process of deprecating this field
-   - **birth_month_year_youth**: pre_transition_aged_youth_age,
+   - **birth_month_year_youth**: pre_transition_aged_youth_age,  
      Required. A date determining if the case as transitioning or not.
-   - **casa_org_id**: 1,
+   - **casa_org_id**: 1,  
      Required. The id of the casa org of the case. 
-   - **hearing_type_id**: 1,
+   - **hearing_type_id**: 1,  
      The id of the hearing type for the next court date.
-   - **judge_id**: 1
+   - **judge_id**: 1  
      The id of the case judge
 
 BRB
