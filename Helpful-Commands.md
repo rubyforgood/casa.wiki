@@ -13,7 +13,9 @@
 ## Console Commands
 `SupervisorMailer.weekly_digest(Supervisor.first).deliver_now` send a supervisor weekly digest email(opens in new tab)  
 `ActiveStorage::Attachment.all.each { |attachment| attachment.purge }` delete all active storage attachments  
-`casa_org.court_report_template.attach(io: File.new(PATH TO DOCUMENT), filename: "document.docx")` set the court report template for `casa_org`
+`casa_org.court_report_template.attach(io: File.new(PATH TO DOCUMENT), filename: "document.docx")` set the court report template for `casa_org`  
+`heroku run "DISABLE_DATABASE_ENVIRONMENT_CHECK=1 rails db:seed:replant --trace" --app casa-qa` Truncate the QA database and reseed  
+`heroku run "DISABLE_DATABASE_ENVIRONMENT_CHECK=1 rails db:seed:replant --trace" --app casa-r4g-staging` Truncate the Staging database and reseed  
 
 ## URLs
 http://localhost:3000/rails/mailers An index of examples of every type of email
