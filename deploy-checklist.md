@@ -9,8 +9,6 @@ Note: if you click the deploy button, you have responsibility for making sure th
     - as Volunteer, log in, create case contact, follow up on case contact
     - as Supervisor, check that a volunteer has cases and those cases have case contacts
     - as Admin, Check that a supervisor has volunteers and repeat the steps for supervisor, If there are changes to imports, test the imports
-    - > let's remember to double check that court dates are all still present after deploy this week @FireLemons
-    - I guess we want to check the count before and after the migration
 1. Check #casa-bots for errors from staging! Even if there is no error on the UI.
 1. Check in on [metrics](https://github.com/rubyforgood/casa/wiki/Metrics-%5Bprod%5D), [email metrics](https://app-smtp.sendinblue.com/statistics) and [bugsnag](https://app.bugsnag.com/ruby-for-good/casa/errors), [scout metrics](https://scoutapm.com/apps/347782?time=d:7-day)
 1. Click [the "promote" button](https://dashboard.heroku.com/pipelines/ab5437b7-b7da-4204-bcfc-33bac4466347)
