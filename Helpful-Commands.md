@@ -2,6 +2,7 @@
 `rails c` open the rails console  
 `rails s` start the app locally  
 `rails routes`  list all website routes  
+`rake after_party:run` run [afterparty](https://github.com/theSteveMitchell/after_party) tasks  
 `rake db:reset` reset your test data  
 `yarn test`  lint javascript and run [jest](https://jestjs.io/)  
 `heroku run rails c --app casa-production` Open the rails console in the production environment(requires heroku access)  
