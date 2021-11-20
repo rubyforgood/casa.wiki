@@ -11,8 +11,8 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
 
 [Afterparty vs Seed Data](https://github.com/rubyforgood/casa/wiki/after_party-vs-seed-data)  
 [API](https://github.com/rubyforgood/casa/blob/main/doc/API.md)  
-[Editing .docx templates](https://github.com/rubyforgood/casa/wiki/How-to-edit-docx-templates)  
-[Creating a testing environment for github actions bots](https://github.com/rubyforgood/casa/wiki/Creating-a-github-actions-bot-environment)  
+[Creating a testing environment for github actions bots](https://github.com/rubyforgood/casa/wiki/Creating-a-github-actions-bot-environment) 
+[Editing .docx templates](https://github.com/rubyforgood/casa/wiki/How-to-edit-docx-templates)   
 [Helpful Commands](https://github.com/rubyforgood/casa/wiki/Helpful-Commands)  
 [Non Development Environments](https://github.com/rubyforgood/casa/wiki/Non-development-environments)
 # Troubleshooting
