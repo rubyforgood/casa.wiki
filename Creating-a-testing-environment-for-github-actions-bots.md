@@ -13,7 +13,7 @@
 
 ```
 on:
-  workflow_dispatch:
+  workflow_dispatch: # Enable manually running the action
 
 jobs:
   add_help_wanted_labels:
