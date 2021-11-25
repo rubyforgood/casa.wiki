@@ -9,7 +9,7 @@
    - `git add .gitmodules`
    - `git commit -m "initial commit"`
 
-# WIP
+1. Create a `.yml` file like this in `.github/workflows/`
 
 ```
 on:
