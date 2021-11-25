@@ -16,7 +16,7 @@ on:
   workflow_dispatch: # Enable manually running the action
 
 jobs:
-  add_help_wanted_labels:
+  add_help_wanted_labels: # Create a job for each github actions script to test
     runs-on: ubuntu-latest
     name: Add help wanted labels # (Optional) The name of the workflow as it will appear in the Actions tab of the GitHub repository
     steps:
