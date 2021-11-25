@@ -18,16 +18,16 @@ on:
 jobs:
   add_help_wanted_labels:
     runs-on: ubuntu-latest
-    name: Add help wanted labels
+    name: Add help wanted labels # (Optional) The name of the workflow as it will appear in the Actions tab of the GitHub repository
     steps:
-      - uses: actions/checkout@main
+      - uses: actions/checkout@main # actions/checkout@{NAME OF THE BRANCH WITH CODE TO BE TESTED}
         with:
-          submodules: 'true'
-      - uses: ./add-label-to-cards/
+          submodules: 'true' # Enable actions/checkout to access submodules with depth 1
+      - uses: ./add-label-to-cards/ # Path to custom script
         id: add-help-wanted-labels
         name: Add help wanted labels
-        with:
+        with: # Place arguments to be passed to the script here
           token: ${{secrets.GITHUB_TOKEN}}
-          label_to_add: 'Help Wanted'
-          column_id: '16739169'
+          label_to_add: 'Help Wanted' # Argument
+          column_id: '16739169' # Another argument
 ```
