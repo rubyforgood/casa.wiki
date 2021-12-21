@@ -1,13 +1,24 @@
+Theory of maintainership:
+
+**Someone** always has the keys to the kingdom. Sometimes it is us. Being a maintainer is a position of trust and requires good judgement *moreso even than skill*
+
+
+
 Steps: 
+1. Contribute to CASA via making PRs and/or opening issues and/or helping in slack
+1. Post somewhere (usually in slack, but possibly also in a PR or github issue comment) "Hey, I might be interested in being a maintainer"
+1. A conversation ensues
 1. current maintainer pings Sean & team to say what's up
 1. set you up with permissions:
 1. - heroku deploy permissions
 1. - github maintainer permissions
 1. - slack maintainer channel invite
-1. Tasks:
+
+Tasks that maintainers split up among themselves:
+
 1. - [deploy](https://github.com/rubyforgood/casa/wiki/deploy-checklist) weekly (we take turns, currently friday afternoons)
-1. - if you have time&energy - review and merge PRs - friendly is good (*someone* needs to do it, but it doesn't have to be you)
-1. - answer questions in slack sometimes
+1. - Review and merge PRs - friendly is good (*someone* needs to do it, but it doesn't have to be you)
+1. - answer questions in slack
 1. - help out with urgent code changes as needed (if available)
 
 Who are the current maintainers? https://github.com/rubyforgood/casa/wiki/Who's-who%3F
