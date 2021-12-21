@@ -7,7 +7,7 @@ Theory of maintainership:
 Steps: 
 1. Contribute to CASA via making PRs and/or opening issues and/or helping in slack
 1. Post somewhere (usually in slack, but possibly also in a PR or github issue comment) "Hey, I might be interested in being a maintainer"
-1. A conversation ensues
+1. A conversation ensues. Ask questions!
 1. current maintainer pings Sean & team to say what's up
 1. set you up with permissions:
 1. - heroku deploy permissions
@@ -26,3 +26,4 @@ Who are the current maintainers? https://github.com/rubyforgood/casa/wiki/Who's-
 
 Right now, people who sign up to be "team leads" for Ruby for Good events are suddenly "maintainers"
 
+Please ask questions! You can find us in #casa on rubyforgood slack
