@@ -16,11 +16,11 @@ Steps:
 
 Tasks that maintainers split up among themselves:
 
-1. - [deploy](https://github.com/rubyforgood/casa/wiki/deploy-checklist) weekly (we take turns, currently friday afternoons)
-1. - Review and merge PRs - friendly is good (*someone* needs to do it, but it doesn't have to be you)
-1. - answer questions in slack
-1. - help out with urgent code changes as needed (if available)
-1. - Talk to stakeholders. Make github issues of stakeholder asks. 
+1. [deploy](https://github.com/rubyforgood/casa/wiki/deploy-checklist) weekly (we take turns, currently friday afternoons)
+1. Review and merge PRs - friendly is good (*someone* needs to do it, but it doesn't have to be you)
+1. Answer questions in slack
+1. Help out with urgent code changes as needed (if available)
+1. Talk to stakeholders. Make github issues of stakeholder asks. 
 
 Who are the current maintainers? https://github.com/rubyforgood/casa/wiki/Who's-who%3F
 
