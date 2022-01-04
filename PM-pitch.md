@@ -6,8 +6,8 @@ PM responsibilities:
 1. communicate with stakeholders
 1. do user interviews with stakeholders
 1. commitment: ~1-5 hr / wk
-1. weekly stakeholder mtg - 0.5 hr -  https://bit.ly/casacal
-1. office hours weekly - super optional but nice to attend part of (6-8pm Pacific)
+1. weekly stakeholder mtg - 0.5 hr - (Friday 11am Pacific time) https://bit.ly/casacal
+1. office hours weekly - super optional but nice to attend part of (Tuesday 6-8pm Pacific time) https://bit.ly/casacal
 1. reach out to new #casa contributors and help them get started!
 
 How to pitch:
