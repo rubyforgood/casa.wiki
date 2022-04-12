@@ -14,13 +14,17 @@
     npm run test:cypress --exit-code 0
 
 ## Rails Console Commands
-#### send a supervisor weekly digest email(opens in new tab)  
-  `SupervisorMailer.weekly_digest(Supervisor.first).deliver_now`   
-`ActiveStorage::Attachment.all.each { |attachment| attachment.purge }` delete all active storage attachments  
-`casa_org.court_report_template.attach(io: File.new(PATH TO DOCUMENT), filename: "document.docx")` set the court report template for `casa_org`  
-
-`FeatureFlag.upsert({name: "show_additional_expenses", enabled: "true"}, unique_by: :name)` enable additional expenses  
-`FeatureFlag.upsert({name: "show_additional_expenses", enabled: "false"}, unique_by: :name)` disable additional expenses  
+##### Send a supervisor weekly digest email(opens in new tab)  
+&ensp;&ensp;`SupervisorMailer.weekly_digest(Supervisor.first).deliver_now`  
+##### Delete all active storage attachments  
+&ensp;&ensp;`ActiveStorage::Attachment.all.each { |attachment| attachment.purge }`  
+##### Set the court report template for a `casa_org`
+&ensp;&ensp;`casa_org.court_report_template.attach(io: File.new(PATH TO DOCUMENT), filename: "document.docx")`  
+  
+#### Features
+##### Additional Expenses
+&ensp;&ensp;`FeatureFlag.upsert({name: "show_additional_expenses", enabled: "true"}, unique_by: :name)` enable  
+&ensp;&ensp;`FeatureFlag.upsert({name: "show_additional_expenses", enabled: "false"}, unique_by: :name)` disable  
 
 ## URLs
 http://localhost:3000/rails/mailers An index of examples of every type of email
