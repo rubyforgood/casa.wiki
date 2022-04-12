@@ -14,7 +14,8 @@
     npm run test:cypress --exit-code 0
 
 ## Rails Console Commands
-`SupervisorMailer.weekly_digest(Supervisor.first).deliver_now` send a supervisor weekly digest email(opens in new tab)  
+#### send a supervisor weekly digest email(opens in new tab)  
+  `SupervisorMailer.weekly_digest(Supervisor.first).deliver_now`   
 `ActiveStorage::Attachment.all.each { |attachment| attachment.purge }` delete all active storage attachments  
 `casa_org.court_report_template.attach(io: File.new(PATH TO DOCUMENT), filename: "document.docx")` set the court report template for `casa_org`  
 
