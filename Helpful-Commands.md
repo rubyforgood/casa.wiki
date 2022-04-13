@@ -1,5 +1,6 @@
-## Terminal Commands
-`rails c` open the rails console  
+## Terminal Commands  
+##### open the rails console
+&ensp;&ensp;`rails c`  
 `rails s` start the app locally  
 `rails routes`  list all website routes  
 `rake after_party:run` run [afterparty](https://github.com/theSteveMitchell/after_party) tasks  
