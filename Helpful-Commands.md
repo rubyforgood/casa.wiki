@@ -19,7 +19,7 @@
 ##### run cypress tests
     bundle exec rails server -b 0.0.0.0 -p 4040
     npm run test:cypress --exit-code 0
-#### Javascript  
+### Javascript  
 ##### Run [jest](https://jestjs.io/) tests  
 &ensp;&ensp;`yarn test`  
 ## Rails Console Commands
