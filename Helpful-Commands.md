@@ -9,8 +9,6 @@
 &ensp;&ensp;`rake after_party:run`
 ##### Reset Your Test Database  
 &ensp;&ensp;`rake db:reset`  
-##### Run [jest](https://jestjs.io/) tests  
-&ensp;&ensp;`yarn test`  
 ##### Open the Rails Console in the Production Environment(requires heroku access)  
 &ensp;&ensp;`heroku run rails c --app casa-production`  
 ##### Truncate database and reseed(requires heroku access)
@@ -21,7 +19,9 @@
 ##### run cypress tests
     bundle exec rails server -b 0.0.0.0 -p 4040
     npm run test:cypress --exit-code 0
-
+#### Javascript  
+##### Run [jest](https://jestjs.io/) tests  
+&ensp;&ensp;`yarn test`  
 ## Rails Console Commands
 ##### Send a supervisor weekly digest email(opens in new tab)  
 &ensp;&ensp;`SupervisorMailer.weekly_digest(Supervisor.first).deliver_now`  
