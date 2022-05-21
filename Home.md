@@ -14,6 +14,7 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
 [Creating a testing environment for github actions bots](https://github.com/rubyforgood/casa/wiki/Creating-a-testing-environment-for-github-actions-bots)  
 [Editing .docx templates](https://github.com/rubyforgood/casa/wiki/How-to-edit-docx-templates---word-document-court-report)  
 [Helpful Commands](https://github.com/rubyforgood/casa/wiki/Helpful-Commands)  
+[Keeping Branches/Forks Updated with the "main" Branch)](https://github.com/rubyforgood/casa/wiki/Keeping-Branch-Forks-Updated-with-the-%22main%22-Branch)
 [Non Development Environments](https://github.com/rubyforgood/casa/wiki/Non-development-environments)
 # Troubleshooting
  - [Heroku Row Limit Exceeded?](https://github.com/rubyforgood/casa/wiki/heroku-row-limit-exceeded)
