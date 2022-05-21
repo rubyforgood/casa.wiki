@@ -10,11 +10,14 @@
 ##### Reset Your Test Database  
 &ensp;&ensp;`rake db:reset`  
 ##### Run [jest](https://jestjs.io/) tests  
-`yarn test`  
-`heroku run rails c --app casa-production` Open the rails console in the production environment(requires heroku access)  
-`heroku run "DISABLE_DATABASE_ENVIRONMENT_CHECK=1 rails db:seed:replant --trace" --app casa-qa` Truncate the QA database and reseed(requires heroku access)  
-`heroku run "DISABLE_DATABASE_ENVIRONMENT_CHECK=1 rails db:seed:replant --trace" --app casa-r4g-staging` Truncate the Staging database and reseed(requires heroku access)  
-`bundle exec rpsec <PATH>` run all tests in a file or all tests in a directory
+&ensp;&ensp;`yarn test`  
+##### Open the Rails Console in the Production Environment(requires heroku access)  
+&ensp;&ensp;`heroku run rails c --app casa-production`  
+##### Truncate database and reseed(requires heroku access)
+&ensp;&ensp;`heroku run "DISABLE_DATABASE_ENVIRONMENT_CHECK=1 rails db:seed:replant --trace" --app casa-qa` in QA  
+&ensp;&ensp;`heroku run "DISABLE_DATABASE_ENVIRONMENT_CHECK=1 rails db:seed:replant --trace" --app casa-r4g-staging` in Staging  
+##### Run All Tests in a File or All Tests in a Directory  
+&ensp;&ensp;`bundle exec rpsec <PATH>`  
 ##### run cypress tests
     bundle exec rails server -b 0.0.0.0 -p 4040
     npm run test:cypress --exit-code 0
