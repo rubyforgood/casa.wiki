@@ -1,11 +1,12 @@
 ## Terminal Commands  
 ##### Open the Rails Console
 &ensp;&ensp;`rails c`  
-##### start the app locally  
+##### Start the App Locally  
 &ensp;&ensp;`rails s`  
-##### list all website routes
+##### List All Website Routes
 &ensp;&ensp;`rails routes`  
-`rake after_party:run` run [afterparty](https://github.com/theSteveMitchell/after_party) tasks  
+##### Run [Afterparty](https://github.com/theSteveMitchell/after_party) Tasks
+&ensp;&ensp;`rake after_party:run`  
 `rake db:reset` reset your test data  
 `yarn test`  lint javascript and run [jest](https://jestjs.io/)  
 `heroku run rails c --app casa-production` Open the rails console in the production environment(requires heroku access)  
