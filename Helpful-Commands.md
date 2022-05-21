@@ -9,7 +9,7 @@
 &ensp;&ensp;`rake after_party:run`
 ##### Reset Your Test Database  
 &ensp;&ensp;`rake db:reset`  
-##### Lint Javascript and Run [jest](https://jestjs.io/)
+##### Run [jest](https://jestjs.io/) tests  
 `yarn test`  
 `heroku run rails c --app casa-production` Open the rails console in the production environment(requires heroku access)  
 `heroku run "DISABLE_DATABASE_ENVIRONMENT_CHECK=1 rails db:seed:replant --trace" --app casa-qa` Truncate the QA database and reseed(requires heroku access)  
