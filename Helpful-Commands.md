@@ -24,7 +24,7 @@
   
 #### Features
 ##### Additional Expenses
-&ensp;&ensp;`FeatureFlag.upsert({name: "show_additional_expenses", enabled: "true"}, unique_by: :name)` enable  
+&ensp;&ensp;`FeatureFlagService.enable!("show_additional_expenses")` enable  
 &ensp;&ensp;`FeatureFlag.upsert({name: "show_additional_expenses", enabled: "false"}, unique_by: :name)` disable  
 
 ## URLs
