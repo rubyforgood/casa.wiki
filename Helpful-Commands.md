@@ -22,6 +22,9 @@
 ### Javascript  
 ##### Run [jest](https://jestjs.io/) tests  
 &ensp;&ensp;`yarn test`  
+##### Lint  
+&ensp;&ensp;`yarn lint` show linting errors  
+&ensp;&ensp;`yarn lint:fix` try to automatically fix as many linting errors as possible  
 ## Rails Console Commands
 ##### Send a supervisor weekly digest email(opens in new tab)  
 &ensp;&ensp;`SupervisorMailer.weekly_digest(Supervisor.first).deliver_now`  
