@@ -28,7 +28,7 @@
 #### Features
 ##### Additional Expenses
 &ensp;&ensp;`FeatureFlagService.enable!("show_additional_expenses")` enable  
-&ensp;&ensp;`FeatureFlag.upsert({name: "show_additional_expenses", enabled: "false"}, unique_by: :name)` disable  
+&ensp;&ensp;`FeatureFlagService.disable!("show_additional_expenses")` disable  
 
 ## URLs
 http://localhost:3000/rails/mailers An index of examples of every type of email
