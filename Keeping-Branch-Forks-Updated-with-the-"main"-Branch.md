@@ -1,6 +1,6 @@
 [Keeping a Fork up to Date](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork).  
 
-## Keeping a Branch up to Date  
+### Keeping a Branch up to Date  
 You have two options:
  1. The first is a merge, but this creates an extra commit for the merge.
 Checkout each branch:  
