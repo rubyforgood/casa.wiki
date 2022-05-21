@@ -1,7 +1,8 @@
 ## Terminal Commands  
 ##### open the rails console
 &ensp;&ensp;`rails c`  
-`rails s` start the app locally  
+##### start the app locally  
+&ensp;&ensp;`rails s`  
 `rails routes`  list all website routes  
 `rake after_party:run` run [afterparty](https://github.com/theSteveMitchell/after_party) tasks  
 `rake db:reset` reset your test data  
