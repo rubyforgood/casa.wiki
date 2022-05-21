@@ -3,7 +3,8 @@
 &ensp;&ensp;`rails c`  
 ##### start the app locally  
 &ensp;&ensp;`rails s`  
-`rails routes`  list all website routes  
+##### list all website routes
+&ensp;&ensp;`rails routes`  
 `rake after_party:run` run [afterparty](https://github.com/theSteveMitchell/after_party) tasks  
 `rake db:reset` reset your test data  
 `yarn test`  lint javascript and run [jest](https://jestjs.io/)  
