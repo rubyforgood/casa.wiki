@@ -6,9 +6,11 @@
 ##### List All Website Routes
 &ensp;&ensp;`rails routes`  
 ##### Run [Afterparty](https://github.com/theSteveMitchell/after_party) Tasks
-&ensp;&ensp;`rake after_party:run`  
-`rake db:reset` reset your test data  
-`yarn test`  lint javascript and run [jest](https://jestjs.io/)  
+&ensp;&ensp;`rake after_party:run`
+##### Reset Your Test Database  
+&ensp;&ensp;`rake db:reset`  
+##### Lint Javascript and Run [jest](https://jestjs.io/)
+`yarn test`  
 `heroku run rails c --app casa-production` Open the rails console in the production environment(requires heroku access)  
 `heroku run "DISABLE_DATABASE_ENVIRONMENT_CHECK=1 rails db:seed:replant --trace" --app casa-qa` Truncate the QA database and reseed(requires heroku access)  
 `heroku run "DISABLE_DATABASE_ENVIRONMENT_CHECK=1 rails db:seed:replant --trace" --app casa-r4g-staging` Truncate the Staging database and reseed(requires heroku access)  
