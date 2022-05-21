@@ -1,5 +1,5 @@
 ## Terminal Commands  
-##### open the rails console
+##### Open the Rails Console
 &ensp;&ensp;`rails c`  
 ##### start the app locally  
 &ensp;&ensp;`rails s`  
