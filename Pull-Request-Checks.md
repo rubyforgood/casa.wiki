@@ -10,5 +10,9 @@
 ### rspec
 &ensp;&ensp;Checks if the vast majority of tests pass  
 
+### spec checker  
+&ensp;&ensp;Checks if each ruby file in `app/` has a corresponding test file in `spec/`.  
+&ensp;&ensp;Files in `app/controllers` should be tested with a `spec/request` test
+
 ### standardrb
 &ensp;&ensp;Checks if ruby files are linted
