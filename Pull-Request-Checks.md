@@ -1,6 +1,10 @@
 ### brakeman  
 &ensp;&ensp;Checks for rails vulnerabilities  
 
+### codeclimate  
+&ensp;&ensp;Checks code for maintainability.  
+&ensp;&ensp;Treat this check like warnings.  
+
 ### CodeQL
 &ensp;&ensp;Checks for vulnerabilities in code  
 
