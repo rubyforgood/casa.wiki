@@ -15,7 +15,7 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
 [Creating a testing environment for github actions bots](Creating-a-testing-environment-for-github-actions-bots)  
 [Editing .docx templates](How-to-edit-docx-templates---word-document-court-report)  
 [Helpful Commands](Helpful-Commands)  
-[Keeping Branches/Forks Updated with the "main" Branch)](Keeping-Branch-Forks-Updated-with-the-%22main%22-Branch)
+[Keeping Branches/Forks Updated with the "main" Branch)](Keeping-Branch-Forks-Updated-with-the-%22main%22-Branch)  
 [Non Development Environments](Non-development-environments)
 # Troubleshooting
  - [Heroku Row Limit Exceeded?](heroku-row-limit-exceeded)
