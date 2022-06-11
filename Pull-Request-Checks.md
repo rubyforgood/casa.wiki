@@ -11,6 +11,9 @@
 ### docker
 &ensp;&ensp;Checks if all the tests pass in the docker environment  
   
+### factory bot lint
+&ensp;&ensp;Checks if the [factories](https://github.com/thoughtbot/factory_bot/blob/master/GETTING_STARTED.md#defining-factories) are valid  
+
 ### rspec
 &ensp;&ensp;Checks if the vast majority of tests pass  
 
