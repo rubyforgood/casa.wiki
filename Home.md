@@ -3,6 +3,7 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
 # Getting Started
  - [Testing](https://github.com/rubyforgood/casa/wiki/Testing)
  - [Overall Workflow](https://github.com/rubyforgood/casa/wiki/Our-process)
+ - [Pull Request Checks](Pull-Request-Checks)
 # Code Documentation  
 ### Database
  - [Database Diagram](https://github.com/rubyforgood/casa/wiki/Database-diagram)  
