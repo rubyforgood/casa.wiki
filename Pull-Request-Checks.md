@@ -14,6 +14,9 @@
 ### factory bot lint
 &ensp;&ensp;Checks if the [factories](https://github.com/thoughtbot/factory_bot/blob/master/GETTING_STARTED.md#defining-factories) are valid  
 
+### filetype labeler  
+&ensp;&ensp;Labels the pull request based on what files were changed  
+
 ### rspec
 &ensp;&ensp;Checks if the vast majority of tests pass  
 
