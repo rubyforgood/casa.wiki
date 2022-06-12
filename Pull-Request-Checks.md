@@ -1,4 +1,4 @@
-Besides codeclimate, all configuration for these checks are located in `.github/workflows/`  
+Besides codeclimate, all configuration for these checks are located in [`.github/workflows/`](https://github.com/rubyforgood/casa/tree/main/.github/workflows)  
 
 ### brakeman  
 &ensp;&ensp;Checks for rails vulnerabilities  
