@@ -6,7 +6,7 @@ In general, the project leads check on open PRs several times a week. PRs with a
 
 [See a list of project leads here](https://github.com/rubyforgood/casa/wiki/Who's-who%3F)
 
-Once the PR is merged, the github issue will auto-move itself from the “in progress” column to the “in QA” column on the board https://github.com/rubyforgood/casa/projects/1
+Once the PR is merged, the github issue will auto-move itself from the “in progress” column to the “in QA” column on [the project board](https://github.com/rubyforgood/casa/projects/1)
 
 Then every friday afternoon we check that everything works and deploy, and move everything in “merged to QA” to “Done”. If something is broken or could be better we record it and make new tickets.  
 
