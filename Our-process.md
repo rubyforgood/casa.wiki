@@ -4,7 +4,7 @@ After an issue is taken following the procedure in [CONTRIBUTING.md](https://git
 
 In general, the project leads check on open PRs several times a week. PRs with a green build will get either an approval or a maintainer request-for-changes within a day or two.
 
-The leads are: https://github.com/rubyforgood/casa/wiki/Who's-who%3F 
+[See a list of project leads here](https://github.com/rubyforgood/casa/wiki/Who's-who%3F)
 
 Once the PR is merged, the github issue will auto-move itself from the “in progress” column to the “in QA” column on the board https://github.com/rubyforgood/casa/projects/1
 
