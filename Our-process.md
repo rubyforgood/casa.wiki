@@ -10,7 +10,7 @@ Once the PR is merged, the github issue will auto-move itself from the “in pro
 
 Then every friday afternoon we check that everything works and deploy, and move everything in “merged to QA” to “Done”. If something is broken or could be better we record it and make new tickets.  
 
-Please do check in on [slack](https://rubyforgood.herokuapp.com/) if something feels slow or stuck! Or if you want more-realtime-ish help with figuring out a merge conflict or a test or a requirement or something. Github comments are good but slack is faster.
+Please do check in on [slack](https://rubyforgood.herokuapp.com/) if something feels slow or stuck! Slack is the fastest way to get quick feedback. Usually faster than github comments.
 
 If a maintainer merges a PR but there are still comments for cleanup for the PR, the maintainer should make sure that a new github issue is created for cleanup and assigned to the PR creator (the PR creator can do this if that's easier... but the maintainer is responsible for making sure it happens)
 If the PR creator doesn't have time/interest in doing the cleanup, put the cleanup issue back into the general todo queue
