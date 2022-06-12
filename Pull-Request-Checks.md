@@ -24,7 +24,7 @@ Besides codeclimate, all configuration for these checks are located in [`.github
 
 ### spec checker  
 &ensp;&ensp;Checks if each ruby file in `app/` has a corresponding test file in `spec/`.  
-&ensp;&ensp;Files in `app/controllers` should be tested with a `spec/request` test
+&ensp;&ensp;Files in `app/controllers/` should be tested with a `spec/request` test
 
 ### standardrb
 &ensp;&ensp;Checks if ruby files are linted
