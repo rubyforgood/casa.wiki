@@ -1,7 +1,6 @@
-You don't need to read this! :) Feel free to pick up an issue (as long as no one else is in the "Assigned to" section) or open a PR without an issue. 
+The details of our project management process will be irrelevant for pull request creation. Feel free to skip this article.  
 
-This is just an explanation of more of the details, as they stand now. This will get out of date over time! If it is wrong, please update it.
-
+After an issue is taken following the procedure in [CONTRIBUTING.md](https://github.com/rubyforgood/casa/blob/main/doc/CONTRIBUTING.md), and a pull request is made, 
 
 In general, the project leads check on open PRs every day. PRs with a green build will get either an approval or a maintainer request-for-changes within a day or two.
 
