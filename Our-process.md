@@ -2,7 +2,7 @@ The details of our project management process will be irrelevant for pull reques
 
 After an issue is taken following the procedure in [CONTRIBUTING.md](https://github.com/rubyforgood/casa/blob/main/doc/CONTRIBUTING.md), and a pull request is made, project leads will start looking at the pull request.
 
-In general, the project leads check on open PRs every day. PRs with a green build will get either an approval or a maintainer request-for-changes within a day or two.
+In general, the project leads check on open PRs several times a week. PRs with a green build will get either an approval or a maintainer request-for-changes within a day or two.
 
 The leads are: https://github.com/rubyforgood/casa/wiki/Who's-who%3F 
 
