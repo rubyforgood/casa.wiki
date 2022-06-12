@@ -8,7 +8,7 @@ The leads are: https://github.com/rubyforgood/casa/wiki/Who's-who%3F
 
 Once the PR is merged, the github issue will auto-move itself from the “in progress” column to the “in QA” column on the board https://github.com/rubyforgood/casa/projects/1
 
-Then every friday afternoon we check that everything works and deploy, and move everything in “merged to QA” to “Done”
+Then every friday afternoon we check that everything works and deploy, and move everything in “merged to QA” to “Done”. If something is broken or could be better we record it and make new tickets.  
 
 Please do check in on slack if something feels slow or stuck! Or if you want more-realtime-ish help with figuring out a merge conflict or a test or a requirement or something. Github comments are good but slack is faster.
 
