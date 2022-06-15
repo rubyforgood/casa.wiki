@@ -7,7 +7,6 @@ This was current as of 30 April 2021
 
 **Current PMs**
 * https://github.com/CovenantHuman 
-* https://github.com/DirkCionci
 
 **[Ruby for Good](https://rubyforgood.org/) 💖**
 * https://github.com/seanmarcia
@@ -22,3 +21,4 @@ This was current as of 30 April 2021
 * https://github.com/priyankaerao 
 * https://github.com/talya19 
 * https://github.com/polygee
+* https://github.com/DirkCionci
