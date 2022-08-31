@@ -1,4 +1,10 @@
 ```
+   1) /casa_cases as a volunteer GET /index shows only duties from the user
+     Failure/Error: expect(response.body).not_to include(other.decorate.truncate_notes)
+       expected "<!DOCTYPE html>\n<html>\n<head>\n  <title>CASA Volunteer Tracking</title>\n\n  \n  \n\n  <meta name=...block (4 levels) in <top (required)>'\\n\\n\");\n  }\n}\n\n/*]]>*/</script>\n\n\n</body>\n</html>\n" not to include "<p>Bring in that floating fat man, the Baron!</p>"
+     # ./spec/requests/casa_cases_spec.rb:555:in `block (4 levels) in <top (required)>'
+```
+```
    1) CasaOrg generate_contact_types_and_hearing_types generates default contact type groups matches default contact type groups
      Failure/Error: expect(groups_hash).to match_array(ContactTypeGroup::DEFAULT_CONTACT_TYPE_GROUPS.stringify_keys)
 
