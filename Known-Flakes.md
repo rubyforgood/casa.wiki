@@ -34,3 +34,25 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:293:in `quit'
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:516:in `block in setup_exit_handler'
 ```
+### CSV Quotes Flake  
+Issue: https://github.com/rubyforgood/casa/issues/3877  
+```
+
+  1) LearningHoursExportCsvService#perform returns a csv as string with larning hours
+     Failure/Error:
+       expect(result).to eq("Volunteer Name,Learning Hours Title,Learning Hours Type,Duration,Date Of Learning\n" \
+         "#{user.display_name},#{learning_hour.name},#{learning_hour.learning_type},2:30,2022-06-20\n")
+
+       expected: "Volunteer Name,Learning Hours Title,Learning Hours Type,Duration,Date Of Learning\nUser 846,Those Barren Leaves, Thrones, Dominations,other,2:30,2022-06-20\n"
+            got: "Volunteer Name,Learning Hours Title,Learning Hours Type,Duration,Date Of Learning\nUser 846,\"Those Barren Leaves, Thrones, Dominations\",other,2:30,2022-06-20\n"
+
+       (compared using ==)
+
+       Diff:
+       @@ -1,3 +1,3 @@
+        Volunteer Name,Learning Hours Title,Learning Hours Type,Duration,Date Of Learning
+       -User 846,Those Barren Leaves, Thrones, Dominations,other,2:30,2022-06-20
+       +User 846,"Those Barren Leaves, Thrones, Dominations",other,2:30,2022-06-20
+     # ./spec/services/learning_hours_export_csv_service_spec.rb:17:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
