@@ -62,3 +62,23 @@ Issue: https://github.com/rubyforgood/casa/issues/3877
      # ./spec/services/learning_hours_export_csv_service_spec.rb:17:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
+```
+  1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
+     Failure/Error: sleep 0.025 while not_include_fields?(model, result, fields)
+
+     Timeout::Error:
+       execution expired
+     # ./spec/support/csv_exporter_helper.rb:6:in `sleep'
+     # ./spec/support/csv_exporter_helper.rb:6:in `block in wait_for_csv_parse'
+     # /usr/local/bundle/gems/timeout-0.3.0/lib/timeout.rb:179:in `block in timeout'
+     # /usr/local/bundle/gems/timeout-0.3.0/lib/timeout.rb:36:in `block in catch'
+     # /usr/local/bundle/gems/timeout-0.3.0/lib/timeout.rb:36:in `catch'
+     # /usr/local/bundle/gems/timeout-0.3.0/lib/timeout.rb:36:in `catch'
+     # /usr/local/bundle/gems/timeout-0.3.0/lib/timeout.rb:188:in `timeout'
+     # ./spec/support/csv_exporter_helper.rb:5:in `wait_for_csv_parse'
+     # ./spec/models/learning_hours_report_spec.rb:23:in `block (5 levels) in <top (required)>'
+     # ./spec/models/learning_hours_report_spec.rb:22:in `each'
+     # ./spec/models/learning_hours_report_spec.rb:22:in `each_with_index'
+     # ./spec/models/learning_hours_report_spec.rb:22:in `block (4 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
