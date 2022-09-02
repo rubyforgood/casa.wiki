@@ -1,4 +1,4 @@
-RSpec Failure
+### RSpec Failure
 ```
    1) /casa_cases as a volunteer GET /index shows only duties from the user
      Failure/Error: expect(response.body).not_to include(other.decorate.truncate_notes)
