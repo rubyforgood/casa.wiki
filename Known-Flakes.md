@@ -84,3 +84,15 @@ Issue: https://github.com/rubyforgood/casa/issues/3877
        expected "<!DOCTYPE html>\n<html>\n<head>\n  <title>CASA Volunteer Tracking</title>\n\n  \n  \n\n  <meta name=...block (4 levels) in <top (required)>'\\n\\n\");\n  }\n}\n\n/*]]>*/</script>\n\n\n</body>\n</html>\n" not to include "<p>Bring in that floating fat man, the Baron!</p>"
      # ./spec/requests/casa_cases_spec.rb:555:in `block (4 levels) in <top (required)>'
 ```
+### Reimbursement Datatable Sorted Order Flake
+```
+   1) ReimbursementDatatable multiple record handling order by miles driven behaves like a sorted results set explicit ascending order should order correctly
+     Failure/Error: expect(first_result[:id]).to eq(sorted_case_contacts.first.id.to_s)
+
+       expected: "80"
+            got: "86"
+
+       (compared using ==)
+     Shared Example Group: "a sorted results set" called from ./spec/datatables/reimbursement_datatable_spec.rb:158
+     # ./spec/datatables/reimbursement_datatable_spec.rb:33:in `block (4 levels) in <top (required)>'
+```
