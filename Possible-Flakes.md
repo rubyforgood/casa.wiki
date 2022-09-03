@@ -282,3 +282,19 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
 Finished in 4 minutes 15.8 seconds (files took 9.27 seconds to load)
 2174 examples, 1 failure, 12 pending
 ```
+
+### Rspec Create Case Contact Form Too Many Created Records
+```
+   1) case_contacts/new volunteer user submits the form when note is added and confirmed
+     Failure/Error:
+       expect {
+         click_on "Continue Submitting"
+       }.to change(CaseContact, :count).by(1)
+
+       expected `CaseContact.count` to have changed by 1, but was changed by 2
+
+     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_case_contacts_new_volunteer_user_submits_the_form_when_note_is_added_and_confirmed_321.png
+
+
+     # ./spec/system/case_contacts/new_spec.rb:437:in `block (3 levels) in <top (required)>'
+```
