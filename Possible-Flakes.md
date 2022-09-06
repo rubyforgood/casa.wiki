@@ -87,3 +87,25 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
      # ./spec/models/learning_hours_report_spec.rb:22:in `each_with_index'
      # ./spec/models/learning_hours_report_spec.rb:22:in `block (4 levels) in <top (required)>'
 ```
+### Docker Case Contact Report too many records changed
+```
+   1) CaseContactReport filter behavior contact type group filter functionality 3 contacts each with 1 contact type groups: Legal, Placement and 1 random when select 1 contact type group returns 1 case contact whose contact_types belong to that group
+     Failure/Error: expect(report.case_contacts.length).to eq(1)
+
+       expected: 1
+            got: 2
+
+       (compared using ==)
+     # ./spec/models/case_contact_report_spec.rb:271:in `block (6 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+
+  2) CaseContactReport filter behavior contact type group filter functionality 3 contacts each with 1 contact type groups: Legal, Placement and 1 random when select prompt option (value is empty) and 1 contact type group returns 1 case contact whose contact_types belong to that group
+     Failure/Error: expect(report.case_contacts.length).to eq(1)
+
+       expected: 1
+            got: 2
+
+       (compared using ==)
+     # ./spec/models/case_contact_report_spec.rb:281:in `block (6 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
