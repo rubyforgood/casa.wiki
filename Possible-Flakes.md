@@ -74,3 +74,16 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
      Shared Example Group: "a sorted results set" called from ./spec/datatables/reimbursement_datatable_spec.rb:158
      # ./spec/datatables/reimbursement_datatable_spec.rb:33:in `block (4 levels) in <top (required)>'
 ```
+
+### Rspec Learning Hour Report no method error
+```
+   1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
+     Failure/Error: wait_for_csv_parse(learning_hour, result[index + 1], %i[name learning_type])
+
+     NoMethodError:
+       undefined method `wait_for_csv_parse' for #<RSpec::ExampleGroups::LearningHoursReport::ToCsv::WhenThereAreLearningHours "includes all learning hours" (./spec/models/learning_hours_report_spec.rb:20)>
+     # ./spec/models/learning_hours_report_spec.rb:23:in `block (5 levels) in <top (required)>'
+     # ./spec/models/learning_hours_report_spec.rb:22:in `each'
+     # ./spec/models/learning_hours_report_spec.rb:22:in `each_with_index'
+     # ./spec/models/learning_hours_report_spec.rb:22:in `block (4 levels) in <top (required)>'
+```
