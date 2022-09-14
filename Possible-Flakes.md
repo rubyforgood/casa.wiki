@@ -75,7 +75,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
      # ./spec/datatables/reimbursement_datatable_spec.rb:33:in `block (4 levels) in <top (required)>'
 ```
 
-### Rspec Learning Hour Report no method error
+### Rspec Learning Hour Report no method error x2
 ```
    1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
      Failure/Error: wait_for_csv_parse(learning_hour, result[index + 1], %i[name learning_type])
