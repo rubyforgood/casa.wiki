@@ -1,3 +1,5 @@
+## How to test new github actions
+
 1. Create a new repo on github
 1. Create a repo locally
    - `mkdir github-actions-test-repo`

@@ -35,4 +35,13 @@ To toggle seeing actual mergefields text press `alt` + `f9`
 Sometimes syntax errors aren't detected by sablon and the document generated from the template comes out incorrectly. It's best to only add 1 or 2 instructions at a time then test.
 
 ### Environment
-Microsoft Office 2007 is the earliest version supporting .docx files 
+Microsoft Office 2007 is the earliest version supporting .docx files
+
+### Previous work:
+
+1. https://github.com/rubyforgood/casa/issues/2265
+1. https://github.com/rubyforgood/casa/pull/1942
+1. https://github.com/rubyforgood/casa/issues/1826
+
+
+https://github.com/rubyforgood/casa/wiki/How-to-edit-docx-templates 
