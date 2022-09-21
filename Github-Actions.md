@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [How to test new github actions](#how-to-test-new-github-actions)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## How to test new github actions
 
 1. Create a new repo on github

@@ -4,6 +4,7 @@
 
 - [❗❗❗Heads Up❗❗❗](#heads-up)
 - [Environment](#environment)
+- [Previous work:](#previous-work)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
