@@ -6,13 +6,14 @@ This was current as of 30 April 2021
 * https://github.com/FireLemons
 
 **Current PMs**
-* https://github.com/CovenantHuman 
+* PMs needed!
 
 **[Ruby for Good](https://rubyforgood.org/) 💖**
 * https://github.com/seanmarcia
 
 **Emeritus:**
 * https://github.com/Zrrrpy - PM 💖💪✨
+* https://github.com/CovenantHuman - PM 💖💪✨
 * https://github.com/abachman
 * https://github.com/Thrillberg
 * https://github.com/tundal45
