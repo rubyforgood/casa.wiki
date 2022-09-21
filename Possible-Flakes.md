@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [LearningHours Timeout Docker](#learninghours-timeout-docker)
+- [RSpec Failure](#rspec-failure)
+- [RSpec Reimbursement Datatable Sorted Order](#rspec-reimbursement-datatable-sorted-order)
+- [Rspec Learning Hour Report no method error x3](#rspec-learning-hour-report-no-method-error-x3)
+- [Docker Case Contact Report too many records changed](#docker-case-contact-report-too-many-records-changed)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ```
    1) CasaOrg generate_contact_types_and_hearing_types generates default contact type groups matches default contact type groups
      Failure/Error: expect(groups_hash).to match_array(ContactTypeGroup::DEFAULT_CONTACT_TYPE_GROUPS.stringify_keys)

@@ -1,3 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [brakeman](#brakeman)
+- [codeclimate](#codeclimate)
+- [CodeQL](#codeql)
+- [docker](#docker)
+- [factory bot lint](#factory-bot-lint)
+- [filetype labeler](#filetype-labeler)
+- [rspec](#rspec)
+- [spec checker](#spec-checker)
+- [standardrb](#standardrb)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Besides codeclimate, all configuration for these checks are located in [`.github/workflows/`](https://github.com/rubyforgood/casa/tree/main/.github/workflows)  
 
 ### brakeman  

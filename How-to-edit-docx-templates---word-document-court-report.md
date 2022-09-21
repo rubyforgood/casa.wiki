@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [❗❗❗Heads Up❗❗❗](#heads-up)
+- [Environment](#environment)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Word document templates are handled by the gem [sablon](https://github.com/senny/sablon)  
 Sablon looks for mergefields in word documents for instructions.
 

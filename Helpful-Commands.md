@@ -1,3 +1,30 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Terminal Commands](#terminal-commands)
+      - [Open the Rails Console](#open-the-rails-console)
+      - [Start the App Locally](#start-the-app-locally)
+      - [List All Website Routes](#list-all-website-routes)
+      - [Run Afterparty Tasks](#run-afterparty-tasks)
+      - [Reset Your Test Database](#reset-your-test-database)
+      - [Open the Rails Console in the Production Environment(requires heroku access)](#open-the-rails-console-in-the-production-environmentrequires-heroku-access)
+      - [Truncate database and reseed(requires heroku access)](#truncate-database-and-reseedrequires-heroku-access)
+      - [Run All Tests in a File or All Tests in a Directory](#run-all-tests-in-a-file-or-all-tests-in-a-directory)
+      - [run cypress tests](#run-cypress-tests)
+  - [Javascript](#javascript)
+      - [Run jest tests](#run-jest-tests)
+      - [Lint](#lint)
+- [Rails Console Commands](#rails-console-commands)
+      - [Send a supervisor weekly digest email(opens in new tab)](#send-a-supervisor-weekly-digest-emailopens-in-new-tab)
+      - [Delete all active storage attachments](#delete-all-active-storage-attachments)
+      - [Set the court report template for a `casa_org`](#set-the-court-report-template-for-a-casa_org)
+    - [Features](#features)
+      - [Additional Expenses](#additional-expenses)
+- [URLs](#urls)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Terminal Commands  
 ##### Open the Rails Console
 &ensp;&ensp;`rails c`  
