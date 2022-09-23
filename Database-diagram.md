@@ -133,23 +133,7 @@ casa_case_id bigint
 emancipation_category_id bigint
 created_at datetime
 updated_at datetime
-casa_cases
--
-case_number string
-transition_aged_youth boolean
-created_at datetime
-updated_at datetime
-casa_org_id bigint
-birth_month_year_youth datetime
-court_date datetime
-court_report_due_date datetime
-hearing_type_id bigint
-active boolean
-judge_id bigint
-court_report_submitted_at datetime
-court_report_status integer
-slug string
-date_in_care datetime
+
 casa_cases_emancipation_options
 -
 casa_case_id bigint
