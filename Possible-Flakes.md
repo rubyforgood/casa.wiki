@@ -67,12 +67,18 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
      # ./spec/models/learning_hours_report_spec.rb:22:in `block (4 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
-### RSpec Failure
+### RSpec Failure x2
 ```
    1) /casa_cases as a volunteer GET /index shows only duties from the user
      Failure/Error: expect(response.body).not_to include(other.decorate.truncate_notes)
        expected "<!DOCTYPE html>\n<html>\n<head>\n  <title>CASA Volunteer Tracking</title>\n\n  \n  \n\n  <meta name=...block (4 levels) in <top (required)>'\\n\\n\");\n  }\n}\n\n/*]]>*/</script>\n\n\n</body>\n</html>\n" not to include "<p>Bring in that floating fat man, the Baron!</p>"
      # ./spec/requests/casa_cases_spec.rb:555:in `block (4 levels) in <top (required)>'
+
+   2) /casa_cases as a volunteer GET /index shows only duties from the user
+     Failure/Error: expect(response.body).not_to include(other.decorate.truncate_notes)
+       expected "<!DOCTYPE html>\n<html>\n<head>\n  <title>CASA Volunteer Tracking</title>\n\n  \n  \n\n  <meta name=...block (4 levels) in <top (required)>'\\n\\n\");\n  }\n}\n\n/*]]>*/</script>\n\n\n</body>\n</html>\n" not to include "<p>The highest function of ecology is understanding consequences.</p>"
+     # ./spec/requests/casa_cases_spec.rb:555:in `block (4 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 ### RSpec Reimbursement Datatable Sorted Order
 ```
