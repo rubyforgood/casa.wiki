@@ -89,10 +89,12 @@ byte_size bigint
 checksum string
 created_at datetime
 service_name string
+
 active_storage_variant_records
 -
 blob_id bigint
 variation_digest string
+
 additional_expenses
 -
 case_contact_id bigint
@@ -100,12 +102,14 @@ other_expense_amount decimal
 other_expenses_describe string
 created_at datetime
 updated_at datetime
+
 addresses
 -
 content string
 user_id bigint
 created_at datetime
 updated_at datetime
+
 all_casa_admins
 -
 email string
@@ -121,12 +125,14 @@ invitation_accepted_at datetime
 invitation_limit integer
 invited_by_id integer
 invited_by_type string
+
 casa_case_contact_types
 -
 contact_type_id bigint
 casa_case_id bigint
 created_at datetime
 updated_at datetime
+
 casa_case_emancipation_categories
 -
 casa_case_id bigint
@@ -134,12 +140,6 @@ emancipation_category_id bigint
 created_at datetime
 updated_at datetime
 
-casa_cases_emancipation_options
--
-casa_case_id bigint
-emancipation_option_id bigint
-created_at datetime
-updated_at datetime
 casa_orgs
 -
 name string
@@ -241,12 +241,7 @@ name string
 mutually_exclusive boolean
 created_at datetime
 updated_at datetime
-emancipation_options
--
-emancipation_category_id bigint
-name string
-created_at datetime
-updated_at datetime
+
 feature_flags
 -
 name string
