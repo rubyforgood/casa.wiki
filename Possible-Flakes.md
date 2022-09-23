@@ -122,7 +122,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### Docker court order changes too much x2
+### Rspec court order changes too much x2
 ```
   1) /casa_cases/:casa_case_id/court_dates/:id PATCH /update court orders when the user tries to make an existing order empty does not update the second order
      Failure/Error:
