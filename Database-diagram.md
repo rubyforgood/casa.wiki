@@ -79,6 +79,7 @@ record_type string
 record_id bigint
 blob_id bigint
 created_at datetime
+
 active_storage_blobs
 -
 key string
@@ -155,6 +156,7 @@ twilio_phone_number string
 twilio_account_sid string
 twilio_api_key_sid string
 twilio_api_key_secret string
+
 case_assignments
 -
 casa_case_id bigint
@@ -163,12 +165,14 @@ active boolean
 created_at datetime
 updated_at datetime
 hide_old_contacts boolean
+
 case_contact_contact_types
 -
 case_contact_id bigint
 contact_type_id bigint
 created_at datetime
 updated_at datetime
+
 case_contacts
 -
 creator_id bigint
@@ -184,6 +188,7 @@ want_driving_reimbursement boolean
 notes string
 deleted_at datetime
 reimbursement_complete boolean
+
 case_court_orders
 -
 casa_case_id bigint
@@ -192,6 +197,7 @@ updated_at datetime
 implementation_status integer
 court_date_id bigint
 text string
+
 checklist_items
 -
 hearing_type_id integer
@@ -200,6 +206,7 @@ category string
 mandatory boolean
 created_at datetime
 updated_at datetime
+
 contact_type_groups
 -
 casa_org_id bigint
@@ -207,6 +214,7 @@ name string
 created_at datetime
 updated_at datetime
 active boolean
+
 contact_types
 -
 contact_type_group_id bigint
@@ -214,6 +222,7 @@ name string
 created_at datetime
 updated_at datetime
 active boolean
+
 court_dates
 -
 date datetime
@@ -222,6 +231,7 @@ created_at datetime
 updated_at datetime
 hearing_type_id bigint
 judge_id bigint
+
 delayed_jobs
 -
 priority integer
@@ -235,6 +245,7 @@ locked_by string
 queue string
 created_at datetime
 updated_at datetime
+
 emancipation_categories
 -
 name string
@@ -248,6 +259,7 @@ name string
 enabled boolean
 created_at datetime
 updated_at datetime
+
 followups
 -
 case_contact_id bigint
@@ -256,6 +268,7 @@ status integer
 created_at datetime
 updated_at datetime
 note text
+
 fund_requests
 -
 submitter_email text
@@ -269,18 +282,21 @@ other_funding_source_sought text
 impact text
 extra_information text
 timestamps text
+
 healths
 -
 latest_deploy_time datetime
 singleton_guard integer
 created_at datetime
 updated_at datetime
+
 hearing_types
 -
 casa_org_id bigint
 name string
 active boolean
 checklist_updated_date string
+
 judges
 -
 casa_org_id bigint
@@ -288,16 +304,19 @@ created_at datetime
 updated_at datetime
 active boolean
 name string
+
 languages
 -
 name string
 casa_org_id bigint
 created_at datetime
 updated_at datetime
+
 languages_users
 -
 language_id bigint
 user_id bigint
+
 learning_hours
 -
 user_id bigint
@@ -308,6 +327,7 @@ duration_hours integer
 occurred_at datetime
 created_at datetime
 updated_at datetime
+
 mileage_rates
 -
 amount decimal
@@ -317,6 +337,7 @@ user_id bigint
 created_at datetime
 updated_at datetime
 casa_org_id bigint
+
 notes
 -
 content string
@@ -325,6 +346,7 @@ notable_type string
 notable_id bigint
 created_at datetime
 updated_at datetime
+
 notifications
 -
 recipient_type string
@@ -334,6 +356,7 @@ params jsonb
 read_at datetime
 created_at datetime
 updated_at datetime
+
 other_duties
 -
 creator_id bigint
@@ -343,16 +366,19 @@ duration_minutes bigint
 notes text
 created_at datetime
 updated_at datetime
+
 patch_note_groups
 -
 value string
 created_at datetime
 updated_at datetime
+
 patch_note_types
 -
 name string
 created_at datetime
 updated_at datetime
+
 patch_notes
 -
 note text
@@ -360,12 +386,14 @@ patch_note_type_id bigint
 patch_note_group_id bigint
 created_at datetime
 updated_at datetime
+
 preference_sets
 -
 user_id bigint
 case_volunteer_columns jsonb
 created_at datetime
 updated_at datetime
+
 sent_emails
 -
 user_id bigint
@@ -375,12 +403,14 @@ category string
 sent_address string
 created_at datetime
 updated_at datetime
+
 sms_notification_events
 -
 name string
 user_type string
 created_at datetime
 updated_at datetime
+
 supervisor_volunteers
 -
 supervisor_id bigint
@@ -388,9 +418,11 @@ volunteer_id bigint
 created_at datetime
 updated_at datetime
 is_active boolean
+
 task_records
 -
 version string
+
 user_reminder_times
 -
 user_id bigint
@@ -398,12 +430,14 @@ reminder_sent datetime
 created_at datetime
 updated_at datetime
 case_contact_types datetime
+
 user_sms_notification_events
 -
 user_id bigint
 sms_notification_event_id bigint
 created_at datetime
 updated_at datetime
+
 users
 -
 email string
