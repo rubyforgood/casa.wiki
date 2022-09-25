@@ -108,6 +108,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
 
 ### Rspec Learning Hour Report no method error x4
 possibly fixed by https://github.com/rubyforgood/casa/pull/3980
+linked issue https://github.com/rubyforgood/casa/issues/3969
 ```
    1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
      Failure/Error: wait_for_csv_parse(learning_hour, result[index + 1], %i[name learning_type])
