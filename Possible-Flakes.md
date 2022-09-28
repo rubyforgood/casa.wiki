@@ -158,7 +158,15 @@ linked issue https://github.com/rubyforgood/casa/issues/3969
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### Rspec
+### Rspec user.case_contacts_for does not raise an error
 
 ```
+  1) User#case_contacts_for does not return case_contacts neither unassigned cases or inactive cases
+     Failure/Error:
+       expect {
+         volunteer.case_contacts_for(inactive_case_assignment.casa_case.id)
+       }.to raise_error(ActiveRecord::RecordNotFound)
+
+       expected ActiveRecord::RecordNotFound but nothing was raised
+     # ./spec/models/user_spec.rb:78:in `block (3 levels) in <top (required)>'
 ```
