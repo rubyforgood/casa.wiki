@@ -157,3 +157,8 @@ linked issue https://github.com/rubyforgood/casa/issues/3969
      # ./spec/requests/court_dates_spec.rb:340:in `block (5 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
+
+### Rspec
+
+```
+```
