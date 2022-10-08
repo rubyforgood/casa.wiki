@@ -144,6 +144,7 @@ linked issue https://github.com/rubyforgood/casa/issues/3969
 ```
 
 ### Rspec court order changes too much x8
+possibly fixed by https://github.com/rubyforgood/casa/pull/4031
 ```
   1) /casa_cases/:casa_case_id/court_dates/:id PATCH /update court orders when the user tries to make an existing order empty does not update the second order
      Failure/Error:
