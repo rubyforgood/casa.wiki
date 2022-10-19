@@ -6,3 +6,5 @@ If you are editing javascript run `yarn build:dev`. This will compile your javas
 Similarly  
 To compile css once, run `yarn build:css`  
 If you are editing javascript run `yarn build:css:dev`. This will compile your css every time you edit a js file.  
+
+Be careful not to run the rake command precompile assets. If you have assets in the public folder, rails will look for assets here instead of `app/assets/builds/` where our assets are expected to be built.
