@@ -159,7 +159,7 @@ possibly fixed by https://github.com/rubyforgood/casa/pull/4031
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### Rspec user.case_contacts_for does not raise an error
+### Rspec user.case_contacts_for does not raise an error x2
 
 ```
   1) User#case_contacts_for does not return case_contacts neither unassigned cases or inactive cases
