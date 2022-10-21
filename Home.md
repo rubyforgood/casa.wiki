@@ -29,7 +29,7 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
 [Editing .docx templates](How-to-edit-docx-templates---word-document-court-report)  
 [Helpful Commands](Helpful-Commands)  
 [Keeping Branches/Forks Updated with the "main" Branch)](Keeping-Branch-Forks-Updated-with-the-%22main%22-Branch)  
-[Non Development Environments](Non-development-environments)
+[Non Development Environments](Non-development-environments)  
 [Working with Frontend Assets](Working-with-Frontend-Assets)
 # Troubleshooting
  - [Heroku Row Limit Exceeded?](heroku-row-limit-exceeded)
