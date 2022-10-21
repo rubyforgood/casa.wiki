@@ -10,7 +10,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-### Docker org generation array mismatch x4
+### Rspec org generation array mismatch x4
 ```
    1) CasaOrg generate_contact_types_and_hearing_types generates default contact type groups matches default contact type groups
      Failure/Error: expect(groups_hash).to match_array(ContactTypeGroup::DEFAULT_CONTACT_TYPE_GROUPS.stringify_keys)
@@ -80,7 +80,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
      # ./spec/models/learning_hours_report_spec.rb:22:in `block (4 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
-### RSpec Failure x4
+### RSpec Failure x5
 ```
    1) /casa_cases as a volunteer GET /index shows only duties from the user
      Failure/Error: expect(response.body).not_to include(other.decorate.truncate_notes)
