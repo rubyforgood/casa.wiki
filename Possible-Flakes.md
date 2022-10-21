@@ -172,11 +172,18 @@ possibly fixed by https://github.com/rubyforgood/casa/pull/4031
      # ./spec/models/user_spec.rb:78:in `block (3 levels) in <top (required)>'
 ```
 
-### [Docker] Expected to find text "2" in "6"
+### [Rspec] Expected to find text "X" in "Y" x2
 ```
   1) all_casa_admin/dashboard/show when authenticated user organization table displays the correct number of users
      Failure/Error: expect(org2_row.find("td:nth(3)")).to have_content("2")
        expected to find text "2" in "6"
      # ./spec/system/all_casa_admins/dashboard/show_spec.rb:60:in `block (4 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+
+
+  1) all_casa_admin/dashboard/show when authenticated user organization table displays the correct number of case contacts
+     Failure/Error: expect(org2_row.find("td:nth(4)")).to have_content("6")
+       expected to find text "6" in "0"
+     # ./spec/system/all_casa_admins/dashboard/show_spec.rb:64:in `block (4 levels) in <top (required)>'
+
 ```
