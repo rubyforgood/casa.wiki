@@ -143,22 +143,6 @@ linked issue https://github.com/rubyforgood/casa/issues/3969
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### Rspec court order changes too much x8
-possibly fixed by https://github.com/rubyforgood/casa/pull/4031
-```
-  1) /casa_cases/:casa_case_id/court_dates/:id PATCH /update court orders when the user tries to make an existing order empty does not update the second order
-     Failure/Error:
-       expect do
-         patch casa_case_court_date_path(casa_case, court_date), params: {court_date: orders_updated}
-       end.not_to(
-         change { court_date.reload.case_court_orders[1].text }
-       )
-
-       expected `court_date.reload.case_court_orders[1].text` not to have changed, but did change from "0-New Order Text Two" to "New Order Text One Updated"
-     # ./spec/requests/court_dates_spec.rb:340:in `block (5 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-```
-
 ### Rspec user.case_contacts_for does not raise an error x2
 
 ```
