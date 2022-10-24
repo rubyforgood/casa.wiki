@@ -171,3 +171,18 @@ linked issue https://github.com/rubyforgood/casa/issues/3969
      # ./spec/system/all_casa_admins/dashboard/show_spec.rb:64:in `block (4 levels) in <top (required)>'
 
 ```
+  
+### [Rspec] New Case Contact changes too many records  
+```
+  1) case_contacts/new volunteer user is successful without a. Miles Driven or driving reimbursement
+     Failure/Error:
+       expect {
+         click_on "Continue Submitting"
+       }.to change(CaseContact, :count).by(1).and change(AdditionalExpense, :count).by(1)
+
+          expected `CaseContact.count` to have changed by 1, but was changed by 2
+
+       ...and:
+
+          expected `AdditionalExpense.count` to have changed by 1, but was changed by 2
+```
