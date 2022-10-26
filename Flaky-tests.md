@@ -2,11 +2,16 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [LearningHours Timeout Docker](#learninghours-timeout-docker)
-- [RSpec Failure](#rspec-failure)
+- [Rspec org generation array mismatch x4](#rspec-org-generation-array-mismatch-x4)
+- [Rspec Failure Outside of Tests x4](#rspec-failure-outside-of-tests-x4)
+- [[Rspec] LearningHours Timeout x5](#rspec-learninghours-timeout-x5)
+- [RSpec Failure x7](#rspec-failure-x7)
 - [RSpec Reimbursement Datatable Sorted Order](#rspec-reimbursement-datatable-sorted-order)
-- [Rspec Learning Hour Report no method error x3](#rspec-learning-hour-report-no-method-error-x3)
+- [Rspec Learning Hour Report no method error x4](#rspec-learning-hour-report-no-method-error-x4)
 - [Docker Case Contact Report too many records changed](#docker-case-contact-report-too-many-records-changed)
+- [Rspec user.case_contacts_for does not raise an error x2](#rspec-usercase_contacts_for-does-not-raise-an-error-x2)
+- [[Rspec] Expected to find text "X" in "Y" x2](#rspec-expected-to-find-text-x-in-y-x2)
+- [[Rspec] New Case Contact changes too many records](#rspec-new-case-contact-changes-too-many-records)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
