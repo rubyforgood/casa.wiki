@@ -191,3 +191,22 @@ linked issue https://github.com/rubyforgood/casa/issues/3969
 
           expected `AdditionalExpense.count` to have changed by 1, but was changed by 2
 ```
+
+### [Rspec] Too Many Contact Type Groups
+```
+  1) CaseContactsController GET new when the case does not have specific contact types assigned assigns all the organizations contact type groups to @current_organization_groups
+     Failure/Error: expect(assigns(:current_organization_groups)).to eq([contact_type_group_one, contact_type_group_two])
+
+       expected: [#<ContactTypeGroup id: 9, casa_org_id: 2, name: "Group 9", created_at: "2022-10-27 19:55:40.24849200...2-10-27 19:55:40.255440000 +0000", updated_at: "2022-10-27 19:55:40.255440000 +0000", active: true>]
+            got: [#<ContactTypeGroup id: 10, casa_org_id: 2, name: "Group 10", created_at: "2022-10-27 19:55:40.255440...2-10-27 19:55:40.248492000 +0000", updated_at: "2022-10-27 19:55:40.248492000 +0000", active: true>]
+
+       (compared using ==)
+
+       Diff:
+       @@ -1,3 +1,3 @@
+       -[#<ContactTypeGroup id: 9, casa_org_id: 2, name: "Group 9", created_at: "2022-10-27 19:55:40.248492000 +0000", updated_at: "2022-10-27 19:55:40.248492000 +0000", active: true>,
+       - #<ContactTypeGroup id: 10, casa_org_id: 2, name: "Group 10", created_at: "2022-10-27 19:55:40.255440000 +0000", updated_at: "2022-10-27 19:55:40.255440000 +0000", active: true>]
+       +[#<ContactTypeGroup id: 10, casa_org_id: 2, name: "Group 10", created_at: "2022-10-27 19:55:40.255440000 +0000", updated_at: "2022-10-27 19:55:40.255440000 +0000", active: true>,
+       + #<ContactTypeGroup id: 9, casa_org_id: 2, name: "Group 9", created_at: "2022-10-27 19:55:40.248492000 +0000", updated_at: "2022-10-27 19:55:40.248492000 +0000", active: true>]
+     # ./spec/controllers/case_contacts_controller_spec.rb:84:in `block (4 levels) in <top (required)>'
+```
