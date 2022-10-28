@@ -27,6 +27,7 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
 [API](https://github.com/rubyforgood/casa/blob/main/doc/API.md)  
 [Creating a testing environment for github actions bots](Github-Actions)  
 [Editing .docx templates](How-to-edit-docx-templates---word-document-court-report)  
+[Getting Github Actions CI to Run Your Rspec Tests](Getting-Github-Actions-CI-to-Run-Your-Rspec-Tests)  
 [Helpful Commands](Helpful-Commands)  
 [Keeping Branches/Forks Updated with the "main" Branch)](Keeping-Branch-Forks-Updated-with-the-%22main%22-Branch)  
 [Non Development Environments](Non-development-environments)  
