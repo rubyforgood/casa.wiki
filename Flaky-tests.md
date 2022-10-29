@@ -280,3 +280,51 @@ Failed examples:
 
 rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as supervisor edits case
 ```
+
+### [RSpec] Case Contact Casa Case Association Mismatch  
+```
+  1) CaseContactsController POST #create with valid params assigns @casa_cases
+     Failure/Error: expect(assigns(:casa_cases)).to eq(volunteer.casa_cases)
+
+       expected: #<ActiveRecord::Associations::CollectionProxy [#<CasaCase id: 293, case_number: "CINA-257", created_a...port_submitted_at: nil, court_report_status: "not_submitted", slug: "cina-256", date_in_care: nil>]>
+            got: #<ActiveRecord::AssociationRelation [#<CasaCase id: 292, case_number: "CINA-256", created_at: "2021-0...port_submitted_at: nil, court_report_status: "not_submitted", slug: "cina-257", date_in_care: nil>]>
+
+       (compared using ==)
+
+       Diff:
+       @@ -1,6 +1,6 @@
+       -[#<CasaCase:0x00007fb19aef31b8
+       -  id: 293,
+       -  case_number: "CINA-257",
+       +[#<CasaCase:0x00007fb19af18bc0
+       +  id: 292,
+       +  case_number: "CINA-256",
+          created_at: Fri, 01 Jan 2021 00:00:00.000000000 UTC +00:00,
+          updated_at: Fri, 01 Jan 2021 00:00:00.000000000 UTC +00:00,
+          casa_org_id: 300,
+
+       @@ -8,11 +8,11 @@
+          active: true,
+          court_report_submitted_at: nil,
+          court_report_status: "not_submitted",
+       -  slug: "cina-257",
+       +  slug: "cina-256",
+          date_in_care: nil>,
+       - #<CasaCase:0x00007fb19aef30a0
+       -  id: 292,
+       -  case_number: "CINA-256",
+       + #<CasaCase:0x00007fb19af18a30
+       +  id: 293,
+       +  case_number: "CINA-257",
+          created_at: Fri, 01 Jan 2021 00:00:00.000000000 UTC +00:00,
+          updated_at: Fri, 01 Jan 2021 00:00:00.000000000 UTC +00:00,
+          casa_org_id: 300,
+       @@ -20,6 +20,6 @@
+          active: true,
+          court_report_submitted_at: nil,
+          court_report_status: "not_submitted",
+       -  slug: "cina-256",
+       +  slug: "cina-257",
+          date_in_care: nil>]
+     # ./spec/controllers/case_contacts_controller_spec.rb:139:in `block (4 levels) in <top (required)>'
+```
