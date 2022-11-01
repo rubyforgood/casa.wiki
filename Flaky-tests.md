@@ -15,7 +15,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-### Rspec org generation array mismatch x5
+### Rspec org generation array mismatch x6
 ```
    1) CasaOrg generate_contact_types_and_hearing_types generates default contact type groups matches default contact type groups
      Failure/Error: expect(groups_hash).to match_array(ContactTypeGroup::DEFAULT_CONTACT_TYPE_GROUPS.stringify_keys)
@@ -64,7 +64,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:293:in `quit'
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:516:in `block in setup_exit_handler'
 ```
-### [Rspec] LearningHours Timeout x5
+### [Rspec] LearningHours Timeout x6
 ```
   1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
      Failure/Error: sleep 0.025 while not_include_fields?(model, result, fields)
