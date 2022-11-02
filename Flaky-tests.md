@@ -336,3 +336,12 @@ rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as su
        Expected UserPolicy not to grant add_language? on #<Volunteer:0x00007fb930f511a8> but add_language? was granted
      # ./spec/policies/user_policy_spec.rb:79:in `block (4 levels) in <top (required)>'
 ```
+
+### [Docker] Edit CASA Case logged in as supervisor views deactivated case
+```
+  1) Edit CASA Case logged in as supervisor views deactivated case
+     Failure/Error: expect(page).not_to have_text("Day")
+       expected not to find text "Day" in "Please enable javascript\nThis app requires javascript to work\nMenu\nInbox Supervisors Volunteers Other Duties Cases\nLocation CASA Org 510 Role Supervisor\nEdit Profile Generate Court Reports Export Data Prof. Dayle McCullough email693@example.com Log out\nEditing CINA-395\nCase was deactivated on: 11-01-2022\n© CASA / Volunteer Tracking Built by Ruby For Good Report a site issue SMS Terms & Conditions"
+     # ./spec/system/casa_cases/edit_spec.rb:224:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
