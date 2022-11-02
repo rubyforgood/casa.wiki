@@ -16,6 +16,9 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ### Rspec org generation array mismatch x7
+
+Possibly fixed by https://github.com/rubyforgood/casa/pull/4158
+
 ```
    1) CasaOrg generate_contact_types_and_hearing_types generates default contact type groups matches default contact type groups
      Failure/Error: expect(groups_hash).to match_array(ContactTypeGroup::DEFAULT_CONTACT_TYPE_GROUPS.stringify_keys)
