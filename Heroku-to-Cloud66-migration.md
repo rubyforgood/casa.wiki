@@ -1,11 +1,10 @@
-I'm gonna start a list for migrating off of heroku
-Heroku
-Copy all environment variables (maybe save them to our 1pass vault)
-Azure / Cloud66
-Set up environment variables
-Make sure the time zone is set correctly so the cron jobs happen at the expected time
-run whenever --update-crontab
-Relevant? https://www.cloud66.com/frameworks/rails/
+
+1. Copy all environment variables (maybe save them to our 1pass vault)
+1. Azure / Cloud66
+1. Set up environment variables
+1. Make sure the time zone is set correctly so the cron jobs happen at the expected time
+1. run whenever --update-crontab
+1. Relevant? https://www.cloud66.com/frameworks/rails/
 
 TODO
 1. Figure out how to backup on cloud66.
