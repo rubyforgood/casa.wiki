@@ -164,7 +164,7 @@ linked issue https://github.com/rubyforgood/casa/issues/3969
      # ./spec/models/user_spec.rb:78:in `block (3 levels) in <top (required)>'
 ```
 
-### [Rspec] Expected to find text "X" in "Y" x2
+### [Rspec] Expected to find text "X" in "Y" x3
 ```
   1) all_casa_admin/dashboard/show when authenticated user organization table displays the correct number of users
      Failure/Error: expect(org2_row.find("td:nth(3)")).to have_content("2")
