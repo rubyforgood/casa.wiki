@@ -8,9 +8,9 @@
 
 TODO
 1. Figure out how to access cloud66
- - ask Craig Z about how to cloud66 login
+   - ask Craig Z about how to cloud66 login
 1. Figure out how to backup on cloud66.
- - Talk to Edwin about backups
+   - Talk to Edwin about backups
 1. Where will the backup be stored?
 1. Add Metrics to /health (edited) 
 1. https://stackoverflow.com/a/18723886
