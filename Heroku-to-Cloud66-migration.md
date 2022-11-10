@@ -11,6 +11,6 @@ TODO
    - ask Craig Z about how to cloud66 login
 1. Figure out how to backup on cloud66.
    - Talk to Edwin about backups
+   - https://stackoverflow.com/a/18723886
 1. Where will the backup be stored?
 1. Add Metrics to /health (edited) 
-1. https://stackoverflow.com/a/18723886
