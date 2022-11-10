@@ -7,6 +7,7 @@
 1. Relevant? https://www.cloud66.com/frameworks/rails/
 
 TODO
+1. Figure out how to access cloud66
 1. Figure out how to backup on cloud66.
 1. Where will the backup be stored?
 1. Add Metrics to /health (edited) 
