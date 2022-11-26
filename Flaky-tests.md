@@ -349,3 +349,16 @@ rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as su
      # ./spec/system/casa_cases/edit_spec.rb:224:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
+
+### [Rspec] Followup Exports Name Order
+```
+
+  1) FollowupExportCsvService#perform Exports case contact followup data
+     Failure/Error: expect(results[1]).to eq %(#{case_contact.casa_case.case_number},Alice and Bob,Craig,"#{followup.note}")
+
+       expected: "CINA-1491,Alice and Bob,Craig,\"hello, this is the thing, \""
+            got: "CINA-1491,Bob and Alice,Craig,\"hello, this is the thing, \""
+
+       (compared using ==)
+     # ./spec/services/followup_export_csv_service_spec.rb:23:in `block (3 levels) in <top (required)>'
+```
