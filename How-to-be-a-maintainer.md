@@ -2,7 +2,7 @@ Theory of maintainership:
 
 **Someone** always has the keys to the kingdom. Sometimes it is us. Being a maintainer is a position of trust and requires good judgement *moreso even than skill*
 
-**Steps to ask to become a maintainer: **
+**Steps to ask to become a maintainer:**
 1. Contribute to CASA via making PRs and/or opening issues and/or helping in slack
 1. Post somewhere (usually in slack, but possibly also in a PR or github issue comment) "Hey, I might be interested in being a maintainer"
 1. A conversation ensues. Ask questions!
