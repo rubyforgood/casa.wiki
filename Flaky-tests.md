@@ -363,3 +363,59 @@ rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as su
        (compared using ==)
      # ./spec/services/followup_export_csv_service_spec.rb:23:in `block (3 levels) in <top (required)>'
 ```
+
+### [Docker] Judge Scope Order Mismatch
+```
+ 1) Judge default scope orders alphabetically by name
+     Failure/Error: expect(described_class.for_organization(casa_org)).to eq(judges.sort_by(&:name))
+
+       expected: [#<Judge id: 28, casa_org_id: 919, created_at: "2022-12-03 19:44:44.173323000 +0000", updated_at: "20...50000 +0000", updated_at: "2022-12-03 19:44:44.177050000 +0000", active: true, name: "Son Flatley">]
+            got: #<ActiveRecord::Relation [#<Judge id: 28, casa_org_id: 919, created_at: "2022-12-03 19:44:44.17332300...0000 +0000", updated_at: "2022-12-03 19:44:44.177050000 +0000", active: true, name: "Son Flatley">]>
+
+       (compared using ==)
+
+       Diff:
+       @@ -1,6 +1,36 @@
+       -[#<Judge id: 28, casa_org_id: 919, created_at: "2022-12-03 19:44:44.173323000 +0000", updated_at: "2022-12-03 19:44:44.173323000 +0000", active: true, name: "Jay Lockman">,
+       - #<Judge id: 26, casa_org_id: 919, created_at: "2022-12-03 19:44:44.164927000 +0000", updated_at: "2022-12-03 19:44:44.164927000 +0000", active: true, name: "Lyle Pfeffer">,
+       - #<Judge id: 30, casa_org_id: 919, created_at: "2022-12-03 19:44:44.181460000 +0000", updated_at: "2022-12-03 19:44:44.181460000 +0000", active: true, name: "Ms. Winifred Huel">,
+       - #<Judge id: 27, casa_org_id: 919, created_at: "2022-12-03 19:44:44.169224000 +0000", updated_at: "2022-12-03 19:44:44.169224000 +0000", active: true, name: "Msgr. Lashell Dach">,
+       - #<Judge id: 29, casa_org_id: 919, created_at: "2022-12-03 19:44:44.177050000 +0000", updated_at: "2022-12-03 19:44:44.177050000 +0000", active: true, name: "Son Flatley">]
+       +[#<Judge:0x00007f0408859720
+       +  id: 28,
+       +  casa_org_id: 919,
+       +  created_at: Sat, 03 Dec 2022 19:44:44.173323000 UTC +00:00,
+       +  updated_at: Sat, 03 Dec 2022 19:44:44.173323000 UTC +00:00,
+       +  active: true,
+       +  name: "Jay Lockman">,
+       + #<Judge:0x00007f0408859658
+       +  id: 26,
+       +  casa_org_id: 919,
+       +  created_at: Sat, 03 Dec 2022 19:44:44.164927000 UTC +00:00,
+       +  updated_at: Sat, 03 Dec 2022 19:44:44.164927000 UTC +00:00,
+       +  active: true,
+       +  name: "Lyle Pfeffer">,
+       + #<Judge:0x00007f0408859590
+       +  id: 27,
+       +  casa_org_id: 919,
+       +  created_at: Sat, 03 Dec 2022 19:44:44.169224000 UTC +00:00,
+       +  updated_at: Sat, 03 Dec 2022 19:44:44.169224000 UTC +00:00,
+       +  active: true,
+       +  name: "Msgr. Lashell Dach">,
+       + #<Judge:0x00007f04088594c8
+       +  id: 30,
+       +  casa_org_id: 919,
+       +  created_at: Sat, 03 Dec 2022 19:44:44.181460000 UTC +00:00,
+       +  updated_at: Sat, 03 Dec 2022 19:44:44.181460000 UTC +00:00,
+       +  active: true,
+       +  name: "Ms. Winifred Huel">,
+       + #<Judge:0x00007f0408859400
+       +  id: 29,
+       +  casa_org_id: 919,
+       +  created_at: Sat, 03 Dec 2022 19:44:44.177050000 UTC +00:00,
+       +  updated_at: Sat, 03 Dec 2022 19:44:44.177050000 UTC +00:00,
+       +  active: true,
+       +  name: "Son Flatley">]
+     # ./spec/models/judge_spec.rb:30:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
