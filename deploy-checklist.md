@@ -15,7 +15,7 @@ Note: if you click the deploy button, you have responsibility for making sure th
 1. ~~Click [the "promote" button](https://dashboard.heroku.com/pipelines/ab5437b7-b7da-4204-bcfc-33bac4466347)~~
 1. Deploy prod from the main branch  
 ![image](https://user-images.githubusercontent.com/8918762/208218442-7b5b146f-b63a-49b4-83b6-0ba3bab4fb72.png)
-1. Log into [prod](https://casavolunteertracking.org/) as a casa admin and double check at the patch notes in the inbox  
+1. Log into [prod](https://casavolunteertracking.org/) as a casa admin and double check the patch notes in the inbox  
 1. ~~Manually verify in prod - see the logs at [papertrail](https://my.papertrailapp.com/systems/casa-production/events) (login to heroku to auto-login)~~
 1. Email the stakeholders from the **casa@rubyforgood** email saying the deploy is done + a list of stuff that changed + screenshots
 1. Update the meeting planning doc https://docs.google.com/document/d/1eUv8XoiOljDLK951MgKXNs1Zr5hs_1K41qZHgw5RY8o/edit#heading=h.9np08bylf0hn
