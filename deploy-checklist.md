@@ -10,7 +10,7 @@ Note: if you click the deploy button, you have responsibility for making sure th
     - find possible new features [here](https://github.com/rubyforgood/casa/pulse)
 1. Check #casa-bots for errors from staging! Even if there is no error on the UI. Use `in:#casa-bots from:@Bugsnag` in the search box  
 1. Check in on [metrics](https://github.com/rubyforgood/casa/wiki/Metrics-%5Bprod%5D), [email metrics](https://app-smtp.sendinblue.com/statistics) and [bugsnag](https://app.bugsnag.com/ruby-for-good/casa/errors), [scout metrics](https://scoutapm.com/apps/347782?time=d:7-day)
-1. Log into [prod](https://casavolunteertracking.org/all_casa_admins/sign_in) as an all casa admin
+1. Log into [prod](https://casavolunteertracking.org/all_casa_admins/sign_in) as an all casa admin and update the patch notes
 1. Click [the "promote" button](https://dashboard.heroku.com/pipelines/ab5437b7-b7da-4204-bcfc-33bac4466347)
 1. Manually verify in prod - see the logs at [papertrail](https://my.papertrailapp.com/systems/casa-production/events) (login to heroku to auto-login)
 1. Email the stakeholders from the **casa@rubyforgood** email saying the deploy is done + a list of stuff that changed + screenshots
