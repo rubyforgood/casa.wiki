@@ -12,9 +12,7 @@ Note: if you click the deploy button, you have responsibility for making sure th
 1. Check in on [metrics](https://github.com/rubyforgood/casa/wiki/Metrics-%5Bprod%5D), [email metrics](https://app-smtp.sendinblue.com/statistics) and [bugsnag](https://app.bugsnag.com/ruby-for-good/casa/errors), [scout metrics](https://scoutapm.com/apps/347782?time=d:7-day)
 1. Log into [prod](https://casavolunteertracking.org/all_casa_admins/sign_in) as an all casa admin and update the patch notes  
 1. Log out  
-1. ~~Click [the "promote" button](https://dashboard.heroku.com/pipelines/ab5437b7-b7da-4204-bcfc-33bac4466347)~~
-1. Deploy prod from the main branch  
-![image](https://user-images.githubusercontent.com/8918762/208218442-7b5b146f-b63a-49b4-83b6-0ba3bab4fb72.png)
+1. Click [the "promote" button](https://dashboard.heroku.com/pipelines/ba68b367-e58a-400a-af77-5d993367c2b9)
 1. Log into [prod](https://casavolunteertracking.org/) as a casa admin and double check the patch notes in the inbox  
 1. ~~Manually verify in prod - see the logs at [papertrail](https://my.papertrailapp.com/systems/casa-production/events) (login to heroku to auto-login)~~
 1. Email the stakeholders from the **casa@rubyforgood** email saying the deploy is done + a list of stuff that changed + screenshots
