@@ -67,7 +67,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:293:in `quit'
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:516:in `block in setup_exit_handler'
 ```
-### [Rspec] LearningHours Timeout x11
+### [Rspec] LearningHours Timeout x12  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4245
 ```
   1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
@@ -102,7 +102,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4245
      # ./spec/requests/casa_cases_spec.rb:555:in `block (4 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
-### RSpec Reimbursement Datatable Sorted Order x4
+### RSpec Reimbursement Datatable Sorted Order x5
 ```
    1) ReimbursementDatatable multiple record handling order by miles driven behaves like a sorted results set explicit ascending order should order correctly
      Failure/Error: expect(first_result[:id]).to eq(sorted_case_contacts.first.id.to_s)
