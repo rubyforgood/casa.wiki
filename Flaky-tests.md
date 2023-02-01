@@ -421,7 +421,6 @@ rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as su
 
 ### [Docker] Edit Volunteer Supervisor Name HTML Escape  
 ```
-
 Failures:
 
   1) /volunteers GET /edit shows correct supervisor options
