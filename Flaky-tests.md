@@ -102,7 +102,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4245
      # ./spec/requests/casa_cases_spec.rb:555:in `block (4 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
-### RSpec Reimbursement Datatable Sorted Order x6  
+### RSpec Reimbursement Datatable Sorted Order x7  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4495
 ```
    1) ReimbursementDatatable multiple record handling order by miles driven behaves like a sorted results set explicit ascending order should order correctly
