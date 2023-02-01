@@ -215,7 +215,7 @@ linked issue https://github.com/rubyforgood/casa/issues/3969
      # ./spec/controllers/case_contacts_controller_spec.rb:84:in `block (4 levels) in <top (required)>'
 ```
 
-### [Docker] System Test Edit Casa Case as Supervisor Tall Error x21  
+### [Docker] System Test Edit Casa Case as Supervisor Tall Error x22  
 Issue: https://github.com/rubyforgood/casa/issues/4225
 ```
 
