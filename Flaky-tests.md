@@ -101,19 +101,6 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4245
      # ./spec/requests/casa_cases_spec.rb:555:in `block (4 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
-### RSpec Reimbursement Datatable Sorted Order x8  
-Linked Issue: https://github.com/rubyforgood/casa/issues/4495
-```
-   1) ReimbursementDatatable multiple record handling order by miles driven behaves like a sorted results set explicit ascending order should order correctly
-     Failure/Error: expect(first_result[:id]).to eq(sorted_case_contacts.first.id.to_s)
-
-       expected: "80"
-            got: "86"
-
-       (compared using ==)
-     Shared Example Group: "a sorted results set" called from ./spec/datatables/reimbursement_datatable_spec.rb:158
-     # ./spec/datatables/reimbursement_datatable_spec.rb:33:in `block (4 levels) in <top (required)>'
-```
 
 ### Docker Case Contact Report too many records changed
 ```
