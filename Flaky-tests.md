@@ -722,3 +722,12 @@ Failed examples:
 
 rspec ./spec/requests/volunteers_spec.rb:106 # /volunteers GET /edit shows correct supervisor options
 ```
+
+### [Docker] Casa Admin Page Contains Volunteer Email  
+```
+   1) all_casa_admin/dashboard/show when authenticated user lets admin navigate to an organization and see casa_admins
+     Failure/Error: expect(page).to_not have_text vol.email
+       expected not to find text "email3@example.com" in "Please enable javascript\nThis app requires javascript to work\nMenu\nPatch Notes\nLocation CASA / Volunteer Tracking Role All Casa Admin\nemail3@example.com Edit Profile Log out\nCASA Org 3\nAdministrators\nNew CASA Admin Return to Organizations\nName Email Created At Actions User 1 email1@example.com February 15, 2023 Edit User 2 email2@example.com February 15, 2023 Edit\nDetails\nNumber of admins: 2 Number of supervisors: 0 Number of active volunteers: 0 Number of inactive volunteers: 0 Number of active cases: 0 Number of inactive cases: 0 Number of all case contacts including inactives: 0 Number of active supervisor to volunteer assignments: 0 Number of active case assignments: 0\n© CASA / Volunteer Tracking Built by Ruby For Good Report a site issue SMS Terms & Conditions"
+     # ./spec/system/all_casa_admins/dashboard/show_spec.rb:32:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
