@@ -188,7 +188,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4245
      # ./spec/controllers/case_contacts_controller_spec.rb:84:in `block (4 levels) in <top (required)>'
 ```
 
-### [Docker] System Test Edit Casa Case as Supervisor Tall Error x28  
+### [Docker] System Test Edit Casa Case as Supervisor Tall Error x29  
 Issue: https://github.com/rubyforgood/casa/issues/4225
 ```
 
@@ -406,7 +406,7 @@ rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as su
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Rspec] Edit Volunteer Supervisor Name HTML Escape x4  
+### [Rspec] Edit Volunteer Supervisor Name HTML Escape x5  
 ```
 Failures:
 
