@@ -169,7 +169,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4245
           expected `AdditionalExpense.count` to have changed by 1, but was changed by 2
 ```
 
-### [Rspec] Too Many Contact Type Groups
+### [Rspec] Too Many Contact Type Groups x2
 ```
   1) CaseContactsController GET new when the case does not have specific contact types assigned assigns all the organizations contact type groups to @current_organization_groups
      Failure/Error: expect(assigns(:current_organization_groups)).to eq([contact_type_group_one, contact_type_group_two])
