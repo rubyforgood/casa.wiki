@@ -8,7 +8,7 @@ Note: if you click the deploy button, you have responsibility for making sure th
 1. Check [qa](https://casa-qa.herokuapp.com/) 
     - check each new feature and make sure they work and don't cause errors
     - find possible new features [here](https://github.com/rubyforgood/casa/pulse)
-1. Check #casa-bots for errors from staging! Even if there is no error on the UI. Use `in:#casa-bots from:@Bugsnag` in the search box  
+1. Check #casa-bots for bugsnag errors! Even if there is no error on the UI. Use `in:#casa-bots from:@Bugsnag` in the search box  
 1. Check in on [metrics](https://github.com/rubyforgood/casa/wiki/Metrics-%5Bprod%5D), [email metrics](https://app-smtp.sendinblue.com/statistics) and [bugsnag](https://app.bugsnag.com/ruby-for-good/casa/errors), [scout metrics](https://scoutapm.com/apps/347782?time=d:7-day)
 1. Log into [prod](https://casavolunteertracking.org/all_casa_admins/sign_in) as an all casa admin and update the patch notes  
 1. Log out  
