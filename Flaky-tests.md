@@ -259,7 +259,7 @@ Failed examples:
 rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as supervisor edits case
 ```
 
-### [RSpec] Case Contact Casa Case Association Mismatch x2  
+### [RSpec] Case Contact Casa Case Association Mismatch x3  
 ```
   1) CaseContactsController POST #create with valid params assigns @casa_cases
      Failure/Error: expect(assigns(:casa_cases)).to eq(volunteer.casa_cases)
