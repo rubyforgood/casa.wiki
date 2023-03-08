@@ -40,7 +40,7 @@ Possibly fixed by https://github.com/rubyforgood/casa/pull/4158
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### Rspec Failure Outside of Tests x6
+### Rspec Failure Outside of Tests x7
 ```
  /usr/local/bundle/gems/webmock-3.17.1/lib/webmock/http_lib_adapters/net_http.rb:109:in `request': Real HTTP connections are disabled. Unregistered request: DELETE http://selenium_chrome:4444/wd/hub/session/200170bed676d3963f7d3e122834a52c with headers {'Accept'=>'application/json', 'Accept-Encoding'=>'gzip;q=1.0,deflate;q=0.6,identity;q=0.3', 'Content-Type'=>'application/json; charset=UTF-8', 'User-Agent'=>'selenium/4.4.0 (ruby linux)'} (WebMock::NetConnectNotAllowedError)
 
@@ -188,7 +188,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4245
      # ./spec/controllers/case_contacts_controller_spec.rb:84:in `block (4 levels) in <top (required)>'
 ```
 
-### [Docker] System Test Edit Casa Case as Supervisor Tall Error x37  
+### [Docker] System Test Edit Casa Case as Supervisor Tall Error x38  
 Issue: https://github.com/rubyforgood/casa/issues/4225
 ```
 
