@@ -743,3 +743,12 @@ rspec ./spec/requests/volunteers_spec.rb:106 # /volunteers GET /edit shows corre
 
      # ./spec/system/case_contacts/followups/create_spec.rb:37:in `block (4 levels) in <top (required)>'
 ```
+
+### [Docker] update supervisor email too permissive
+```
+  1) SupervisorPolicy update_supervisor_email? when user is not an admin or the record does not permit the other supervisor user to update volunteer email
+     Failure/Error: is_expected.to_not permit(supervisor, second_supervisor)
+       Expected SupervisorPolicy not to grant update_supervisor_email? on #<Supervisor:0x00007f4461f74700> but update_supervisor_email? was granted
+     # ./spec/policies/supervisor_policy_spec.rb:28:in `block (4 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
