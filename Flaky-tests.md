@@ -723,7 +723,7 @@ Failed examples:
 rspec ./spec/requests/volunteers_spec.rb:106 # /volunteers GET /edit shows correct supervisor options
 ```
 
-### [Docker] Casa Admin Page Contains Volunteer Email  
+### [Docker] Casa Admin Page Contains Volunteer Email x2  
 ```
    1) all_casa_admin/dashboard/show when authenticated user lets admin navigate to an organization and see casa_admins
      Failure/Error: expect(page).to_not have_text vol.email
