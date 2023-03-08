@@ -731,3 +731,15 @@ rspec ./spec/requests/volunteers_spec.rb:106 # /volunteers GET /edit shows corre
      # ./spec/system/all_casa_admins/dashboard/show_spec.rb:32:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
+
+### [Rspec] Missing Resolve Reminder Button for Followups
+
+```  1) followups/create Creating a followup when confirming the Swal alert creates a followup without a note when the note textarea is empty
+     Failure/Error: expect(page).to have_button("Resolve Reminder")
+       expected to find button "Resolve Reminder" that is not disabled but there were no matches
+
+     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_followups_create_creating_a_followup_when_confirming_the_swal_alert_creates_a_followup_without_a_note_when_the_note_textarea_is_empty_291.png
+
+
+     # ./spec/system/case_contacts/followups/create_spec.rb:37:in `block (4 levels) in <top (required)>'
+```
