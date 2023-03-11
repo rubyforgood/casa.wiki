@@ -753,7 +753,7 @@ rspec ./spec/requests/volunteers_spec.rb:106 # /volunteers GET /edit shows corre
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### Factory bot lint. Duplicate Language Name
+### Factory bot lint. Duplicate Language Name x2
 ```
 FactoryBot::InvalidFactoryError: The following factories are invalid:
 
