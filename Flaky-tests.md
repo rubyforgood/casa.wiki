@@ -752,3 +752,25 @@ rspec ./spec/requests/volunteers_spec.rb:106 # /volunteers GET /edit shows corre
      # ./spec/policies/supervisor_policy_spec.rb:28:in `block (4 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
+
+### Factory bot lint. Duplicate Language Name
+```
+FactoryBot::InvalidFactoryError: The following factories are invalid:
+
+* user_language - Validation failed: Name has already been taken (ActiveRecord::RecordInvalid)
+/home/runner/work/casa/casa/vendor/bundle/ruby/3.1.0/gems/factory_bot-6.2.1/lib/factory_bot/linter.rb:13:in `lint!'
+/home/runner/work/casa/casa/vendor/bundle/ruby/3.1.0/gems/factory_bot-6.2.1/lib/factory_bot.rb:70:in `lint'
+/home/runner/work/casa/casa/lib/tasks/lint_factory_bot.rake:7:in `block (3 levels) in <top (required)>'
+/home/runner/work/casa/casa/vendor/bundle/ruby/3.1.0/gems/activerecord-7.0.4.2/lib/active_record/connection_adapters/abstract/transaction.rb:319:in `block in within_new_transaction'
+/home/runner/work/casa/casa/vendor/bundle/ruby/3.1.0/gems/activesupport-7.0.4.2/lib/active_support/concurrency/load_interlock_aware_monitor.rb:25:in `handle_interrupt'
+/home/runner/work/casa/casa/vendor/bundle/ruby/3.1.0/gems/activesupport-7.0.4.2/lib/active_support/concurrency/load_interlock_aware_monitor.rb:25:in `block in synchronize'
+/home/runner/work/casa/casa/vendor/bundle/ruby/3.1.0/gems/activesupport-7.0.4.2/lib/active_support/concurrency/load_interlock_aware_monitor.rb:21:in `handle_interrupt'
+/home/runner/work/casa/casa/vendor/bundle/ruby/3.1.0/gems/activesupport-7.0.4.2/lib/active_support/concurrency/load_interlock_aware_monitor.rb:21:in `synchronize'
+/home/runner/work/casa/casa/vendor/bundle/ruby/3.1.0/gems/activerecord-7.0.4.2/lib/active_record/connection_adapters/abstract/transaction.rb:317:in `within_new_transaction'
+/home/runner/work/casa/casa/vendor/bundle/ruby/3.1.0/gems/activerecord-7.0.4.2/lib/active_record/connection_adapters/abstract/database_statements.rb:316:in `transaction'
+/home/runner/work/casa/casa/lib/tasks/lint_factory_bot.rake:6:in `block (2 levels) in <top (required)>'
+/home/runner/work/casa/casa/vendor/bundle/ruby/3.1.0/gems/bugsnag-6.25.2/lib/bugsnag/integrations/rake.rb:20:in `execute'
+/home/runner/work/casa/casa/vendor/bundle/ruby/3.1.0/gems/rake-13.0.6/exe/rake:27:in `<top (required)>'
+/opt/hostedtoolcache/Ruby/3.1.2/x64/bin/bundle:25:in `load'
+/opt/hostedtoolcache/Ruby/3.1.2/x64/bin/bundle:25:in `<main>'
+```
