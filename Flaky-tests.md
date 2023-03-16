@@ -2,7 +2,6 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://tagithub.com/thlorenz/doctoc)*
 
-- [Rspec org generation array mismatch x4](#rspec-org-generation-array-mismatch-x4)
 - [Rspec Failure Outside of Tests x4](#rspec-failure-outside-of-tests-x4)
 - [[Rspec] LearningHours Timeout x5](#rspec-learninghours-timeout-x5)
 - [RSpec Failure x7](#rspec-failure-x7)
