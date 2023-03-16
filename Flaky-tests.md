@@ -66,7 +66,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:293:in `quit'
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:516:in `block in setup_exit_handler'
 ```
-### [Rspec] LearningHours Timeout x16  
+### [Rspec] LearningHours Timeout x17  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4245
 ```
   1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
@@ -188,7 +188,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4245
      # ./spec/controllers/case_contacts_controller_spec.rb:84:in `block (4 levels) in <top (required)>'
 ```
 
-### [Docker] System Test Edit Casa Case as Supervisor Tall Error x41  
+### [Docker] System Test Edit Casa Case as Supervisor Tall Error x43  
 Issue: https://github.com/rubyforgood/casa/issues/4225
 ```
 
@@ -744,15 +744,6 @@ rspec ./spec/requests/volunteers_spec.rb:106 # /volunteers GET /edit shows corre
      # ./spec/system/case_contacts/followups/create_spec.rb:37:in `block (4 levels) in <top (required)>'
 ```
 
-### [Docker] update supervisor email too permissive
-```
-  1) SupervisorPolicy update_supervisor_email? when user is not an admin or the record does not permit the other supervisor user to update volunteer email
-     Failure/Error: is_expected.to_not permit(supervisor, second_supervisor)
-       Expected SupervisorPolicy not to grant update_supervisor_email? on #<Supervisor:0x00007f4461f74700> but update_supervisor_email? was granted
-     # ./spec/policies/supervisor_policy_spec.rb:28:in `block (4 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-```
-
 ### Factory bot lint. Duplicate Language Name x2
 ```
 FactoryBot::InvalidFactoryError: The following factories are invalid:
@@ -773,4 +764,32 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
 /home/runner/work/casa/casa/vendor/bundle/ruby/3.1.0/gems/rake-13.0.6/exe/rake:27:in `<top (required)>'
 /opt/hostedtoolcache/Ruby/3.1.2/x64/bin/bundle:25:in `load'
 /opt/hostedtoolcache/Ruby/3.1.2/x64/bin/bundle:25:in `<main>'
+```
+
+### [Docker] update supervisor email too permissive
+```
+  1) SupervisorPolicy update_supervisor_email? when user is not an admin or the record does not permit the other supervisor user to update volunteer email
+     Failure/Error: is_expected.to_not permit(supervisor, second_supervisor)
+       Expected SupervisorPolicy not to grant update_supervisor_email? on #<Supervisor:0x00007f4461f74700> but update_supervisor_email? was granted
+     # ./spec/policies/supervisor_policy_spec.rb:28:in `block (4 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
+
+### [Docker] update supervisor too permissive
+```
+  1) SupervisorPolicy update? does not allow supervisors to update other supervisors
+     Failure/Error: is_expected.not_to permit(supervisor, another_supervisor)
+       Expected SupervisorPolicy not to grant update? on #<Supervisor:0x00007fd020836470> but update? was granted
+     # ./spec/policies/supervisor_policy_spec.rb:58:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
+
+
+### [Docker] add_language allowed between organizations 
+```
+     1) UserPolicy add_language? when user is a supervisor does not allow a supervisor to add a language to a volunteer in a different organization
+     Failure/Error: is_expected.not_to permit(supervisor, volunteer_b)
+       Expected UserPolicy not to grant add_language? on #<Volunteer:0x00007f1499f9c630> but add_language? was granted
+     # ./spec/policies/user_policy_spec.rb:71:in `block (4 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
