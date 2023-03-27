@@ -310,7 +310,7 @@ rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as su
      # ./spec/services/followup_export_csv_service_spec.rb:23:in `block (3 levels) in <top (required)>'
 ```
 
-### [Docker] Judge Scope Order Mismatch x5
+### [Docker] Judge Scope Order Mismatch x6
 ```
  1) Judge default scope orders alphabetically by name
      Failure/Error: expect(described_class.for_organization(casa_org)).to eq(judges.sort_by(&:name))
