@@ -450,6 +450,15 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
+### [Docker] volunteer edit? allowed between orgs
+```
+  1) VolunteerPolicy edit? different org when user is a casa admin does not allow for different org
+     Failure/Error: is_expected.not_to permit(admin, record)
+       Expected VolunteerPolicy not to grant edit? on #<Volunteer:0x00007f7914e96dc8> but edit? was granted
+     # ./spec/policies/volunteer_policy_spec.rb:36:in `block (5 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+``` 
+
 ### [Docker] Failure outside of tests. Seeder creates record with duplicate dates
 ```
 
