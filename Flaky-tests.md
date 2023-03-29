@@ -460,6 +460,7 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
 ``` 
 
 ### [RSpec] Failure outside of tests. Seeder creates record with duplicate dates x13
+Possibly fixed by https://github.com/rubyforgood/casa/pull/4716
 ```
 
   1) Seeds test development DB successfully populates all necessary tables
