@@ -400,7 +400,7 @@ rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as su
      # ./spec/system/case_contacts/followups/create_spec.rb:37:in `block (4 levels) in <top (required)>'
 ```
 
-### Factory bot lint. Duplicate Language Name x3
+### Factory bot lint. Duplicate Language Name x4
 ```
 FactoryBot::InvalidFactoryError: The following factories are invalid:
 
