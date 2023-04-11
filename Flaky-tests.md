@@ -98,7 +98,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4245
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### Rspec user.case_contacts_for does not raise an error x4
+### Rspec user.case_contacts_for does not raise an error x5
 
 ```
   1) User#case_contacts_for does not return case_contacts neither unassigned cases or inactive cases
