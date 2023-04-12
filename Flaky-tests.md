@@ -459,31 +459,6 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ``` 
 
-### [RSpec] Failure outside of tests. Seeder creates record with duplicate dates x13
-Possibly fixed by https://github.com/rubyforgood/casa/pull/4721
-```
-
-  1) Seeds test development DB successfully populates all necessary tables
-     Failure/Error: ActiveRecord::Tasks::DatabaseTasks.load_seed
-
-     ActiveRecord::RecordInvalid:
-       Validation failed: Effective date must not have duplicate active dates
-     # ./db/seeds/db_populator.rb:333:in `block in create_mileage_rates'
-     # ./db/seeds/db_populator.rb:332:in `times'
-     # ./db/seeds/db_populator.rb:332:in `create_mileage_rates'
-     # ./db/seeds/db_populator.rb:52:in `create_org'
-     # ./db/seeds.rb:38:in `block in seed'
-     # ./db/seeds.rb:36:in `times'
-     # ./db/seeds.rb:36:in `seed'
-     # ./db/seeds.rb:104:in `<top (required)>'
-     # /usr/local/bundle/gems/railties-7.0.4.3/lib/rails/engine.rb:557:in `load'
-     # /usr/local/bundle/gems/railties-7.0.4.3/lib/rails/engine.rb:557:in `block in load_seed'
-     # /usr/local/bundle/gems/railties-7.0.4.3/lib/rails/engine.rb:626:in `block (2 levels) in <class:Engine>'
-     # /usr/local/bundle/gems/railties-7.0.4.3/lib/rails/engine.rb:557:in `load_seed'
-     # ./spec/seeds/seeds_spec.rb:33:in `block (3 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-```
-
 ### [Docker] Case Contact Report Mismatched Case Contact
 ```
   1) CaseContactReport filter behavior casa case number filter when providing casa case ids returns all case contacts with the casa case ids
