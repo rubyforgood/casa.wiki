@@ -401,6 +401,7 @@ rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as su
 ```
 
 ### Factory bot lint. Duplicate Language Name x6
+Linked Issue: https://github.com/rubyforgood/casa/issues/4749
 ```
 FactoryBot::InvalidFactoryError: The following factories are invalid:
 
