@@ -13,7 +13,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-### Rspec Failure Outside of Tests x8
+### Rspec Failure Outside of Tests x9
 ```
  /usr/local/bundle/gems/webmock-3.17.1/lib/webmock/http_lib_adapters/net_http.rb:109:in `request': Real HTTP connections are disabled. Unregistered request: DELETE http://selenium_chrome:4444/wd/hub/session/200170bed676d3963f7d3e122834a52c with headers {'Accept'=>'application/json', 'Accept-Encoding'=>'gzip;q=1.0,deflate;q=0.6,identity;q=0.3', 'Content-Type'=>'application/json; charset=UTF-8', 'User-Agent'=>'selenium/4.4.0 (ruby linux)'} (WebMock::NetConnectNotAllowedError)
 
@@ -310,7 +310,7 @@ rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as su
      # ./spec/services/followup_export_csv_service_spec.rb:23:in `block (3 levels) in <top (required)>'
 ```
 
-### [Docker] Judge Scope Order Mismatch x6
+### [Docker] Judge Scope Order Mismatch x7
 ```
  1) Judge default scope orders alphabetically by name
      Failure/Error: expect(described_class.for_organization(casa_org)).to eq(judges.sort_by(&:name))
