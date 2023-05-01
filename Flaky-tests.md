@@ -525,6 +525,7 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
 ```
 
 ### [Docker] Placement Date Format Mismatch
+Linked Issue: https://github.com/rubyforgood/casa/issues/4794  
 ```
 
   1) casa_cases/show when there is a placement renders casa case with placements
