@@ -523,3 +523,16 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
+
+### [Docker] Extra Old Email in Volunteer Email Export  
+```
+  1) VolunteersEmailsExportCsvService#call Exports correct data from volunteers
+     Failure/Error: expect(results[1]).to eq("#{active_volunteer.email},No Old Emails,\"#{active_volunteer_cases.keys.join(", ")}\",#{active_volunteer.display_name},\"#{active_volunteer_cases.values.join(", ")}\"")
+
+       expected: "email1927@example.com,No Old Emails,\"CINA-1187, CINA-1188\",User 1480,\"true, true\""
+            got: "email1930@example.com,old_email@example.com,\"\",User 1483,\"\""
+
+       (compared using ==)
+     # ./spec/services/volunteers_emails_export_csv_service_spec.rb:20:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
