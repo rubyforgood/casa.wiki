@@ -536,3 +536,14 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
      # ./spec/services/volunteers_emails_export_csv_service_spec.rb:20:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
+
+# [Docker] Extra Space in Expected string for user edit page  
+```
+ Failures:
+
+  1) users/edit volunteer user displays current sign in date
+     Failure/Error: expect(page).to have_text("Last logged in #{formatted_current_sign_in_at}")
+       expected to find text "Last logged in May 16, 2023 at  3:46 AM" in "Please enable javascript\nThis app requires javascript to work\nInbox My Cases Case Contacts Learning Hours Group Actions\nGenerate Court Reports\nMenu\nUser 262\nRole: Volunteer email401@example.com Edit Profile Messages Sign Out\nEdit Profile\n1 error prohibited this Volunteer from being saved:\nEmail was already confirmed, please try signing in\nDisplay name\nPhone number\nAddress\nCASA organization CASA Org 238\nAdded to system May 16, 2023 at 3:46 AM\nInvitation email sent never\nLast logged in May 16, 2023 at 3:46 AM\nInvitation accepted never\nPassword reset last sent never\nLearning Hours This Year 0h 0min\nChange Password Change Email\nCurrent Password\nNew Password\nNew Password Confirmation\nCurrent Password\nNew Email\nCommunication Preferences\nTell us how you'd like to receive notifications.\nEmail Me\nText Me\nsms_event_test_volunteer\nMy Languages\nLanguages\nActions\nEnglish (default language)\nAdd Language\nAdd\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions"
+     # ./spec/system/users/edit_spec.rb:114:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
