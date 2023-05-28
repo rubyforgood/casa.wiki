@@ -4,7 +4,6 @@
 
 - [1/2](#12)
 - [2/2](#22)
-- [https://app.quickdatabasediagrams.com/#/ WIP](#httpsappquickdatabasediagramscom-wip)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
