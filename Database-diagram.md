@@ -19,3 +19,5 @@ The above images were *restyled* from https://dbdiagram.io
 
 ### 3/3
 ![1/3 DB Diagram](https://raw.githubusercontent.com/rubyforgood/casa/5baee436daae0298d1b7035be257aebefd257098/doc/wiki-images/casa_db_part_3.svg)
+
+The above images are made using [krita](https://krita.org/en/). You can find the original krita files in the repo's `doc/` folder.
