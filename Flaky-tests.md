@@ -98,7 +98,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4245
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### Rspec user.case_contacts_for does not raise an error x5
+### Rspec user.case_contacts_for does not raise an error x6
 
 ```
   1) User#case_contacts_for does not return case_contacts neither unassigned cases or inactive cases
@@ -108,7 +108,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4245
        }.to raise_error(ActiveRecord::RecordNotFound)
 
        expected ActiveRecord::RecordNotFound but nothing was raised
-     # ./spec/models/user_spec.rb:78:in `block (3 levels) in <top (required)>'
+     # ./spec/models/user_spec.rb:85:in `block (3 levels) in <top (required)>'
 ```
 
 ### [Rspec] Expected to find text "X" in "Y" x3
