@@ -1,5 +1,6 @@
 https://firelemons.github.io/casaMetricsComparison/
 
+somehow these require login now? maybe we need new dataclips links
 1. reminder emails https://data.heroku.com/dataclips/kltzsxjtbjggdjqjcliqgrvbkped
 1. notifications https://data.heroku.com/dataclips/xsikhducnqfdrmfcntvdhtehuuwp
 1. users logged in last month https://data.heroku.com/dataclips/zireiafwyjkquxmfuhmlsvlihqbt
@@ -11,3 +12,5 @@ https://firelemons.github.io/casaMetricsComparison/
 1. volunteers assigned to supervisors https://data.heroku.com/dataclips/ymbdlyldhiiqcmsslbjfjdjmzwco
 1. accepted invitations per org https://data.heroku.com/dataclips/ibzctyhepsfsgpiobxrltuhejxds
 1. total hours in case contacts https://data.heroku.com/dataclips/vgblwvzhclatsdxzdbihypqulckq
+
+***
