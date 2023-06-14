@@ -39,7 +39,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:293:in `quit'
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:516:in `block in setup_exit_handler'
 ```
-### [Rspec] LearningHours Timeout x38  
+### [Rspec] LearningHours Timeout x39  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4245
 ```
   1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
@@ -280,7 +280,7 @@ rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as su
      # ./spec/controllers/case_contacts_controller_spec.rb:139:in `block (4 levels) in <top (required)>'
 ```
 
-### [Rspec] Add Language to User Cross Org Assignment
+### [Rspec] Add Language to User Cross Org Assignment x2
 ```
    1) UserPolicy add_language? when user is an admin does not allow an admin to add a language to a volunteer in a different organization
      Failure/Error: is_expected.not_to permit(casa_admin, volunteer_b)
@@ -537,7 +537,7 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Too many hidden case contacts  
+### [Docker] Too many hidden case contacts x2  
 ```
   1) casa_cases/show volunteer user when old case contacts are hidden should display only visible cases to volunteer
      Failure/Error: expect(page).to have_css("#case_contacts_list .card-content", count: 1)
