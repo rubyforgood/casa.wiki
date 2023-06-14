@@ -537,7 +537,7 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Too many hidden case contacts x2  
+### [Docker] Too many hidden case contacts x3  
 ```
   1) casa_cases/show volunteer user when old case contacts are hidden should display only visible cases to volunteer
      Failure/Error: expect(page).to have_css("#case_contacts_list .card-content", count: 1)
@@ -549,7 +549,7 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
      # ./spec/system/casa_cases/show_spec.rb:205:in `block (4 levels) in <top (required)>'
 ```
 
-### [Rspec] Court Date Delete Button Available to Volunteers x2  
+### [Rspec] Court Date Delete Button Available to Volunteers x3  
 ```
 
   1) court_dates/edit can't delete a future court date as volunteer
