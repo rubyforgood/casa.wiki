@@ -39,7 +39,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:293:in `quit'
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:516:in `block in setup_exit_handler'
 ```
-### [Rspec] LearningHours Timeout x37  
+### [Rspec] LearningHours Timeout x38  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4245
 ```
   1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
@@ -535,4 +535,16 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
        (compared using ==)
      # ./spec/services/volunteers_emails_export_csv_service_spec.rb:20:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
+
+### [Docker] Too many hidden case contacts  
+```
+  1) casa_cases/show volunteer user when old case contacts are hidden should display only visible cases to volunteer
+     Failure/Error: expect(page).to have_css("#case_contacts_list .card-content", count: 1)
+       expected to find css "#case_contacts_list .card-content" 1 time but there were no matches
+
+     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_casa_cases_show_3_volunteer_user_when_old_case_contacts_are_hidden_should_display_only_visible_cases_to_volunteer_458.png
+
+
+     # ./spec/system/casa_cases/show_spec.rb:205:in `block (4 levels) in <top (required)>'
 ```
