@@ -537,7 +537,7 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Too many hidden case contacts x3  
+### [Docker] Too many hidden case contacts x5  
 ```
   1) casa_cases/show volunteer user when old case contacts are hidden should display only visible cases to volunteer
      Failure/Error: expect(page).to have_css("#case_contacts_list .card-content", count: 1)
