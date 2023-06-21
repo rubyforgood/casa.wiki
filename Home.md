@@ -32,6 +32,7 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
 [Keeping Branches/Forks Updated with the "main" Branch)](Keeping-Branch-Forks-Updated-with-the-%22main%22-Branch)  
 [Non Development Environments](Non-development-environments)  
 [Working with Frontend Assets](Working-with-Frontend-Assets)
+[How to write an email template](How-to-write-an-email-template)
 # Troubleshooting
  - [Heroku Row Limit Exceeded?](heroku-row-limit-exceeded)
  - [Known Flaky Tests](Flaky-tests)
