@@ -538,7 +538,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4895
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Too many hidden case contacts x8  
+### [Docker] Too many hidden case contacts x9  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4894  
 ```
   1) casa_cases/show volunteer user when old case contacts are hidden should display only visible cases to volunteer
