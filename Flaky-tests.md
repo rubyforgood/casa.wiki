@@ -39,7 +39,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:293:in `quit'
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:516:in `block in setup_exit_handler'
 ```
-### [Rspec] LearningHours Timeout x39  
+### [Rspec] LearningHours Timeout x40  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4245
 ```
   1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
@@ -551,7 +551,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4894
      # ./spec/system/casa_cases/show_spec.rb:205:in `block (4 levels) in <top (required)>'
 ```
 
-### [Rspec] Court Date Delete Button Available to Volunteers x7  
+### [Rspec] Court Date Delete Button Available to Volunteers x8  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4893
 ```
   1) court_dates/edit can't delete a future court date as volunteer
