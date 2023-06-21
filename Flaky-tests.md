@@ -538,7 +538,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4895
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Too many hidden case contacts x12  
+### [Docker] Too many hidden case contacts x13  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4894  
 ```
   1) casa_cases/show volunteer user when old case contacts are hidden should display only visible cases to volunteer
@@ -551,7 +551,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4894
      # ./spec/system/casa_cases/show_spec.rb:205:in `block (4 levels) in <top (required)>'
 ```
 
-### [Rspec] Court Date Delete Button Available to Volunteers x12  
+### [Rspec] Court Date Delete Button Available to Volunteers x13  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4893
 ```
   1) court_dates/edit can't delete a future court date as volunteer
