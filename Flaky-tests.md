@@ -563,3 +563,67 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4893
 
      # ./spec/system/court_dates/edit_spec.rb:98:in `block (2 levels) in <top (required)>'
 ```
+
+### [Docker] Case Contact Filter Mismatch
+```
+
+  1) CaseContactReport filter behavior casa case number filter when providing casa case ids returns all case contacts with the casa case ids
+     Failure/Error: expect(report.case_contacts).to eq(case_contacts)
+
+       expected: [#<CaseContact id: 234, creator_id: 677, casa_case_id: 265, duration_minutes: 60, occurred_at: "2023-...: 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>]
+            got: #<ActiveRecord::Relation [#<CaseContact id: 236, creator_id: 679, casa_case_id: 265, duration_minutes... 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>]>
+
+       (compared using ==)
+
+       Diff:
+       @@ -1,4 +1,46 @@
+       -[#<CaseContact id: 234, creator_id: 677, casa_case_id: 265, duration_minutes: 60, occurred_at: "2023-06-21 20:58:59.822510191 +0000", created_at: "2023-06-21 20:58:59.824615000 +0000", updated_at: "2023-06-21 20:58:59.824615000 +0000", contact_made: false, medium_type: "in-person", miles_driven: 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>,
+       - #<CaseContact id: 235, creator_id: 678, casa_case_id: 265, duration_minutes: 60, occurred_at: "2023-06-21 20:58:59.839691776 +0000", created_at: "2023-06-21 20:58:59.841769000 +0000", updated_at: "2023-06-21 20:58:59.841769000 +0000", contact_made: false, medium_type: "in-person", miles_driven: 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>,
+       - #<CaseContact id: 236, creator_id: 679, casa_case_id: 265, duration_minutes: 60, occurred_at: "2023-06-21 20:58:59.857011764 +0000", created_at: "2023-06-21 20:58:59.859142000 +0000", updated_at: "2023-06-21 20:58:59.859142000 +0000", contact_made: false, medium_type: "in-person", miles_driven: 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>]
+       +[#<CaseContact:0x00007f47cc01e9e0
+       +  id: 236,
+       +  creator_id: 679,
+       +  casa_case_id: 265,
+       +  duration_minutes: 60,
+       +  occurred_at: Wed, 21 Jun 2023 20:58:59.857011000 UTC +00:00,
+       +  created_at: Wed, 21 Jun 2023 20:58:59.859142000 UTC +00:00,
+       +  updated_at: Wed, 21 Jun 2023 20:58:59.859142000 UTC +00:00,
+       +  contact_made: false,
+       +  medium_type: "in-person",
+       +  miles_driven: 0,
+       +  want_driving_reimbursement: false,
+       +  notes: nil,
+       +  deleted_at: nil,
+       +  reimbursement_complete: false>,
+       + #<CaseContact:0x00007f47cc01e8a0
+       +  id: 234,
+       +  creator_id: 677,
+       +  casa_case_id: 265,
+       +  duration_minutes: 60,
+       +  occurred_at: Wed, 21 Jun 2023 20:58:59.822510000 UTC +00:00,
+       +  created_at: Wed, 21 Jun 2023 20:58:59.824615000 UTC +00:00,
+       +  updated_at: Wed, 21 Jun 2023 20:58:59.824615000 UTC +00:00,
+       +  contact_made: false,
+       +  medium_type: "in-person",
+       +  miles_driven: 0,
+       +  want_driving_reimbursement: false,
+       +  notes: nil,
+       +  deleted_at: nil,
+       +  reimbursement_complete: false>,
+       + #<CaseContact:0x00007f47cc01e760
+       +  id: 235,
+       +  creator_id: 678,
+       +  casa_case_id: 265,
+       +  duration_minutes: 60,
+       +  occurred_at: Wed, 21 Jun 2023 20:58:59.839691000 UTC +00:00,
+       +  created_at: Wed, 21 Jun 2023 20:58:59.841769000 UTC +00:00,
+       +  updated_at: Wed, 21 Jun 2023 20:58:59.841769000 UTC +00:00,
+       +  contact_made: false,
+       +  medium_type: "in-person",
+       +  miles_driven: 0,
+       +  want_driving_reimbursement: false,
+       +  notes: nil,
+       +  deleted_at: nil,
+       +  reimbursement_complete: false>]
+     # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
+```
