@@ -538,6 +538,7 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
 ```
 
 ### [Docker] Too many hidden case contacts x7  
+Linked Issue: https://github.com/rubyforgood/casa/issues/4894  
 ```
   1) casa_cases/show volunteer user when old case contacts are hidden should display only visible cases to volunteer
      Failure/Error: expect(page).to have_css("#case_contacts_list .card-content", count: 1)
