@@ -551,7 +551,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4894
      # ./spec/system/casa_cases/show_spec.rb:205:in `block (4 levels) in <top (required)>'
 ```
 
-### [Rspec] Court Date Delete Button Available to Volunteers x8  
+### [Rspec] Court Date Delete Button Available to Volunteers x9  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4893
 ```
   1) court_dates/edit can't delete a future court date as volunteer
