@@ -552,7 +552,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4894
 ```
 
 ### [Rspec] Court Date Delete Button Available to Volunteers x13  
-Linked Issue: https://github.com/rubyforgood/casa/issues/4893
+Linked Issue: https://github.com/rubyforgood/casa/issues/4893  
+Possibly Fixed by: https://github.com/rubyforgood/casa/pull/4897
 ```
   1) court_dates/edit can't delete a future court date as volunteer
      Failure/Error: expect(page).not_to have_content "Delete Future Court Date"
