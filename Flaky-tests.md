@@ -39,7 +39,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:293:in `quit'
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:516:in `block in setup_exit_handler'
 ```
-### [Rspec] LearningHours Timeout x40  
+### [Rspec] LearningHours Timeout x42  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4245
 ```
   1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
@@ -538,7 +538,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4895
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Too many hidden case contacts x13  
+### [Docker] Too many hidden case contacts x16  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4894  
 ```
   1) casa_cases/show volunteer user when old case contacts are hidden should display only visible cases to volunteer
