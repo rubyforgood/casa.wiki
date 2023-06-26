@@ -540,6 +540,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4895
 
 ### [Docker] Too many hidden case contacts x16  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4894  
+Possibly Fixed By: https://github.com/rubyforgood/casa/pull/4904  
 ```
   1) casa_cases/show volunteer user when old case contacts are hidden should display only visible cases to volunteer
      Failure/Error: expect(page).to have_css("#case_contacts_list .card-content", count: 1)
@@ -549,20 +550,6 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4894
 
 
      # ./spec/system/casa_cases/show_spec.rb:205:in `block (4 levels) in <top (required)>'
-```
-
-### [Rspec] Court Date Delete Button Available to Volunteers x13  
-Linked Issue: https://github.com/rubyforgood/casa/issues/4893  
-Possibly Fixed by: https://github.com/rubyforgood/casa/pull/4897
-```
-  1) court_dates/edit can't delete a future court date as volunteer
-     Failure/Error: expect(page).not_to have_content "Delete Future Court Date"
-       expected not to find text "Delete Future Court Date" in "Inbox\nSupervisors\nVolunteers\nOther Duties\nCases\nAdmins\nGroup Actions\nMenu\nUser 2806\nCourt Date\nJanuary 8, 2021\nEdit\nCase Number:\nCINA-2153\nCourt Report Due Date:\nNone\nJudge:\nRep. Lesley Will\nHearing Type:\nEmergency Hearing 74\nCourt Orders:\nCase Order Text Implementation Status\nSubiungo tristis nihil. Omnis verbera carus. Sit aut et. Accusamus soleo ut. Antea acceptus absconditus. Vinco quia stabilis. Allatus quasi aufero. Angelus turpis tabesco. Video administratio credo. Tabula asper thesis. Volaticus tricesimus vorago. Unimplemented\nDownload Report (.docx)\nDelete Future Court Date\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions"
-
-     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_court_dates_edit_can_t_delete_a_future_court_date_as_volunteer_672.png
-
-
-     # ./spec/system/court_dates/edit_spec.rb:98:in `block (2 levels) in <top (required)>'
 ```
 
 ### [Docker] Case Contact Filter Mismatch
