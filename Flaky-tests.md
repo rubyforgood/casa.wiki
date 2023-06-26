@@ -13,7 +13,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-### Rspec Failure Outside of Tests x9
+### Rspec Failure Outside of Tests x10
 ```
  /usr/local/bundle/gems/webmock-3.17.1/lib/webmock/http_lib_adapters/net_http.rb:109:in `request': Real HTTP connections are disabled. Unregistered request: DELETE http://selenium_chrome:4444/wd/hub/session/200170bed676d3963f7d3e122834a52c with headers {'Accept'=>'application/json', 'Accept-Encoding'=>'gzip;q=1.0,deflate;q=0.6,identity;q=0.3', 'Content-Type'=>'application/json; charset=UTF-8', 'User-Agent'=>'selenium/4.4.0 (ruby linux)'} (WebMock::NetConnectNotAllowedError)
 
@@ -39,7 +39,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:293:in `quit'
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:516:in `block in setup_exit_handler'
 ```
-### [Rspec] LearningHours Timeout x42  
+### [Rspec] LearningHours Timeout x43  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4245
 ```
   1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
@@ -614,4 +614,18 @@ Possibly Fixed By: https://github.com/rubyforgood/casa/pull/4904
        +  deleted_at: nil,
        +  reimbursement_complete: false>]
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
+```
+
+### [Rspec] Sent Emails Table Not Found  
+```
+   1) casa_org/edit has sent emails table
+     Failure/Error: scroll_to(page.find("table#sent-emails", visible: false))
+
+     Capybara::ElementNotFound:
+       Unable to find css "table#sent-emails"
+
+     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_casa_org_edit_has_sent_emails_table_100.png
+
+
+     # ./spec/system/casa_org/edit_spec.rb:90:in `block (2 levels) in <top (required)>'
 ```
