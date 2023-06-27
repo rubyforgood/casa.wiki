@@ -629,3 +629,17 @@ Possibly Fixed By: https://github.com/rubyforgood/casa/pull/4904
 
      # ./spec/system/casa_org/edit_spec.rb:90:in `block (2 levels) in <top (required)>'
 ```
+
+### [Rspec] Volunteer Mailer Sent Reminder About an Unassigned Case
+```
+   1) Volunteer.email_court_report_reminder should not send reminders about unassigned cases
+     Failure/Error: VolunteerMailer.court_report_reminder(volunteer, report_due_date)
+
+       (VolunteerMailer (class)).court_report_reminder(#<Volunteer id: 1224, email: "email1473@example.com", created_at: "2023-06-26 19:51:00.342945000 +000...tions: false, receive_email_notifications: true, old_emails: [], receive_reimbursement_email: false>, 2023-07-03 00:00:00.000000000 +0000)
+           expected: 0 times with arguments: (#<Volunteer id: 1224, email: "email1471@example.com", created_at: "2023-06-26 19:51:00.324979000 +000...tions: false, receive_email_notifications: true, old_emails: [], receive_reimbursement_email: false>, anything)
+           received: 1 time with arguments: (#<Volunteer id: 1224, email: "email1473@example.com", created_at: "2023-06-26 19:51:00.342945000 +000...tions: false, receive_email_notifications: true, old_emails: [], receive_reimbursement_email: false>, 2023-07-03 00:00:00.000000000 +0000)
+     # ./app/models/volunteer.rb:66:in `block (2 levels) in send_court_report_reminder'
+     # ./app/models/volunteer.rb:62:in `block in send_court_report_reminder'
+     # ./app/models/volunteer.rb:61:in `send_court_report_reminder'
+     # ./spec/models/volunteer_spec.rb:48:in `block (3 levels) in <top (required)>'
+```
