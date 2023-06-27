@@ -616,7 +616,7 @@ Possibly Fixed By: https://github.com/rubyforgood/casa/pull/4904
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
 ```
 
-### [Rspec] Sent Emails Table Not Found x2  
+### [Rspec] Sent Emails Table Not Found x3  
 ```
    1) casa_org/edit has sent emails table
      Failure/Error: scroll_to(page.find("table#sent-emails", visible: false))
