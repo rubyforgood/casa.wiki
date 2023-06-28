@@ -13,8 +13,9 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-If there isn't a linked issue under a flake record, it does not exist and no one is working on it.
-We've only started timestamping them after June 27 2023.
+A few things to note:  
+If there isn't a linked issue under a flake record, it does not exist and no one is working on it.  
+We've only started timestamping them after June 27 2023.  
 [Docker] means it has only been obeserved to fail in a docker environment. [Rspec] means it fails in and outside of docker.
 
 ### Rspec Failure Outside of Tests x11
