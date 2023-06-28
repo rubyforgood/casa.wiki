@@ -16,7 +16,8 @@
 ### A few things to note:  
 If there isn't a linked issue under a flake record, it does not exist and no one is working on it.  
 We've only started timestamping them after June 27 2023.  
-[Docker] means it has only been obeserved to fail in a docker environment. [Rspec] means it fails in and outside of docker.
+[Docker] means it has only been obeserved to fail in a docker environment. [Rspec] means it fails in and outside of docker.  
+x# at the end of a test title is the number of times it has been seen in github actions
 
 ### Rspec Failure Outside of Tests x11
 ```
@@ -622,7 +623,8 @@ Possibly Fixed By: https://github.com/rubyforgood/casa/pull/4904
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
 ```
 
-### [Rspec] Sent Emails Table Not Found x3  
+### [Rspec] Sent Emails Table Not Found x4  
+Last Seen: June 26, 2023
 ```
    1) casa_org/edit has sent emails table
      Failure/Error: scroll_to(page.find("table#sent-emails", visible: false))
