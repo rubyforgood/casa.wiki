@@ -45,7 +45,8 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/200170bed676d3
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:293:in `quit'
 	from /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/driver.rb:516:in `block in setup_exit_handler'
 ```
-### [Rspec] LearningHours Timeout x43  
+### [Rspec] LearningHours Timeout x44
+Last Seen: June 27, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4245
 ```
   1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
@@ -623,8 +624,8 @@ Possibly Fixed By: https://github.com/rubyforgood/casa/pull/4904
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
 ```
 
-### [Rspec] Sent Emails Table Not Found x4  
-Last Seen: June 26, 2023
+### [Rspec] Sent Emails Table Not Found x5  
+Last Seen: June 27, 2023
 ```
    1) casa_org/edit has sent emails table
      Failure/Error: scroll_to(page.find("table#sent-emails", visible: false))
