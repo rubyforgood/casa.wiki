@@ -13,6 +13,10 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+If there isn't a linked issue under a flake record, it does not exist and no one is working on it.
+We've only started timestamping them after June 27 2023.
+[Docker] means it has only been obeserved to fail in a docker environment. [Rspec] means it fails in and outside of docker.
+
 ### Rspec Failure Outside of Tests x11
 ```
  /usr/local/bundle/gems/webmock-3.17.1/lib/webmock/http_lib_adapters/net_http.rb:109:in `request': Real HTTP connections are disabled. Unregistered request: DELETE http://selenium_chrome:4444/wd/hub/session/200170bed676d3963f7d3e122834a52c with headers {'Accept'=>'application/json', 'Accept-Encoding'=>'gzip;q=1.0,deflate;q=0.6,identity;q=0.3', 'Content-Type'=>'application/json; charset=UTF-8', 'User-Agent'=>'selenium/4.4.0 (ruby linux)'} (WebMock::NetConnectNotAllowedError)
