@@ -666,3 +666,17 @@ Last Seen: June 26, 2023
 
      # ./spec/system/case_contacts/new_spec.rb:197:in `block (4 levels) in <top (required)>'
 ```
+
+### [Rspec] Failed to Find Case Number on New Casa Case Page as an Admin
+Last Seen: June 26, 2023
+```
+   1) casa_cases/new when signed in as a Casa Org Admin when all fields are filled is successful
+     Failure/Error: expect(page.body).to have_content(case_number)
+       expected to find text "12345" in "\n  CASA Volunteer Tracking\n\n  \n  \n\n  \n  \n\n  \n  \n  \n  \n\n  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n  \n  \n\n\n  \n  \n  \n\n\n\n"
+
+     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_casa_cases_new_when_signed_in_as_a_casa_org_admin_when_all_fields_are_filled_is_successful_540.png
+
+
+     # ./spec/system/casa_cases/new_spec.rb:41:in `block (5 levels) in <top (required)>'
+     # ./spec/system/casa_cases/new_spec.rb:24:in `block (4 levels) in <top (required)>'
+```
