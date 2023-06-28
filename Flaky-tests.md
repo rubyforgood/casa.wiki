@@ -17,7 +17,7 @@
 If there isn't a linked issue under a flake record, it does not exist and no one is working on it.  
 We've only started timestamping them after June 27 2023.  
 [Docker] means it has only been obeserved to fail in a docker environment. [Rspec] means it fails in and outside of docker.  
-x# at the end of a test title is the number of times it has been seen in github actions
+x# at the end of a test title is the number of times it has been seen in github actions. If there is not a number it has only been seen to fail once.
 
 ### Rspec Failure Outside of Tests x11
 ```
@@ -650,4 +650,19 @@ Last Seen: June 26, 2023
      # ./app/models/volunteer.rb:62:in `block in send_court_report_reminder'
      # ./app/models/volunteer.rb:61:in `send_court_report_reminder'
      # ./spec/models/volunteer_spec.rb:48:in `block (3 levels) in <top (required)>'
+```
+
+### [Rspec] Failed to Locate Element on New Case Contact Page  
+Last Seen: June 26, 2023
+```
+   1) case_contacts/new when admin with HTML in notes renders HTML correctly on the index page
+     Failure/Error: expect(hello_line.first.include?(note_content)).to be true
+
+     NoMethodError:
+       undefined method `include?' for nil:NilClass
+
+     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_case_contacts_new_when_admin_with_html_in_notes_renders_html_correctly_on_the_index_page_273.png
+
+
+     # ./spec/system/case_contacts/new_spec.rb:197:in `block (4 levels) in <top (required)>'
 ```
