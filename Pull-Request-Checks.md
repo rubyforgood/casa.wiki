@@ -12,6 +12,7 @@
 - [rspec](#rspec)
 - [spec checker](#spec-checker)
 - [standardrb](#standardrb)
+- [Yaml Lint](#yaml-lint)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -48,3 +49,6 @@ Besides codeclimate, all configuration for these checks are located in [`.github
 
 ### standardrb
 &ensp;&ensp;Checks if ruby files are linted
+
+### Yaml Lint
+&ensp;&ensp;Checks if `.yml` files are linted
