@@ -368,7 +368,8 @@ rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as su
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Casa Cases Controller incorrect error status code
+### [Rspec] Casa Cases Controller incorrect error status code x2
+Last Seen: July 2, 2023
 ```
    1) CasaCasesController when logged in as an admin user #deactivate when request formate is json should return 404 error when provided invalid case_id
      Failure/Error: expect(response.status).to eq 404
