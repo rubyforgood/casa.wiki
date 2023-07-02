@@ -6,6 +6,7 @@
 - [codeclimate](#codeclimate)
 - [CodeQL](#codeql)
 - [docker](#docker)
+- [ERB lint](#erb-lint)
 - [factory bot lint](#factory-bot-lint)
 - [filetype labeler](#filetype-labeler)
 - [rspec](#rspec)
@@ -28,6 +29,9 @@ Besides codeclimate, all configuration for these checks are located in [`.github
 
 ### docker
 &ensp;&ensp;Checks if all the tests pass in the docker environment  
+
+### ERB lint
+&ensp;&ensp;Checks if `.erb` files are linted
   
 ### factory bot lint
 &ensp;&ensp;Checks if the [factories](https://github.com/thoughtbot/factory_bot/blob/master/GETTING_STARTED.md#defining-factories) are valid  
