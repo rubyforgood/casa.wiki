@@ -619,8 +619,8 @@ Possibly Fixed By: https://github.com/rubyforgood/casa/pull/4904
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
 ```
 
-### [Rspec] Sent Emails Table Not Found x8  
-Last Seen: July 2, 2023  
+### [Rspec] Sent Emails Table Not Found x9  
+Last Seen: July 4, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4922
 ```
    1) casa_org/edit has sent emails table
