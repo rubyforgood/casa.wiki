@@ -619,7 +619,7 @@ Possibly Fixed By: https://github.com/rubyforgood/casa/pull/4904
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
 ```
 
-### [Rspec] Sent Emails Table Not Found x9  
+### [Rspec] Sent Emails Table Not Found x10  
 Last Seen: July 4, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4922
 ```
