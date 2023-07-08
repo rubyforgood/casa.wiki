@@ -435,7 +435,8 @@ FactoryBot::InvalidFactoryError: The following factories are invalid:
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] update supervisor too permissive
+### [Rspec] update supervisor too permissive x2
+Last Seen: July 4, 2023
 ```
   1) SupervisorPolicy update? does not allow supervisors to update other supervisors
      Failure/Error: is_expected.not_to permit(supervisor, another_supervisor)
