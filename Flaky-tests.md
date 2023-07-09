@@ -39,7 +39,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/d034d4be8297ff
 ============================================================
 	from /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/default.rb:119:in `response_for'
 ```
-### [Rspec] LearningHours Timeout x45
+### [Rspec] LearningHours Timeout x46
 Last Seen: July 7, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4245
 ```
@@ -103,8 +103,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4245
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### Rspec user.case_contacts_for does not raise an error x7
-Last Seen: June 26, 2023
+### Rspec user.case_contacts_for does not raise an error x8
+Last Seen: July 8, 2023
 
 ```
   1) User#case_contacts_for does not return case_contacts neither unassigned cases or inactive cases
