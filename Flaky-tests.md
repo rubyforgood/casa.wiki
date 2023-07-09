@@ -624,7 +624,7 @@ Possibly Fixed By: https://github.com/rubyforgood/casa/pull/4904
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
 ```
 
-### [Rspec] Sent Emails Table Not Found x14  
+### [Rspec] Sent Emails Table Not Found x15  
 Last Seen: July 8, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4922
 ```
@@ -669,8 +669,8 @@ Last Seen: June 26, 2023
      # ./spec/system/case_contacts/new_spec.rb:197:in `block (4 levels) in <top (required)>'
 ```
 
-### [Rspec] Failed to Find Case Number on New Casa Case Page as an Admin
-Last Seen: June 26, 2023
+### [Rspec] Failed to Find Case Number on New Casa Case Page as an Admin x2
+Last Seen: July 4, 2023
 ```
    1) casa_cases/new when signed in as a Casa Org Admin when all fields are filled is successful
      Failure/Error: expect(page.body).to have_content(case_number)
