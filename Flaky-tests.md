@@ -624,8 +624,8 @@ Possibly Fixed By: https://github.com/rubyforgood/casa/pull/4904
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
 ```
 
-### [Rspec] Sent Emails Table Not Found x16  
-Last Seen: July 8, 2023  
+### [Rspec] Sent Emails Table Not Found x18  
+Last Seen: July 11, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4922
 ```
    1) casa_org/edit has sent emails table
@@ -1125,7 +1125,7 @@ Last Seen: June 28, 2023
        +        <h5 class="mb-3"><label for="case_contact_volunteer_address">c. Volunteer Address</label></h5>
        +        <div class="input-style-1 mb-0">
        +          <input autocomplete="off" type="hidden" value="3" name="case_contact[casa_case_attributes][id]" id="case_contact_casa_case_attributes_id" />        </div>
-       +      </div>
+       +      </div>case_assignment
        +
        +  </div>
        +
