@@ -625,7 +625,7 @@ Last Seen: July 5 2023
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
 ```
 
-### [Rspec] Sent Emails Table Not Found x21  
+### [Rspec] Sent Emails Table Not Found x22  
 Last Seen: July 11, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4922
 ```
