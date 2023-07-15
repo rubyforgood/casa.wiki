@@ -39,8 +39,8 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/d034d4be8297ff
 ============================================================
 	from /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/default.rb:119:in `response_for'
 ```
-### [Rspec] LearningHours Timeout x47
-Last Seen: July 9, 2023  
+### [Rspec] LearningHours Timeout x48
+Last Seen: July 12, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4245
 ```
    1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
