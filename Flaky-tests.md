@@ -546,20 +546,6 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4895
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Too many hidden case contacts x16  
-Linked Issue: https://github.com/rubyforgood/casa/issues/4894  
-Possibly Fixed By: https://github.com/rubyforgood/casa/pull/4904  
-```
-  1) casa_cases/show volunteer user when old case contacts are hidden should display only visible cases to volunteer
-     Failure/Error: expect(page).to have_css("#case_contacts_list .card-content", count: 1)
-       expected to find css "#case_contacts_list .card-content" 1 time but there were no matches
-
-     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_casa_cases_show_3_volunteer_user_when_old_case_contacts_are_hidden_should_display_only_visible_cases_to_volunteer_458.png
-
-
-     # ./spec/system/casa_cases/show_spec.rb:205:in `block (4 levels) in <top (required)>'
-```
-
 ### [Docker] Case Contact Filter Mismatch x2
 Last Seen: July 5 2023
 ```
@@ -625,7 +611,7 @@ Last Seen: July 5 2023
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
 ```
 
-### [Rspec] Sent Emails Table Not Found x24  
+### [Rspec] Sent Emails Table Not Found x25  
 Last Seen: July 12, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4922
 ``
