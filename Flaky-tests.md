@@ -39,9 +39,11 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/d034d4be8297ff
 ============================================================
 	from /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/default.rb:119:in `response_for'
 ```
+
 ### [Rspec] LearningHours Timeout x48
 Last Seen: July 12, 2023  
-Linked Issue: https://github.com/rubyforgood/casa/issues/4245
+Linked Issue: https://github.com/rubyforgood/casa/issues/4245  
+
 ```
    1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
      Failure/Error:
@@ -615,7 +617,7 @@ Last Seen: July 5 2023
 ### [Rspec] Sent Emails Table Not Found x25  
 Last Seen: July 12, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4922
-``
+```
    1) casa_org/edit has sent emails table
      Failure/Error: scroll_to(page.find("table#sent-emails", visible: false))
 
