@@ -659,8 +659,8 @@ Last Seen: June 26, 2023
      # ./spec/system/case_contacts/new_spec.rb:197:in `block (4 levels) in <top (required)>'
 ```
 
-### [Rspec] Failed to Find Case Number on New Casa Case Page as an Admin x2
-Last Seen: July 4, 2023
+### [Rspec] Failed to Find Case Number on New Casa Case Page as an Admin x3
+Last Seen: July 17, 2023
 ```
    1) casa_cases/new when signed in as a Casa Org Admin when all fields are filled is successful
      Failure/Error: expect(page.body).to have_content(case_number)
