@@ -1270,3 +1270,17 @@ Last Seen: July 27, 2023
      # ./spec/system/case_court_reports/index_spec.rb:202:in `block (4 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
+
+### [Rspec] Sign in phrasing mismatch for admin?
+Last Seen: July 27, 2023
+```
+
+  1) view all volunteers admin user when timed out prompts login
+     Failure/Error: expect(page).to have_text "sign in again to continue"
+       expected to find text "sign in again to continue" in "Welcome Back\nSign in to your Existing account to continue\nSign In\nNot registered but want to join? casa@rubyforgood.org\nYou need to sign in before continuing.\nEmail\nPassword\nForgot your password?\nRemember me next time\nLog In"
+
+     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_view_all_volunteers_admin_user_when_timed_out_prompts_login_410.png
+
+
+     # ./spec/system/volunteers/index_spec.rb:189:in `block (4 levels) in <top (required)>'
+```
