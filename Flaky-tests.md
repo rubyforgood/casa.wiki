@@ -40,8 +40,8 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/d034d4be8297ff
 	from /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/default.rb:119:in `response_for'
 ```
 
-### [Rspec] LearningHours Timeout x49
-Last Seen: July 21, 2023  
+### [Rspec] LearningHours Timeout x50
+Last Seen: July 28, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4245  
 
 ```
