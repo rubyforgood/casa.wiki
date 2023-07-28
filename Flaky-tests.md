@@ -1256,3 +1256,17 @@ Last Seen: June 28, 2023
        +</html>
      # ./spec/requests/case_contacts_spec.rb:59:in `block (3 levels) in <top (required)>'
 ```
+
+### [Docker] Court Reports Page Missing Download Link
+Last Seen: July 27, 2023
+```
+   1) case_court_reports/index when selecting a case, volunteer can generate and download a report when court report status is 'submitted' allows admins to download already generated report from case details page
+     Failure/Error: expect(page).to have_link("Click to download")
+       expected to find link "Click to download" but there were no matches
+
+     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_case_court_reports_index_when_selecting_a_case_volunteer_can_generate_and_download_a_report_when_court_report_status_is_submitted_allows_admins_to_download_already_generated_repo_129.png
+
+
+     # ./spec/system/case_court_reports/index_spec.rb:202:in `block (4 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
