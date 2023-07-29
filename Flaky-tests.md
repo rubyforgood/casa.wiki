@@ -661,7 +661,8 @@ Last Seen: June 26, 2023
 ```
 
 ### [Rspec] Failed to Find Case Number on New Casa Case Page as an Admin x5
-Last Seen: July 28, 2023
+Last Seen: July 28, 2023  
+Linked Issue: https://github.com/rubyforgood/casa/issues/5045
 ```
    1) casa_cases/new when signed in as a Casa Org Admin when all fields are filled is successful
      Failure/Error: expect(page.body).to have_content(case_number)
