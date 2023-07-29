@@ -43,6 +43,7 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/d034d4be8297ff
 ### [Rspec] LearningHours Timeout x50
 Last Seen: July 28, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4245  
+Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5029
 
 ```
    1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
