@@ -617,7 +617,8 @@ Last Seen: July 5 2023
 
 ### [Rspec] Sent Emails Table Not Found x27  
 Last Seen: July 20, 2023  
-Linked Issue: https://github.com/rubyforgood/casa/issues/4922
+Linked Issue: https://github.com/rubyforgood/casa/issues/4922  
+Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5035
 ```
    1) casa_org/edit has sent emails table
      Failure/Error: scroll_to(page.find("table#sent-emails", visible: false))
