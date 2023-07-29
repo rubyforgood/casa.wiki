@@ -1287,3 +1287,20 @@ Last Seen: July 27, 2023
 
      # ./spec/system/volunteers/index_spec.rb:189:in `block (4 levels) in <top (required)>'
 ```
+
+### [Rspec] Learning Hour Report Username Mismatch x2
+Last Seen: July 29, 2023  
+```
+
+  1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
+     Failure/Error: expect(row[0]).to eq learning_hours[index - 1].user.display_name
+
+       expected: "User 340"
+            got: "User 342"
+
+       (compared using ==)
+     # ./spec/models/learning_hours_report_spec.rb:22:in `block (5 levels) in <top (required)>'
+     # ./spec/models/learning_hours_report_spec.rb:20:in `each'
+     # ./spec/models/learning_hours_report_spec.rb:20:in `each_with_index'
+     # ./spec/models/learning_hours_report_spec.rb:20:in `block (4 levels) in <top (required)>'
+```
