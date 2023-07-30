@@ -171,7 +171,8 @@ Last Seen: July 11, 2023
 ```
 
 ### [Docker] System Test Edit Casa Case as Supervisor Tall Error x43  
-Issue: https://github.com/rubyforgood/casa/issues/4225
+Issue: https://github.com/rubyforgood/casa/issues/4225  
+Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5041
 ```
 
   1) Edit CASA Case logged in as supervisor edits case
