@@ -1290,6 +1290,8 @@ Last Seen: July 27, 2023
 
 ### [Rspec] Learning Hour Report Username Mismatch x2
 Last Seen: July 29, 2023  
+Linked Issue: https://github.com/rubyforgood/casa/issues/5034  
+Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5036  
 ```
 
   1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
