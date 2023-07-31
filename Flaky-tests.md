@@ -377,8 +377,8 @@ Last Seen: July 21, 2023
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Rspec] Casa Cases Controller incorrect error status code x2
-Last Seen: July 2, 2023
+### [Rspec] Casa Cases Controller incorrect error status code x3
+Last Seen: July 30, 2023
 ```
    1) CasaCasesController when logged in as an admin user #deactivate when request formate is json should return 404 error when provided invalid case_id
      Failure/Error: expect(response.status).to eq 404
