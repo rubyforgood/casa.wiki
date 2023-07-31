@@ -1284,3 +1284,17 @@ Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5036
      # ./spec/models/learning_hours_report_spec.rb:20:in `each_with_index'
      # ./spec/models/learning_hours_report_spec.rb:20:in `block (4 levels) in <top (required)>'
 ```
+
+### [Rspec] Unable to find after court order copy notification
+Last Seen: July 30, 2023
+```
+
+  1) Edit CASA Case logged in as volunteer Copy all court orders from a case should not move court orders from one case to another
+     Failure/Error: expect(page).to have_text("Court orders have been copied")
+       expected to find text "Court orders have been copied" in "Inbox\nMy Cases\nCase Contacts\nLearning Hours\nEmancipation Checklist(s)\nGroup Actions\nMenu\nUser 2631\nEditing CINA-1819\nUpdate CASA Case\n\nCourt Details\nCourt Report Status\nNot submitted\nSubmitted\nIn review\nCompleted\nCourt Orders - Please check that you didn't enter any youth names\nCopy all orders from case:\nCINA-1821\nCopy\nSopor deleniti decerno. Urbanus apostolus velociter. Deserunt qui stultus. Unde tabella conservo. Aequus caries crebro. Confugo antepono absens. Et eaque conventus. Tactus in ascit. Timor teneo alter.\nSet Implementation Status\nUnimplemented\nPartially implemented\nImplemented\nDelete\nAdd a court order\nCourt dates:\nMay 1, 2023 (Attached Report)\nJune 29, 2023 (Attached Report)\nJune 30, 2023\nJuly 20, 2023 (Attached Report)\nAdd a court date\n\nUpdate CASA Case\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions\n×\n!\nCopy all orders from case #CINA-1821?\nAre you sure you want to copy all orders from case #CINA-1821?\nCopy\nCancel"
+
+     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_edit_casa_case_logged_in_as_volunteer_copy_all_court_orders_from_a_case_should_not_move_court_orders_from_one_case_to_another_339.png
+
+
+     # ./spec/system/casa_cases/edit_spec.rb:634:in `block (4 levels) in <top (required)>'
+```
