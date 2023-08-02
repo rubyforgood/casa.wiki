@@ -1300,3 +1300,56 @@ Last Seen: July 30, 2023
 
      # ./spec/system/casa_cases/edit_spec.rb:634:in `block (4 levels) in <top (required)>'
 ```
+
+### [Docker] Can not find alert warning when trying to delete a future court date as a supervisor
+Last Seen: August 1, 2023
+```
+  1) court_dates/edit as a supervisor can delete a future court date
+     Failure/Error: page.driver.browser.switch_to.alert.accept
+
+     Selenium::WebDriver::Error::NoSuchAlertError:
+       no such alert
+         (Session info: headless chrome=94.0.4606.61)
+
+     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_court_dates_edit_as_a_supervisor_can_delete_a_future_court_date_620.png
+
+
+     # #0 0x5603445308f3 <unknown>
+     # #1 0x560344015a3f <unknown>
+     # #2 0x56034400c755 <unknown>
+     # #3 0x560344028f75 <unknown>
+     # #4 0x560344068ecb <unknown>
+     # #5 0x560344028ccf <unknown>
+     # #6 0x560344068d63 <unknown>
+     # #7 0x56034403f144 <unknown>
+     # #8 0x560344040135 <unknown>
+     # #9 0x56034455fc3e <unknown>
+     # #10 0x5603445756b7 <unknown>
+     # #11 0x560344560b95 <unknown>
+     # #12 0x560344576b05 <unknown>
+     # #13 0x5603445552ab <unknown>
+     # #14 0x560344591248 <unknown>
+     # #15 0x5603445913c8 <unknown>
+     # #16 0x5603445ac33d <unknown>
+     # #17 0x7fa5828d3609 start_thread
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/response.rb:55:in `assert_ok'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/response.rb:34:in `initialize'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/common.rb:83:in `new'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/common.rb:83:in `create_response'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/default.rb:104:in `request'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/common.rb:59:in `call'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/bridge.rb:620:in `execute'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/bridge.rb:126:in `alert_text'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/common/alert.rb:27:in `initialize'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/common/target_locator.rb:134:in `new'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/common/target_locator.rb:134:in `alert'
+     # ./spec/system/court_dates/edit_spec.rb:85:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+
+Finished in 6 minutes 21 seconds (files took 8.56 seconds to load)
+2495 examples, 1 failure, 11 pending
+
+Failed examples:
+
+rspec ./spec/system/court_dates/edit_spec.rb:74 # court_dates/edit as a supervisor can delete a future court date
+```
