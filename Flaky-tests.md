@@ -1353,3 +1353,16 @@ Failed examples:
 
 rspec ./spec/system/court_dates/edit_spec.rb:74 # court_dates/edit as a supervisor can delete a future court date
 ```
+
+### [Rspec] Casa Admin Controller too Permissive
+Last Seen: August 1, 2023
+```
+
+  1) CasaAdminPolicy edit? different org does not allow editing admin
+     Failure/Error: is_expected.not_to permit(casa_admin, record)
+       Expected CasaAdminPolicy not to grant edit? on #<CasaAdmin:0x00007f2194ffc1e0> but edit? was granted
+     # ./spec/policies/casa_admin_policy_spec.rb:21:in `block (4 levels) in <top (required)>'
+
+Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
+2495 examples, 1 failure, 11 pending
+```
