@@ -322,6 +322,8 @@ Last Seen: July 21, 2023
 ```
 
 ### [Docker] Judge Scope Order Mismatch x8
+Linked Issue: https://github.com/rubyforgood/casa/issues/5057  
+Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5065  
 ```
  1) Judge default scope orders alphabetically by name
      Failure/Error: expect(described_class.for_organization(casa_org)).to eq(judges.sort_by(&:name))
