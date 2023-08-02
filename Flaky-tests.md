@@ -1405,3 +1405,55 @@ Failed examples:
 
 rspec ./spec/system/volunteers/edit_spec.rb:162 # volunteers/edit saves the user as inactive, but only if the admin confirms
 ```
+
+### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin
+Last Seen: August 1, 2023
+```
+  1) supervisors/edit logged in as an admin can convert the supervisor to an admin
+     Failure/Error: expect(page).to have_text("Supervisor was changed to Admin.")
+       expected to find text "Supervisor was changed to Admin." in "Inbox\nSupervisors\nVolunteers\nOther Duties\nCases\nAdmins\nGroup Actions\nMenu\nUser 2261\nEditing Supervisor\nEmail\nDisplay name\nPhone number\nEmail Reimbursement Requests\nCASA organization CASA Org 1731\nAdded to system August 2, 2023\nInvitation email sent never\nLast logged in never\nInvitation accepted never\nPassword reset last sent never\nWill receive reimbursement request emails No\nSupervisor is ACTIVE Deactivate Supervisor Resend Invitation Change to Admin\nSubmit\nManage Volunteers\n\nAssign a New Volunteer\nSelect a Volunteer\n           Assign Volunteer\nThere are no active, unassigned volunteers available.\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions"
+
+     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_supervisors_edit_logged_in_as_an_admin_can_convert_the_supervisor_to_an_admin_107.png
+
+
+     # ./spec/system/supervisors/edit_spec.rb:131:in `block (3 levels) in <top (required)>'
+```
+
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Supervisor
+Last Seen: August 1, 2023
+```
+   2) supervisors/edit logged in as an admin can deactivate a supervisor
+     Failure/Error:
+       dismiss_confirm do
+         find("a[href='#{deactivate_supervisor_path(supervisor)}']").click
+       end
+
+     Capybara::ModalNotFound:
+       Unable to find modal dialog
+
+     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_supervisors_edit_logged_in_as_an_admin_can_deactivate_a_supervisor_959.png
+
+
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:452:in `rescue in find_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:440:in `find_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:286:in `dismiss_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:853:in `dismiss_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:679:in `dismiss_confirm'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `dismiss_confirm'
+     # ./spec/system/supervisors/edit_spec.rb:80:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+     # ------------------
+     # --- Caused by: ---
+     # Selenium::WebDriver::Error::TimeoutError:
+     #   timed out after 2 seconds (no such alert
+     #     (Session info: headless chrome=94.0.4606.61))
+     #   /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/common/wait.rb:73:in `until'
+
+Finished in 7 minutes 53 seconds (files took 10.08 seconds to load)
+2495 examples, 2 failures, 11 pending
+
+Failed examples:
+
+rspec ./spec/system/supervisors/edit_spec.rb:74 # supervisors/edit logged in as an admin can deactivate a supervisor
+```
