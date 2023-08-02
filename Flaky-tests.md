@@ -17,7 +17,7 @@
 If there isn't a linked issue under a flake record, it does not exist and no one is working on it.  
 We've only started timestamping them after June 27 2023.  
 [Docker] means it has only been obeserved to fail in a docker environment. [Rspec] means it fails in and outside of docker.  
-x# at the end of a test title is the number of times it has been seen in github actions. If there is not a number it has only been seen to fail once.
+x# at the end of a test title is the number of times it has been seen in github actions. If there is not a number it has only been seen to fail once and may not actually be a flaky test.
 
 ### [Rspec] Failure Outside of Tests x16
 Last Seen: July 29, 2023
