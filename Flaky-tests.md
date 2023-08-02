@@ -1357,7 +1357,6 @@ rspec ./spec/system/court_dates/edit_spec.rb:74 # court_dates/edit as a supervis
 ### [Rspec] Casa Admin Controller too Permissive
 Last Seen: August 1, 2023
 ```
-
   1) CasaAdminPolicy edit? different org does not allow editing admin
      Failure/Error: is_expected.not_to permit(casa_admin, record)
        Expected CasaAdminPolicy not to grant edit? on #<CasaAdmin:0x00007f2194ffc1e0> but edit? was granted
@@ -1365,4 +1364,44 @@ Last Seen: August 1, 2023
 
 Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
+```
+
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer
+Last Seen: August 1, 2023
+```
+   1) volunteers/edit saves the user as inactive, but only if the admin confirms
+     Failure/Error:
+       dismiss_confirm do
+         scroll_to(".actions")
+         click_on "Deactivate volunteer"
+       end
+
+     Capybara::ModalNotFound:
+       Unable to find modal dialog
+
+     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_volunteers_edit_saves_the_user_as_inactive__but_only_if_the_admin_confirms_886.png
+
+
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:452:in `rescue in find_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:440:in `find_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:286:in `dismiss_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:853:in `dismiss_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:679:in `dismiss_confirm'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `dismiss_confirm'
+     # ./spec/system/volunteers/edit_spec.rb:170:in `block (2 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+     # ------------------
+     # --- Caused by: ---
+     # Selenium::WebDriver::Error::TimeoutError:
+     #   timed out after 2 seconds (no such alert
+     #     (Session info: headless chrome=94.0.4606.61))
+     #   /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/common/wait.rb:73:in `until'
+
+Finished in 6 minutes 26 seconds (files took 8.43 seconds to load)
+2495 examples, 1 failure, 11 pending
+
+Failed examples:
+
+rspec ./spec/system/volunteers/edit_spec.rb:162 # volunteers/edit saves the user as inactive, but only if the admin confirms
 ```
