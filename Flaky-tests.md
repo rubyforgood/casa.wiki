@@ -54,9 +54,7 @@ Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5029
 
      Timeout::Error:
        execution expired
-     # /usr/local/bundle/gems/timeout-0.4.0/lib/timeout.rb:43:in `rescue in handle_timeout'
-     # /usr/local/bundle/gems/timeout-0.4.0/lib/timeout.rb:40:in `handle_timeout'
-     # /usr/local/bundle/gems/timeout-0.4.0/lib/timeout.rb:195:in `timeout'
+     ...
      # ./spec/support/csv_exporter_helper.rb:5:in `wait_for_csv_parse'
      # ./spec/models/learning_hours_report_spec.rb:23:in `block (5 levels) in <top (required)>'
      # ./spec/models/learning_hours_report_spec.rb:22:in `each'
@@ -202,32 +200,9 @@ Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5041
      # #17 0x55e4661253c8 <unknown>
      # #18 0x55e46614033d <unknown>
      # #19 0x7f16fb003609 start_thread
-     # /usr/local/bundle/gems/selenium-webdriver-4.5.0/lib/selenium/webdriver/remote/response.rb:56:in `assert_ok'
-     # /usr/local/bundle/gems/selenium-webdriver-4.5.0/lib/selenium/webdriver/remote/response.rb:35:in `initialize'
-     # /usr/local/bundle/gems/selenium-webdriver-4.5.0/lib/selenium/webdriver/remote/http/common.rb:83:in `new'
-     # /usr/local/bundle/gems/selenium-webdriver-4.5.0/lib/selenium/webdriver/remote/http/common.rb:83:in `create_response'
-     # /usr/local/bundle/gems/selenium-webdriver-4.5.0/lib/selenium/webdriver/remote/http/default.rb:103:in `request'
-     # /usr/local/bundle/gems/selenium-webdriver-4.5.0/lib/selenium/webdriver/remote/http/common.rb:59:in `call'
-     # /usr/local/bundle/gems/selenium-webdriver-4.5.0/lib/selenium/webdriver/remote/bridge.rb:625:in `execute'
-     # /usr/local/bundle/gems/selenium-webdriver-4.5.0/lib/selenium/webdriver/remote/bridge.rb:396:in `click_element'
-     # /usr/local/bundle/gems/selenium-webdriver-4.5.0/lib/selenium/webdriver/common/element.rb:77:in `click'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/node.rb:110:in `click'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/extensions/file_input_click_emulation.rb:6:in `click'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/selenium/nodes/chrome_node.rb:40:in `click'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/node/element.rb:172:in `block in click'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/node/element.rb:608:in `block in perform_click_action'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/node/base.rb:83:in `synchronize'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/node/element.rb:608:in `perform_click_action'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/node/element.rb:171:in `click'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/node/actions.rb:26:in `click_link_or_button'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/session.rb:771:in `click_on'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/dsl.rb:52:in `call'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/dsl.rb:52:in `click_on'
+     ...
      # ./spec/system/casa_cases/edit_spec.rb:196:in `block (4 levels) in <top (required)>'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/session.rb:363:in `within'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/dsl.rb:52:in `call'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/dsl.rb:52:in `within_element'
-     # /usr/local/bundle/gems/capybara-3.37.1/lib/capybara/rspec/matcher_proxies.rb:15:in `within'
+     ...
      # ./spec/system/casa_cases/edit_spec.rb:195:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 
@@ -1409,14 +1384,7 @@ Last Seen August 7, 2023
      Capybara::ElementNotFound:
        Unable to find link or button "New Case"
 
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:312:in `block in synced_resolve'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:84:in `synchronize'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:301:in `synced_resolve'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:60:in `find'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:26:in `click_link_or_button'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:773:in `click_on'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `click_on'
+     ...
      # ./spec/system/casa_cases/new_spec.rb:18:in `block (4 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
@@ -1454,27 +1422,7 @@ Last Seen: August 7, 2023
      # #20 0x562b407c13c8 <unknown>
      # #21 0x562b407dc33d <unknown>
      # #22 0x7fd4e439b609 start_thread
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/response.rb:55:in `assert_ok'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/response.rb:34:in `initialize'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/common.rb:83:in `new'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/common.rb:83:in `create_response'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/default.rb:104:in `request'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/common.rb:59:in `call'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/bridge.rb:620:in `execute'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/bridge.rb:390:in `click_element'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/common/element.rb:77:in `click'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/node.rb:108:in `click'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/extensions/file_input_click_emulation.rb:6:in `click'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/nodes/chrome_node.rb:40:in `click'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/element.rb:172:in `block in click'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/element.rb:608:in `block in perform_click_action'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:84:in `synchronize'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/element.rb:608:in `perform_click_action'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/element.rb:[171](https://github.com/rubyforgood/casa/actions/runs/5784484125/job/15675257344?pr=5101#step:8:172):in `click'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:26:in `click_link_or_button'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:773:in `click_on'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `click_on'
+     ...
      # ./spec/system/case_contacts/additional_expenses_spec.rb:210:in `block (4 levels) in <top (required)>'
      # ./spec/system/case_contacts/additional_expenses_spec.rb:209:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
