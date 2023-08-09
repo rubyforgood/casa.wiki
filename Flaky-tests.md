@@ -182,9 +182,6 @@ Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5041
        element not interactable: element has zero size
          (Session info: headless chrome=94.0.4606.61)
 
-     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_edit_casa_case_logged_in_as_supervisor_edits_case_372.png
-
-
      # #0 0x55e4660c48f3 <unknown>
      # #1 0x55e465ba9ba8 <unknown>
      # #2 0x55e465be0dce <unknown>
@@ -408,9 +405,6 @@ Last Seen: July 30, 2023
      Failure/Error: expect(page).to have_button("Resolve Reminder")
        expected to find button "Resolve Reminder" that is not disabled but there were no matches
 
-     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_followups_create_creating_a_followup_when_confirming_the_swal_alert_creates_a_followup_without_a_note_when_the_note_textarea_is_empty_291.png
-
-
      # ./spec/system/case_contacts/followups/create_spec.rb:37:in `block (4 levels) in <top (required)>'
 ```
 
@@ -606,9 +600,6 @@ Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5035
      Capybara::ElementNotFound:
        Unable to find css "table#sent-emails"
 
-     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_casa_org_edit_has_sent_emails_table_100.png
-
-
      # ./spec/system/casa_org/edit_spec.rb:90:in `block (2 levels) in <top (required)>'
 ```
 
@@ -635,9 +626,6 @@ Last Seen: August 7, 2023
      NoMethodError:
        undefined method `include?' for nil:NilClass
 
-     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_case_contacts_new_when_admin_with_html_in_notes_renders_html_correctly_on_the_index_page_273.png
-
-
      # ./spec/system/case_contacts/new_spec.rb:197:in `block (4 levels) in <top (required)>'
 ```
 
@@ -648,9 +636,6 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5045
    1) casa_cases/new when signed in as a Casa Org Admin when all fields are filled is successful
      Failure/Error: expect(page.body).to have_content(case_number)
        expected to find text "12345" in "\n  CASA Volunteer Tracking\n\n  \n  \n\n  \n  \n\n  \n  \n  \n  \n\n  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n  \n  \n\n\n  \n  \n  \n\n\n\n"
-
-     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_casa_cases_new_when_signed_in_as_a_casa_org_admin_when_all_fields_are_filled_is_successful_540.png
-
 
      # ./spec/system/casa_cases/new_spec.rb:41:in `block (5 levels) in <top (required)>'
      # ./spec/system/casa_cases/new_spec.rb:24:in `block (4 levels) in <top (required)>'
@@ -1247,9 +1232,6 @@ Last Seen: July 27, 2023
      Failure/Error: expect(page).to have_link("Click to download")
        expected to find link "Click to download" but there were no matches
 
-     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_case_court_reports_index_when_selecting_a_case_volunteer_can_generate_and_download_a_report_when_court_report_status_is_submitted_allows_admins_to_download_already_generated_repo_129.png
-
-
      # ./spec/system/case_court_reports/index_spec.rb:202:in `block (4 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
@@ -1261,9 +1243,6 @@ Last Seen: July 27, 2023
   1) view all volunteers admin user when timed out prompts login
      Failure/Error: expect(page).to have_text "sign in again to continue"
        expected to find text "sign in again to continue" in "Welcome Back\nSign in to your Existing account to continue\nSign In\nNot registered but want to join? casa@rubyforgood.org\nYou need to sign in before continuing.\nEmail\nPassword\nForgot your password?\nRemember me next time\nLog In"
-
-     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_view_all_volunteers_admin_user_when_timed_out_prompts_login_410.png
-
 
      # ./spec/system/volunteers/index_spec.rb:189:in `block (4 levels) in <top (required)>'
 ```
@@ -1295,9 +1274,6 @@ Last Seen: July 30, 2023
      Failure/Error: expect(page).to have_text("Court orders have been copied")
        expected to find text "Court orders have been copied" in "Inbox\nMy Cases\nCase Contacts\nLearning Hours\nEmancipation Checklist(s)\nGroup Actions\nMenu\nUser 2631\nEditing CINA-1819\nUpdate CASA Case\n\nCourt Details\nCourt Report Status\nNot submitted\nSubmitted\nIn review\nCompleted\nCourt Orders - Please check that you didn't enter any youth names\nCopy all orders from case:\nCINA-1821\nCopy\nSopor deleniti decerno. Urbanus apostolus velociter. Deserunt qui stultus. Unde tabella conservo. Aequus caries crebro. Confugo antepono absens. Et eaque conventus. Tactus in ascit. Timor teneo alter.\nSet Implementation Status\nUnimplemented\nPartially implemented\nImplemented\nDelete\nAdd a court order\nCourt dates:\nMay 1, 2023 (Attached Report)\nJune 29, 2023 (Attached Report)\nJune 30, 2023\nJuly 20, 2023 (Attached Report)\nAdd a court date\n\nUpdate CASA Case\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions\n×\n!\nCopy all orders from case #CINA-1821?\nAre you sure you want to copy all orders from case #CINA-1821?\nCopy\nCancel"
 
-     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_edit_casa_case_logged_in_as_volunteer_copy_all_court_orders_from_a_case_should_not_move_court_orders_from_one_case_to_another_339.png
-
-
      # ./spec/system/casa_cases/edit_spec.rb:634:in `block (4 levels) in <top (required)>'
 ```
 
@@ -1310,9 +1286,6 @@ Last Seen: August 7, 2023
      Selenium::WebDriver::Error::NoSuchAlertError:
        no such alert
          (Session info: headless chrome=94.0.4606.61)
-
-     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_court_dates_edit_as_a_supervisor_can_delete_a_future_court_date_620.png
-
 
      # #0 0x5603445308f3 <unknown>
      # #1 0x560344015a3f <unknown>
@@ -1332,17 +1305,7 @@ Last Seen: August 7, 2023
      # #15 0x5603445913c8 <unknown>
      # #16 0x5603445ac33d <unknown>
      # #17 0x7fa5828d3609 start_thread
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/response.rb:55:in `assert_ok'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/response.rb:34:in `initialize'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/common.rb:83:in `new'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/common.rb:83:in `create_response'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/default.rb:104:in `request'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/common.rb:59:in `call'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/bridge.rb:620:in `execute'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/bridge.rb:126:in `alert_text'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/common/alert.rb:27:in `initialize'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/common/target_locator.rb:134:in `new'
-     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/common/target_locator.rb:134:in `alert'
+     ...
      # ./spec/system/court_dates/edit_spec.rb:85:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 
@@ -1379,16 +1342,7 @@ Last Seen: August 7, 2023
      Capybara::ModalNotFound:
        Unable to find modal dialog
 
-     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_volunteers_edit_saves_the_user_as_inactive__but_only_if_the_admin_confirms_886.png
-
-
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:452:in `rescue in find_modal'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:440:in `find_modal'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:286:in `dismiss_modal'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:853:in `dismiss_modal'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:679:in `dismiss_confirm'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `dismiss_confirm'
+     ...
      # ./spec/system/volunteers/edit_spec.rb:170:in `block (2 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
      # ------------------
@@ -1413,9 +1367,6 @@ Last Seen: August 7, 2023
      Failure/Error: expect(page).to have_text("Supervisor was changed to Admin.")
        expected to find text "Supervisor was changed to Admin." in "Inbox\nSupervisors\nVolunteers\nOther Duties\nCases\nAdmins\nGroup Actions\nMenu\nUser 2261\nEditing Supervisor\nEmail\nDisplay name\nPhone number\nEmail Reimbursement Requests\nCASA organization CASA Org 1731\nAdded to system August 2, 2023\nInvitation email sent never\nLast logged in never\nInvitation accepted never\nPassword reset last sent never\nWill receive reimbursement request emails No\nSupervisor is ACTIVE Deactivate Supervisor Resend Invitation Change to Admin\nSubmit\nManage Volunteers\n\nAssign a New Volunteer\nSelect a Volunteer\n           Assign Volunteer\nThere are no active, unassigned volunteers available.\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions"
 
-     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_supervisors_edit_logged_in_as_an_admin_can_convert_the_supervisor_to_an_admin_107.png
-
-
      # ./spec/system/supervisors/edit_spec.rb:131:in `block (3 levels) in <top (required)>'
 ```
 
@@ -1431,16 +1382,7 @@ Last Seen: August 1, 2023
      Capybara::ModalNotFound:
        Unable to find modal dialog
 
-     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_supervisors_edit_logged_in_as_an_admin_can_deactivate_a_supervisor_959.png
-
-
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:452:in `rescue in find_modal'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:440:in `find_modal'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:286:in `dismiss_modal'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:853:in `dismiss_modal'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:679:in `dismiss_confirm'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `dismiss_confirm'
+     ...
      # ./spec/system/supervisors/edit_spec.rb:80:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
      # ------------------
