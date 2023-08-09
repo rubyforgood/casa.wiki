@@ -626,8 +626,8 @@ Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5035
      # ./spec/models/volunteer_spec.rb:48:in `block (3 levels) in <top (required)>'
 ```
 
-### [Rspec] Failed to Locate Element on New Case Contact Page x2
-Last Seen: July 31, 2023
+### [Rspec] Failed to Locate Element on New Case Contact Page x3
+Last Seen: August 7, 2023
 ```
    1) case_contacts/new when admin with HTML in notes renders HTML correctly on the index page
      Failure/Error: expect(hello_line.first.include?(note_content)).to be true
@@ -1301,8 +1301,8 @@ Last Seen: July 30, 2023
      # ./spec/system/casa_cases/edit_spec.rb:634:in `block (4 levels) in <top (required)>'
 ```
 
-### [Docker] Can not find alert warning when trying to delete a future court date as a supervisor
-Last Seen: August 1, 2023
+### [Docker] Can not find alert warning when trying to delete a future court date as a supervisor x2
+Last Seen: August 7, 2023
 ```
   1) court_dates/edit as a supervisor can delete a future court date
      Failure/Error: page.driver.browser.switch_to.alert.accept
@@ -1366,8 +1366,8 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x2
-Last Seen: August 1, 2023
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x3
+Last Seen: August 7, 2023
 ```
    1) volunteers/edit saves the user as inactive, but only if the admin confirms
      Failure/Error:
@@ -1406,8 +1406,8 @@ Failed examples:
 rspec ./spec/system/volunteers/edit_spec.rb:162 # volunteers/edit saves the user as inactive, but only if the admin confirms
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin
-Last Seen: August 1, 2023
+### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x2
+Last Seen: August 7, 2023
 ```
   1) supervisors/edit logged in as an admin can convert the supervisor to an admin
      Failure/Error: expect(page).to have_text("Supervisor was changed to Admin.")
@@ -1456,4 +1456,84 @@ Finished in 7 minutes 53 seconds (files took 10.08 seconds to load)
 Failed examples:
 
 rspec ./spec/system/supervisors/edit_spec.rb:74 # supervisors/edit logged in as an admin can deactivate a supervisor
+```
+
+### [Docker] Failed to click on new case button as admin
+Last Seen August 7, 2023
+```
+  1) casa_cases/new when signed in as a Casa Org Admin when all fields are filled is successful
+     Failure/Error: click_on "New Case"
+
+     Capybara::ElementNotFound:
+       Unable to find link or button "New Case"
+
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:312:in `block in synced_resolve'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:84:in `synchronize'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:301:in `synced_resolve'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:60:in `find'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:26:in `click_link_or_button'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:773:in `click_on'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `click_on'
+     # ./spec/system/casa_cases/new_spec.rb:18:in `block (4 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
+
+### [Docker] Failed to submit additional expenses form
+Last Seen: August 7, 2023
+```
+1) additional_expenses when setting additional expenses verifies that an additional expense without a description will cause an error
+     Failure/Error: click_on "Submit"
+
+     Selenium::WebDriver::Error::ElementClickInterceptedError:
+       element click intercepted: Element is not clickable at point (345, 2242)
+         (Session info: headless chrome=94.0.4606.61)
+
+     # #0 0x562b407608f3 <unknown>
+     # #1 0x562b40245ba8 <unknown>
+     # #2 0x562b40282f0a <unknown>
+     # #3 0x562b402809b4 <unknown>
+     # #4 0x562b4027e13a <unknown>
+     # #5 0x562b4027caec <unknown>
+     # #6 0x562b40270818 <unknown>
+     # #7 0x562b40298e72 <unknown>
+     # #8 0x562b40270593 <unknown>
+     # #9 0x562b40298f7e <unknown>
+     # #10 0x562b402abdac <unknown>
+     # #11 0x562b40298d63 <unknown>
+     # #12 0x562b4026f144 <unknown>
+     # #13 0x562b40270[135](https://github.com/rubyforgood/casa/actions/runs/5784484125/job/15675257344?pr=5101#step:8:136) <unknown>
+     # #14 0x562b4078fc3e <unknown>
+     # #15 0x562b407a56b7 <unknown>
+     # #16 0x562b40790b95 <unknown>
+     # #17 0x562b407a6b05 <unknown>
+     # #18 0x562b407852ab <unknown>
+     # #19 0x562b407c1248 <unknown>
+     # #20 0x562b407c13c8 <unknown>
+     # #21 0x562b407dc33d <unknown>
+     # #22 0x7fd4e439b609 start_thread
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/response.rb:55:in `assert_ok'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/response.rb:34:in `initialize'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/common.rb:83:in `new'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/common.rb:83:in `create_response'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/default.rb:104:in `request'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/common.rb:59:in `call'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/bridge.rb:620:in `execute'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/bridge.rb:390:in `click_element'
+     # /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/common/element.rb:77:in `click'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/node.rb:108:in `click'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/extensions/file_input_click_emulation.rb:6:in `click'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/nodes/chrome_node.rb:40:in `click'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/element.rb:172:in `block in click'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/element.rb:608:in `block in perform_click_action'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:84:in `synchronize'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/element.rb:608:in `perform_click_action'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/element.rb:[171](https://github.com/rubyforgood/casa/actions/runs/5784484125/job/15675257344?pr=5101#step:8:172):in `click'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:26:in `click_link_or_button'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:773:in `click_on'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `click_on'
+     # ./spec/system/case_contacts/additional_expenses_spec.rb:210:in `block (4 levels) in <top (required)>'
+     # ./spec/system/case_contacts/additional_expenses_spec.rb:209:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
