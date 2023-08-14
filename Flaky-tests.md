@@ -1427,3 +1427,47 @@ Last Seen: August 7, 2023
      # ./spec/system/case_contacts/additional_expenses_spec.rb:209:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
+
+### [Docker] System Test Configuration Failure
+Last Seen: August 12, 2023
+
+Every system test fails with a stack trace like
+```
+ 124.2) Failure/Error: Unable to infer file and line number from backtrace
+
+              Selenium::WebDriver::Error::InvalidSessionIdError:
+                invalid session id
+              # #0 0x5556fee708f3 <unknown>
+              # #1 0x5556fe955a3f <unknown>
+              # #2 0x5556fe97e9cb <unknown>
+              # #3 0x5556fe9a8dec <unknown>
+              # #4 0x5556fe9a6b12 <unknown>
+              # #5 0x5556fe9a6347 <unknown>
+              # #6 0x5556fe92d774 <unknown>
+              # #7 0x5556fe92e5a0 <unknown>
+              # #8 0x5556fee9fc3e <unknown>
+              # #9 0x5556feeb56b7 <unknown>
+              # #10 0x5556feea0b95 <unknown>
+              # #11 0x5556feeb6b05 <unknown>
+              # #12 0x5556fee952ab <unknown>
+              # #13 0x5556fe92d300 <unknown>
+              # #14 0x7fb76e4cf0b3 __libc_start_main
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/response.rb:55:in `assert_ok'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/response.rb:34:in `initialize'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/common.rb:83:in `new'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/common.rb:83:in `create_response'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/default.rb:103:in `request'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/common.rb:59:in `call'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/bridge.rb:620:in `execute'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/bridge.rb:267:in `screenshot'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/driver.rb:339:in `screenshot'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/takes_screenshot.rb:54:in `screenshot_as'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/takes_screenshot.rb:56:in `screenshot_as'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/takes_screenshot.rb:39:in `block in save_screenshot'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/takes_screenshot.rb:39:in `open'
+              # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/takes_screenshot.rb:39:in `save_screenshot'
+              # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:161:in `save_screenshot'
+              # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:747:in `block in save_screenshot'
+              # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:747:in `save_screenshot'
+              # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
