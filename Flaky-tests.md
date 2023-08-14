@@ -1471,3 +1471,17 @@ Every system test fails with a stack trace like
               # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:747:in `save_screenshot'
               # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
+
+### [Rspec] Unexpected Space in Date x3
+Last Seen: August 12, 2023
+```
+  1) casa_cases/new when signed in as a Casa Org Admin when all fields are filled is successful
+     Failure/Error: expect(page).to have_content(I18n.l(court_date, format: :day_and_date))
+       expected to find text "Saturday,  2-SEP-2023" in "Inbox\nSupervisors\nVolunteers\nOther Duties\nCases\nAdmins\nGroup Actions\nMenu\nUser 1666\nCASA case was successfully created.\n🦋CASA Case Details\nNew Case Contact\nEdit Case Details\nEmancipation 0 / 0\nGenerate Report\nCase number: 12345\nTransition Aged Youth: Yes 🦋\nYouth's Date in Care:\nNext Court Date: Saturday, 2-SEP-2023\nAdd to Calendar\nCourt Report Status: Not submitted\nCourt dates:\nSeptember 2, 2023\nAdd a court date\nPlacements: No Placements\nAssigned Volunteers:\n\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions"
+
+     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_casa_cases_new_when_signed_in_as_a_casa_org_admin_when_all_fields_are_filled_is_successful_899.png
+
+
+     # ./spec/system/casa_cases/new_spec.rb:39:in `block (5 levels) in <top (required)>'
+     # ./spec/system/casa_cases/new_spec.rb:20:in `block (4 levels) in <top (required)>'
+```
