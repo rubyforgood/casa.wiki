@@ -1445,7 +1445,7 @@ Last Seen: August 7, 2023
 ### [Docker] System Test Configuration Failure x2
 Last Seen: August 15, 2023
 
-Every system test fails with a stack trace like
+Most system tests fail with a stack trace like
 ```
  124.2) Failure/Error: Unable to infer file and line number from backtrace
 
@@ -1484,6 +1484,35 @@ Every system test fails with a stack trace like
               # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:747:in `block in save_screenshot'
               # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:747:in `save_screenshot'
               # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+
+ 414) ReimbursementDatatable multiple record handling order by case number explicit ascending order should order correctly
+       Failure/Error:
+         create(
+           :case_contact,
+           casa_case: casa_case,
+           occurred_at: Time.new - possible_occurred_at_offsets.pop,
+           miles_driven: possible_miles_driven_values.pop
+         )
+
+       ActiveRecord::RecordInvalid:
+         Validation failed: Occurred at cannot be in the future
+       # /usr/local/bundle/gems/factory_bot-6.2.1/lib/factory_bot/evaluation.rb:18:in `create'
+       # /usr/local/bundle/gems/factory_bot-6.2.1/lib/factory_bot/strategy/create.rb:12:in `block in result'
+       # /usr/local/bundle/gems/factory_bot-6.2.1/lib/factory_bot/strategy/create.rb:9:in `result'
+       # /usr/local/bundle/gems/factory_bot-6.2.1/lib/factory_bot/factory.rb:43:in `run'
+       # /usr/local/bundle/gems/factory_bot-6.2.1/lib/factory_bot/factory_runner.rb:29:in `block in run'
+       # /usr/local/bundle/gems/factory_bot-6.2.1/lib/factory_bot/factory_runner.rb:28:in `run'
+       # /usr/local/bundle/gems/factory_bot-6.2.1/lib/factory_bot/strategy_syntax_method_registrar.rb:28:in `block in define_singular_strategy_method'
+       # ./spec/datatables/reimbursement_datatable_spec.rb:116:in `block (5 levels) in <top (required)>'
+       # ./spec/datatables/reimbursement_datatable_spec.rb:115:in `times'
+       # ./spec/datatables/reimbursement_datatable_spec.rb:115:in `each'
+       # ./spec/datatables/reimbursement_datatable_spec.rb:115:in `collect'
+       # ./spec/datatables/reimbursement_datatable_spec.rb:115:in `block (4 levels) in <top (required)>'
+       # ./spec/datatables/reimbursement_datatable_spec.rb:113:in `times'
+       # ./spec/datatables/reimbursement_datatable_spec.rb:113:in `each'
+       # ./spec/datatables/reimbursement_datatable_spec.rb:113:in `collect'
+       # ./spec/datatables/reimbursement_datatable_spec.rb:113:in `block (3 levels) in <top (required)>'
+       # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
 ### [Rspec] Unexpected Space in Date x3
