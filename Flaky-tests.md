@@ -1345,6 +1345,20 @@ Last Seen: August 8, 2023
      # ./spec/system/supervisors/edit_spec.rb:131:in `block (3 levels) in <top (required)>'
 ```
 
+### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor
+Last Seen: August 15, 2023
+```
+  1) casa_admins/edit can convert the admin to a supervisor
+     Failure/Error: expect(page).to have_text("Admin was changed to Supervisor.")
+       expected to find text "Admin was changed to Supervisor." in "Inbox\nSupervisors\nVolunteers\nOther Duties\nCases\nAdmins\nGroup Actions\nMenu\nUser 1960\nEdit Casa Admin\nEmail\nDisplay name\nPhone number\nEmail Reimbursement Requests\nCASA organization CASA Org 1618\nAdded to system August 15, 2023\nInvitation email sent never\nLast logged in never\nInvitation accepted never\nPassword reset last sent never\nWill receive reimbursement request emails No\nAdmin is\nACTIVE\nDeactivate Resend Invitation Change to Supervisor\nSubmit\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions"
+
+     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_casa_admins_edit_can_convert_the_admin_to_a_supervisor_465.png
+
+
+     # ./spec/system/casa_admins/edit_spec.rb:114:in `block (2 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
+
 ### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Supervisor
 Last Seen: August 1, 2023
 ```
@@ -1428,8 +1442,8 @@ Last Seen: August 7, 2023
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] System Test Configuration Failure
-Last Seen: August 12, 2023
+### [Docker] System Test Configuration Failure x2
+Last Seen: August 15, 2023
 
 Every system test fails with a stack trace like
 ```
