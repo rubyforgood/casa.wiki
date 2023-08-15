@@ -1513,6 +1513,44 @@ Most system tests fail with a stack trace like
        # ./spec/datatables/reimbursement_datatable_spec.rb:113:in `collect'
        # ./spec/datatables/reimbursement_datatable_spec.rb:113:in `block (3 levels) in <top (required)>'
        # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+
+      90.4) Failure/Error: Unable to infer file and line number from backtrace
+
+            Selenium::WebDriver::Error::InvalidArgumentError:
+              invalid argument: 'handle' must be a string
+                (Session info: headless chrome=94.0.4606.61)
+            # #0 0x55d82ed1e8f3 <unknown>
+            # #1 0x55d82e803ba8 <unknown>
+            # #2 0x55d82e860067 <unknown>
+            # #3 0x55d82e856e38 <unknown>
+            # #4 0x55d82e82d144 <unknown>
+            # #5 0x55d82e82e135 <unknown>
+            # #6 0x55d82ed4dc3e <unknown>
+            # #7 0x55d82ed636b7 <unknown>
+            # #8 0x55d82ed4eb95 <unknown>
+            # #9 0x55d82ed64b05 <unknown>
+            # #10 0x55d82ed432ab <unknown>
+            # #11 0x55d82ed7f248 <unknown>
+            # #12 0x55d82ed7f3c8 <unknown>
+            # #13 0x55d82ed9a33d <unknown>
+            # #14 0x7ff1c9c36609 start_thread
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/response.rb:55:in `assert_ok'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/response.rb:34:in `initialize'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/common.rb:83:in `new'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/common.rb:83:in `create_response'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/default.rb:103:in `request'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/common.rb:59:in `call'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/bridge.rb:620:in `execute'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/bridge.rb:168:in `switch_to_window'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/target_locator.rb:107:in `window'
+            # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:270:in `switch_to_window'
+            # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver_specializations/chrome_driver.rb:40:in `reset!'
+            # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:131:in `reset!'
+            # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara.rb:327:in `block in reset_sessions!'
+            # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara.rb:327:in `reverse_each'
+            # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara.rb:327:in `reset_sessions!'
+            # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/rspec.rb:20:in `block (2 levels) in <top (required)>'
+            # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
 ### [Rspec] Unexpected Space in Date x3
