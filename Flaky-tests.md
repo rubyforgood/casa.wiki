@@ -1551,6 +1551,48 @@ Most system tests fail with a stack trace like
             # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara.rb:327:in `reset_sessions!'
             # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/rspec.rb:20:in `block (2 levels) in <top (required)>'
             # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+
+      90.2) Failure/Error: Unable to infer file and line number from backtrace
+
+            Selenium::WebDriver::Error::NoSuchWindowError:
+              no such window: target window already closed
+              from unknown error: web view not found
+                (Session info: headless chrome=94.0.4606.61)
+            # #0 0x55d82ed1e8f3 <unknown>
+            # #1 0x55d82e803ba8 <unknown>
+            # #2 0x55d82e7e4702 <unknown>
+            # #3 0x55d82e85a24b <unknown>
+            # #4 0x55d82e869465 <unknown>
+            # #5 0x55d82e856d63 <unknown>
+            # #6 0x55d82e82d144 <unknown>
+            # #7 0x55d82e82e135 <unknown>
+            # #8 0x55d82ed4dc3e <unknown>
+            # #9 0x55d82ed636b7 <unknown>
+            # #10 0x55d82ed4eb95 <unknown>
+            # #11 0x55d82ed64b05 <unknown>
+            # #12 0x55d82ed432ab <unknown>
+            # #13 0x55d82ed7f248 <unknown>
+            # #14 0x55d82ed7f3c8 <unknown>
+            # #15 0x55d82ed9a33d <unknown>
+            # #16 0x7ff1c9c36609 start_thread
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/response.rb:55:in `assert_ok'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/response.rb:34:in `initialize'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/common.rb:83:in `new'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/common.rb:83:in `create_response'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/default.rb:103:in `request'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/common.rb:59:in `call'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/bridge.rb:620:in `execute'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/bridge.rb:267:in `screenshot'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/driver.rb:339:in `screenshot'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/takes_screenshot.rb:54:in `screenshot_as'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/takes_screenshot.rb:56:in `screenshot_as'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/takes_screenshot.rb:39:in `block in save_screenshot'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/takes_screenshot.rb:39:in `open'
+            # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/takes_screenshot.rb:39:in `save_screenshot'
+            # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:161:in `save_screenshot'
+            # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:747:in `block in save_screenshot'
+            # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:747:in `save_screenshot'
+            # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
 ### [Rspec] Unexpected Space in Date x3
