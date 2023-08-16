@@ -119,7 +119,8 @@ Last Seen: July 8, 2023
 ```
 
 ### [Rspec] Expected to find text "X" in "Y" x5
-Last Seen: August 15, 2023
+Last Seen: August 15, 2023  
+Linked Issue: https://github.com/rubyforgood/casa/issues/5125
 ```
    1) all_casa_admin/dashboard/show when authenticated user organization table displays the correct number of case contacts
      Failure/Error: expect(org2_row.find("td:nth(4)")).to have_content("6")
