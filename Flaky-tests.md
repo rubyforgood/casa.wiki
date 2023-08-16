@@ -1359,8 +1359,8 @@ Last Seen: August 15, 2023
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Supervisor
-Last Seen: August 1, 2023
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Supervisor x2
+Last Seen: August 15, 2023
 ```
    2) supervisors/edit logged in as an admin can deactivate a supervisor
      Failure/Error:
