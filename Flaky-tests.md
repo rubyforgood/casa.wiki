@@ -1389,7 +1389,7 @@ Failed examples:
 rspec ./spec/system/supervisors/edit_spec.rb:74 # supervisors/edit logged in as an admin can deactivate a supervisor
 ```
 
-### [Docker] Failed to click on new case button as admin x2
+### [Docker] Failed to click on new case button as admin x3
 Last Seen August 15, 2023
 ```
   1) casa_cases/new when signed in as a Casa Org Admin when all fields are filled is successful
