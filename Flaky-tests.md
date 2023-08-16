@@ -1609,7 +1609,7 @@ Last Seen: August 12, 2023
      # ./spec/system/casa_cases/new_spec.rb:20:in `block (4 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin
+### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin x2
 Last Seen: August 15, 2023
 ```
   2) casa_admins/edit can resend invitation to a another admin
