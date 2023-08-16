@@ -1609,7 +1609,7 @@ Last Seen: August 12, 2023
      # ./spec/system/casa_cases/new_spec.rb:20:in `block (4 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin x2
+### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin x3
 Last Seen: August 15, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5123
 ```
