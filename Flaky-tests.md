@@ -1610,7 +1610,8 @@ Last Seen: August 12, 2023
 ```
 
 ### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin x2
-Last Seen: August 15, 2023
+Last Seen: August 15, 2023  
+Linked Issue: https://github.com/rubyforgood/casa/issues/5123
 ```
   2) casa_admins/edit can resend invitation to a another admin
      Failure/Error: expect(page).to have_content("Invitation sent")
