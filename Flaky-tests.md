@@ -1304,8 +1304,8 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x3
-Last Seen: August 7, 2023
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x4
+Last Seen: August 15, 2023
 ```
    1) volunteers/edit saves the user as inactive, but only if the admin confirms
      Failure/Error:
