@@ -592,8 +592,8 @@ Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5035
      # ./spec/models/volunteer_spec.rb:48:in `block (3 levels) in <top (required)>'
 ```
 
-### [Rspec] Failed to Locate Element on New Case Contact Page x3
-Last Seen: August 7, 2023
+### [Rspec] Failed to Locate Element on New Case Contact Page x4
+Last Seen: August 15, 2023
 ```
    1) case_contacts/new when admin with HTML in notes renders HTML correctly on the index page
      Failure/Error: expect(hello_line.first.include?(note_content)).to be true
