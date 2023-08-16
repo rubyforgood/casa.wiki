@@ -1348,7 +1348,8 @@ Last Seen: August 15, 2023
 ```
 
 ### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Supervisor x3
-Last Seen: August 15, 2023
+Last Seen: August 15, 2023  
+Linked Issue: https://github.com/rubyforgood/casa/issues/5127
 ```
    2) supervisors/edit logged in as an admin can deactivate a supervisor
      Failure/Error:
