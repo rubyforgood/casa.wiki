@@ -1304,7 +1304,7 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x4
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x5
 Last Seen: August 15, 2023
 ```
    1) volunteers/edit saves the user as inactive, but only if the admin confirms
@@ -1607,4 +1607,15 @@ Last Seen: August 12, 2023
 
      # ./spec/system/casa_cases/new_spec.rb:39:in `block (5 levels) in <top (required)>'
      # ./spec/system/casa_cases/new_spec.rb:20:in `block (4 levels) in <top (required)>'
+```
+
+### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin
+Last Seen: August 15, 2023
+```
+  2) casa_admins/edit can resend invitation to a another admin
+     Failure/Error: expect(page).to have_content("Invitation sent")
+       expected to find text "Invitation sent" in "Inbox\nSupervisors\nVolunteers\nOther Duties\nCases\nAdmins\nGroup Actions\nMenu\nUser 1735\nEdit Casa Admin\nEmail\nDisplay name\nPhone number\nEmail Reimbursement Requests\nCASA organization CASA Org 1316\nAdded to system August 16, 2023\nInvitation email sent never\nLast logged in never\nInvitation accepted never\nPassword reset last sent never\nWill receive reimbursement request emails No\nAdmin is\nACTIVE\nDeactivate Resend Invitation Change to Supervisor\nSubmit\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions"
+
+     # ./spec/system/casa_admins/edit_spec.rb:105:in `block (2 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
