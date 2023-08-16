@@ -1443,7 +1443,8 @@ Last Seen: August 7, 2023
 ```
 
 ### [Docker] System Test Configuration Failure x5
-Last Seen: August 15, 2023
+Last Seen: August 15, 2023  
+Linked Issue: https://github.com/rubyforgood/casa/issues/5124
 
 Most system tests fail with a stack trace like
 ```
