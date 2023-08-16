@@ -565,20 +565,6 @@ Last Seen: July 5 2023
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
 ```
 
-### [Rspec] Sent Emails Table Not Found x27  
-Last Seen: July 20, 2023  
-Linked Issue: https://github.com/rubyforgood/casa/issues/4922  
-Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5035
-```
-   1) casa_org/edit has sent emails table
-     Failure/Error: scroll_to(page.find("table#sent-emails", visible: false))
-
-     Capybara::ElementNotFound:
-       Unable to find css "table#sent-emails"
-
-     # ./spec/system/casa_org/edit_spec.rb:90:in `block (2 levels) in <top (required)>'
-```
-
 ### [Rspec] Volunteer Mailer Sent Reminder About an Unassigned Case
 ```
    1) Volunteer.email_court_report_reminder should not send reminders about unassigned cases
