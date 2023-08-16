@@ -118,8 +118,8 @@ Last Seen: July 8, 2023
      # ./spec/models/user_spec.rb:85:in `block (3 levels) in <top (required)>'
 ```
 
-### [Rspec] Expected to find text "X" in "Y" x4
-Last Seen: July 11, 2023
+### [Rspec] Expected to find text "X" in "Y" x5
+Last Seen: August 15, 2023
 ```
    1) all_casa_admin/dashboard/show when authenticated user organization table displays the correct number of case contacts
      Failure/Error: expect(org2_row.find("td:nth(4)")).to have_content("6")
