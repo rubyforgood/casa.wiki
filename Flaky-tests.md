@@ -1382,7 +1382,8 @@ rspec ./spec/system/supervisors/edit_spec.rb:74 # supervisors/edit logged in as 
 ```
 
 ### [Docker] Failed to click on new case button as admin x4
-Last Seen August 15, 2023
+Last Seen August 15, 2023  
+Linked Issue: https://github.com/rubyforgood/casa/issues/5131
 ```
   1) casa_cases/new when signed in as a Casa Org Admin when all fields are filled is successful
      Failure/Error: click_on "New Case"
