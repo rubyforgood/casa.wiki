@@ -1345,7 +1345,7 @@ Last Seen: August 8, 2023
      # ./spec/system/supervisors/edit_spec.rb:131:in `block (3 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor
+### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor x2
 Last Seen: August 15, 2023
 ```
   1) casa_admins/edit can convert the admin to a supervisor
