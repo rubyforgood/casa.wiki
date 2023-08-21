@@ -118,8 +118,8 @@ Last Seen: July 8, 2023
      # ./spec/models/user_spec.rb:85:in `block (3 levels) in <top (required)>'
 ```
 
-### [Rspec] Expected to find text "X" in "Y" x5
-Last Seen: August 15, 2023  
+### [Rspec] Expected to find text "X" in "Y" x6
+Last Seen: August 21, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5125
 ```
    1) all_casa_admin/dashboard/show when authenticated user organization table displays the correct number of case contacts
@@ -128,10 +128,10 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5125
      # ./spec/system/all_casa_admins/dashboard/show_spec.rb:64:in `block (4 levels) in <top (required)>'
 
 
-  1) all_casa_admin/dashboard/show when authenticated user organization table displays the correct number of case contacts
-     Failure/Error: expect(org2_row.find("td:nth(4)")).to have_content("6")
-       expected to find text "6" in "0"
-     # ./spec/system/all_casa_admins/dashboard/show_spec.rb:64:in `block (4 levels) in <top (required)>'
+  1) all_casa_admin/dashboard/show when authenticated user organization table displays the correct number of users
+     Failure/Error: expect(org2_row.find("td:nth(3)")).to have_content("2")
+       expected to find text "2" in "6"
+     # ./spec/system/all_casa_admins/dashboard/show_spec.rb:60:in `block (4 levels) in <top (required)>'
 
 ```
   
