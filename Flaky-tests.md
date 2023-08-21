@@ -1242,7 +1242,7 @@ Last Seen: July 30, 2023
      # ./spec/system/casa_cases/edit_spec.rb:634:in `block (4 levels) in <top (required)>'
 ```
 
-### [Docker] Can not find alert warning when trying to delete a future court date as a supervisor x3
+### [Docker] Can not find alert warning when trying to delete a future court date as a supervisor x4
 Last Seen: August 21, 2023
 ```
   1) court_dates/edit as a supervisor can delete a future court date
