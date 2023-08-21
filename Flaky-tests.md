@@ -1337,8 +1337,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5129
      # ./spec/system/supervisors/edit_spec.rb:131:in `block (3 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor x2
-Last Seen: August 15, 2023  
+### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor x3
+Last Seen: August 21, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5130
 ```
   1) casa_admins/edit can convert the admin to a supervisor
@@ -1591,8 +1591,8 @@ Most system tests fail with a stack trace like
             # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin x4
-Last Seen: August 18, 2023  
+### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin x5
+Last Seen: August 21, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5123
 ```
   2) casa_admins/edit can resend invitation to a another admin
@@ -1601,4 +1601,36 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5123
 
      # ./spec/system/casa_admins/edit_spec.rb:105:in `block (2 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
+
+### [Docker] Could not Find Modal With Deactivation Button When Trying to Deactivate an Admin
+Last Seen: August 21, 2023
+```
+  2) casa_admins/edit can successfully deactivate
+     Failure/Error:
+       dismiss_confirm do
+         click_on "Deactivate"
+       end
+
+     Capybara::ModalNotFound:
+       Unable to find modal dialog
+
+     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_casa_admins_edit_can_successfully_deactivate_113.png
+
+
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:452:in `rescue in find_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:440:in `find_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:286:in `dismiss_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:853:in `dismiss_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:679:in `dismiss_confirm'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `dismiss_confirm'
+     # ./spec/system/casa_admins/edit_spec.rb:85:in `block (2 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+     # ------------------
+     # --- Caused by: ---
+     # Selenium::WebDriver::Error::TimeoutError:
+     #   timed out after 2 seconds (no such alert
+     #     (Session info: headless chrome=94.0.4606.61))
+     #   /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/wait.rb:73:in `until'
 ```
