@@ -606,8 +606,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5045
      # ./spec/system/casa_cases/new_spec.rb:24:in `block (4 levels) in <top (required)>'
 ```
 
-### [Rspec] Failed To Find Contact Types on Page x2
-Last Seen: June 30, 2023
+### [Rspec] Failed To Find Contact Types on Page x3
+Last Seen: August 28, 2023
 ```
   1) /case_contacts GET /new shows all contact types alphabetically
      Failure/Error: expect(page).to match(/#{expected_contact_types.join(".*")}/m)
