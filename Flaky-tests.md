@@ -19,8 +19,8 @@ We've only started timestamping them after June 27 2023.
 [Docker] means it has only been obeserved to fail in a docker environment. [Rspec] means it fails in and outside of docker.  
 x# at the end of a test title is the number of times it has been seen in github actions. If there is not a number it has only been seen to fail once and may not actually be a flaky test.
 
-### [Rspec] Failure Outside of Tests x17
-Last Seen: August 24, 2023
+### [Rspec] Failure Outside of Tests x18
+Last Seen: August 26, 2023
 ```
 /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/http_lib_adapters/net_http.rb:104:in `request': Real HTTP connections are disabled. Unregistered request: DELETE http://selenium_chrome:4444/wd/hub/session/d034d4be8297ff065c9d5d97e786247e with headers {'Accept'=>'application/json', 'Accept-Encoding'=>'gzip;q=1.0,deflate;q=0.6,identity;q=0.3', 'Content-Type'=>'application/json; charset=UTF-8', 'User-Agent'=>'selenium/4.10.0 (ruby linux)'} (WebMock::NetConnectNotAllowedError)
 
@@ -1294,8 +1294,8 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x11
-Last Seen: August 24, 2023  
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x12
+Last Seen: August 26, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5126
 ```
    1) volunteers/edit saves the user as inactive, but only if the admin confirms
@@ -1603,6 +1603,17 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5123
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
+### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to a Supervisor
+Last Seen: August 28, 2023
+```
+  1) supervisors/edit logged in as an admin can resend invitation to a supervisor
+     Failure/Error: expect(page).to have_content("Invitation sent")
+       expected to find text "Invitation sent" in "Inbox\nSupervisors\nVolunteers\nOther Duties\nCases\nAdmins\nGroup Actions\nMenu\nUser 1311\nEditing Supervisor\nEmail\nDisplay name\nPhone number\nEmail Reimbursement Requests\nCASA organization CASA Org 1071\nAdded to system August 28, 2023\nInvitation email sent never\nLast logged in never\nInvitation accepted never\nPassword reset last sent never\nWill receive reimbursement request emails No\nSupervisor is ACTIVE Deactivate Supervisor Resend Invitation Change to Admin\nSubmit\nManage Volunteers\n\nAssign a New Volunteer\nSelect a Volunteer\n           Assign Volunteer\nThere are no active, unassigned volunteers available.\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions"
+
+     # ./spec/system/supervisors/edit_spec.rb:116:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
+```
+
 ### [Docker] Could not Find Modal With Deactivation Button When Trying to Deactivate an Admin
 Last Seen: August 21, 2023
 ```
@@ -1633,4 +1644,25 @@ Last Seen: August 21, 2023
      #   timed out after 2 seconds (no such alert
      #     (Session info: headless chrome=94.0.4606.61))
      #   /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/wait.rb:73:in `until'
+```
+
+### [Docker] Failed to find reactivate case link
+Last Seen: August 25, 2023
+```
+  1) Edit CASA Case logged in as admin reactivates a case
+     Failure/Error: click_link("Reactivate CASA Case")
+
+     Capybara::ElementNotFound:
+       Unable to find link "Reactivate CASA Case"
+
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:312:in `block in synced_resolve'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:84:in `synchronize'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:301:in `synced_resolve'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:60:in `find'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:42:in `click_link'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:773:in `click_link'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `click_link'
+     # ./spec/system/casa_cases/edit_spec.rb:89:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
