@@ -1282,9 +1282,6 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5130
      Failure/Error: expect(page).to have_text("Admin was changed to Supervisor.")
        expected to find text "Admin was changed to Supervisor." in "Inbox\nSupervisors\nVolunteers\nOther Duties\nCases\nAdmins\nGroup Actions\nMenu\nUser 1960\nEdit Casa Admin\nEmail\nDisplay name\nPhone number\nEmail Reimbursement Requests\nCASA organization CASA Org 1618\nAdded to system August 15, 2023\nInvitation email sent never\nLast logged in never\nInvitation accepted never\nPassword reset last sent never\nWill receive reimbursement request emails No\nAdmin is\nACTIVE\nDeactivate Resend Invitation Change to Supervisor\nSubmit\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions"
 
-     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_casa_admins_edit_can_convert_the_admin_to_a_supervisor_465.png
-
-
      # ./spec/system/casa_admins/edit_spec.rb:114:in `block (2 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
@@ -1563,9 +1560,6 @@ Last Seen: August 21, 2023
      Capybara::ModalNotFound:
        Unable to find modal dialog
 
-     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_casa_admins_edit_can_successfully_deactivate_113.png
-
-
      # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:452:in `rescue in find_modal'
      # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:440:in `find_modal'
      # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:286:in `dismiss_modal'
@@ -1604,3 +1598,13 @@ Last Seen: August 25, 2023
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
+### [Docker] Missing supervisor count text
+Last Seen: August 29, 2023
+```
+  2) supervisors/index when signed in as a supervisor supervisor table with active and deactivated supervisors shows deactivated supervisor on show button click
+     Failure/Error: expect(page).to have_text("Showing 1 to 2 of 2 entries (filtered from 3 total entries)")
+       expected to find text "Showing 1 to 2 of 2 entries (filtered from 3 total entries)" in ""
+
+     # ./spec/system/supervisors/index_spec.rb:88:in `block (5 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+```
