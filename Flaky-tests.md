@@ -1599,7 +1599,8 @@ Last Seen: August 25, 2023
 ```
 
 ### [Docker] Missing supervisor count text
-Last Seen: August 29, 2023
+Last Seen: August 29, 2023  
+Seen with the below error
 ```
   2) supervisors/index when signed in as a supervisor supervisor table with active and deactivated supervisors shows deactivated supervisor on show button click
      Failure/Error: expect(page).to have_text("Showing 1 to 2 of 2 entries (filtered from 3 total entries)")
@@ -1607,4 +1608,47 @@ Last Seen: August 29, 2023
 
      # ./spec/system/supervisors/index_spec.rb:88:in `block (5 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+```
+
+### [Docker] Chrome not reachable
+Last Seen: August 29, 2023
+```
+1.2) Failure/Error: Unable to infer file and line number from backtrace
+
+          Selenium::WebDriver::Error::WebDriverError:
+            chrome not reachable
+              (Session info: headless chrome=94.0.4606.61)
+          # #0 0x5594ab6918f3 <unknown>
+          # #1 0x5594ab[176](https://github.com/rubyforgood/casa/actions/runs/5999216922/job/16268920347?pr=5159#step:8:177)a3f <unknown>
+          # #2 0x5594ab165934 <unknown>
+          # #3 0x5594ab15739d <unknown>
+          # #4 0x5594ab1d25d7 <unknown>
+          # #5 0x5594ab1c9e38 <unknown>
+          # #6 0x5594ab1a0144 <unknown>
+          # #7 0x5594ab1a1135 <unknown>
+          # #8 0x5594ab6c0c3e <unknown>
+          # #9 0x5594ab6d66b7 <unknown>
+          # #10 0x5594ab6c1b95 <unknown>
+          # #11 0x5594ab6d7b05 <unknown>
+          # #12 0x5594ab6b62ab <unknown>
+          # #13 0x5594ab6f2248 <unknown>
+          # #14 0x5594ab6f23c8 <unknown>
+          # #15 0x5594ab70d33d <unknown>
+          # #16 0x7f17631e5609 start_thread
+          # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/response.rb:55:in `assert_ok'
+          # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/response.rb:34:in `initialize'
+          # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/common.rb:83:in `new'
+          # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/common.rb:83:in `create_response'
+          # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/default.rb:103:in `request'
+          # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/http/common.rb:59:in `call'
+          # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/bridge.rb:620:in `execute'
+          # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/remote/bridge.rb:206:in `window_handles'
+          # /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/driver.rb:[199](https://github.com/rubyforgood/casa/actions/runs/5999216922/job/16268920347?pr=5159#step:8:200):in `window_handles'
+          # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:253:in `window_handles'
+          # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver_specializations/chrome_driver.rb:40:in `reset!'
+          # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:131:in `reset!'
+          # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara.rb:327:in `block in reset_sessions!'
+          # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara.rb:327:in `reverse_each'
+          # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara.rb:327:in `reset_sessions!'
+          # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
