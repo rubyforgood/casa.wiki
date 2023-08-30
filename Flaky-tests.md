@@ -424,70 +424,6 @@ Last Seen: July 4, 2023
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ``` 
 
-### [Docker] Case Contact Report Mismatched Case Contact
-```
-  1) CaseContactReport filter behavior casa case number filter when providing casa case ids returns all case contacts with the casa case ids
-     Failure/Error: expect(report.case_contacts).to eq(case_contacts)
-
-       expected: [#<CaseContact id: 279, creator_id: 733, casa_case_id: 487, duration_minutes: 60, occurred_at: "2023-...: 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>]
-            got: #<ActiveRecord::Relation [#<CaseContact id: 281, creator_id: 735, casa_case_id: 487, duration_minutes... 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>]>
-
-       (compared using ==)
-
-       Diff:
-       @@ -1,4 +1,46 @@
-       -[#<CaseContact id: 279, creator_id: 733, casa_case_id: 487, duration_minutes: 60, occurred_at: "2023-03-28 12:05:04.259106418 +0000", created_at: "2023-03-28 12:05:04.262349000 +0000", updated_at: "2023-03-28 12:05:04.262349000 +0000", contact_made: false, medium_type: "in-person", miles_driven: 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>,
-       - #<CaseContact id: 280, creator_id: 734, casa_case_id: 487, duration_minutes: 60, occurred_at: "2023-03-28 12:05:04.281945782 +0000", created_at: "2023-03-28 12:05:04.284897000 +0000", updated_at: "2023-03-28 12:05:04.284897000 +0000", contact_made: false, medium_type: "in-person", miles_driven: 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>,
-       - #<CaseContact id: 281, creator_id: 735, casa_case_id: 487, duration_minutes: 60, occurred_at: "2023-03-28 12:05:04.303675442 +0000", created_at: "2023-03-28 12:05:04.307472000 +0000", updated_at: "2023-03-28 12:05:04.307472000 +0000", contact_made: false, medium_type: "in-person", miles_driven: 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>]
-       +[#<CaseContact:0x00007f9ea0143e58
-       +  id: 281,
-       +  creator_id: 735,
-       +  casa_case_id: 487,
-       +  duration_minutes: 60,
-       +  occurred_at: Tue, 28 Mar 2023 12:05:04.303675000 UTC +00:00,
-       +  created_at: Tue, 28 Mar 2023 12:05:04.307472000 UTC +00:00,
-       +  updated_at: Tue, 28 Mar 2023 12:05:04.307472000 UTC +00:00,
-       +  contact_made: false,
-       +  medium_type: "in-person",
-       +  miles_driven: 0,
-       +  want_driving_reimbursement: false,
-       +  notes: nil,
-       +  deleted_at: nil,
-       +  reimbursement_complete: false>,
-       + #<CaseContact:0x00007f9ea0143d68
-       +  id: 279,
-       +  creator_id: 733,
-       +  casa_case_id: 487,
-       +  duration_minutes: 60,
-       +  occurred_at: Tue, 28 Mar 2023 12:05:04.259106000 UTC +00:00,
-       +  created_at: Tue, 28 Mar 2023 12:05:04.262349000 UTC +00:00,
-       +  updated_at: Tue, 28 Mar 2023 12:05:04.262349000 UTC +00:00,
-       +  contact_made: false,
-       +  medium_type: "in-person",
-       +  miles_driven: 0,
-       +  want_driving_reimbursement: false,
-       +  notes: nil,
-       +  deleted_at: nil,
-       +  reimbursement_complete: false>,
-       + #<CaseContact:0x00007f9ea0143ca0
-       +  id: 280,
-       +  creator_id: 734,
-       +  casa_case_id: 487,
-       +  duration_minutes: 60,
-       +  occurred_at: Tue, 28 Mar 2023 12:05:04.281945000 UTC +00:00,
-       +  created_at: Tue, 28 Mar 2023 12:05:04.284897000 UTC +00:00,
-       +  updated_at: Tue, 28 Mar 2023 12:05:04.284897000 UTC +00:00,
-       +  contact_made: false,
-       +  medium_type: "in-person",
-       +  miles_driven: 0,
-       +  want_driving_reimbursement: false,
-       +  notes: nil,
-       +  deleted_at: nil,
-       +  reimbursement_complete: false>]
-     # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-```
-
 ### [Rspec] Extra Old Email in Volunteer Email Export x14  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4895  
 ```
@@ -502,8 +438,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4895
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Case Contact Filter Mismatch x2
-Last Seen: July 5 2023
+### [RSpec] Case Contact Filter Mismatch x4
+Last Seen: August 28, 2023
 ```
 
   1) CaseContactReport filter behavior casa case number filter when providing casa case ids returns all case contacts with the casa case ids
@@ -1437,8 +1373,8 @@ Last Seen: August 7, 2023
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] System Test Configuration Failure x11
-Last Seen: August 21, 2023  
+### [Docker] System Test Configuration Failure x12
+Last Seen: August 28, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5124
 
 Most system tests fail with a stack trace like
