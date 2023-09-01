@@ -544,7 +544,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5045
 ```
 
 ### [Rspec] Failed To Find Contact Types on Page x4
-Last Seen: August 30, 2023
+Last Seen: August 30, 2023  
+Linked Issue: https://github.com/rubyforgood/casa/issues/5176
 ```
   1) /case_contacts GET /new shows all contact types alphabetically
      Failure/Error: expect(page).to match(/#{expected_contact_types.join(".*")}/m)
