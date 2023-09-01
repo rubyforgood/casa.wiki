@@ -543,8 +543,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5045
      # ./spec/system/casa_cases/new_spec.rb:24:in `block (4 levels) in <top (required)>'
 ```
 
-### [Rspec] Failed To Find Contact Types on Page x3
-Last Seen: August 28, 2023
+### [Rspec] Failed To Find Contact Types on Page x4
+Last Seen: August 30, 2023
 ```
   1) /case_contacts GET /new shows all contact types alphabetically
      Failure/Error: expect(page).to match(/#{expected_contact_types.join(".*")}/m)
@@ -1525,7 +1525,7 @@ Most system tests fail with a stack trace like
             # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin x6
+### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin x7
 Last Seen: August 30, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5123
 ```
