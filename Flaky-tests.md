@@ -1537,8 +1537,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5123
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to a Supervisor
-Last Seen: August 28, 2023
+### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to a Supervisor x2
+Last Seen: August 31, 2023
 ```
   1) supervisors/edit logged in as an admin can resend invitation to a supervisor
      Failure/Error: expect(page).to have_content("Invitation sent")
