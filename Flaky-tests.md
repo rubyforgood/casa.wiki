@@ -169,52 +169,6 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5125
      # ./spec/controllers/case_contacts_controller_spec.rb:84:in `block (4 levels) in <top (required)>'
 ```
 
-### [Docker] System Test Edit Casa Case as Supervisor Tall Error x43  
-Issue: https://github.com/rubyforgood/casa/issues/4225  
-Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5041
-```
-
-  1) Edit CASA Case logged in as supervisor edits case
-     Failure/Error: click_on "Update CASA Case"
-
-     Selenium::WebDriver::Error::ElementNotInteractableError:
-       element not interactable: element has zero size
-         (Session info: headless chrome=94.0.4606.61)
-
-     # #0 0x55e4660c48f3 <unknown>
-     # #1 0x55e465ba9ba8 <unknown>
-     # #2 0x55e465be0dce <unknown>
-     # #3 0x55e465bd4818 <unknown>
-     # #4 0x55e465bfce72 <unknown>
-     # #5 0x55e465bd4593 <unknown>
-     # #6 0x55e465bfcf7e <unknown>
-     # #7 0x55e465c0fdac <unknown>
-     # #8 0x55e465bfcd63 <unknown>
-     # #9 0x55e465bd3144 <unknown>
-     # #10 0x55e465bd4135 <unknown>
-     # #11 0x55e4660f3c3e <unknown>
-     # #12 0x55e4661096b7 <unknown>
-     # #13 0x55e4660f4b95 <unknown>
-     # #14 0x55e46610ab05 <unknown>
-     # #15 0x55e4660e92ab <unknown>
-     # #16 0x55e466125248 <unknown>
-     # #17 0x55e4661253c8 <unknown>
-     # #18 0x55e46614033d <unknown>
-     # #19 0x7f16fb003609 start_thread
-     ...
-     # ./spec/system/casa_cases/edit_spec.rb:196:in `block (4 levels) in <top (required)>'
-     ...
-     # ./spec/system/casa_cases/edit_spec.rb:195:in `block (3 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-
-Finished in 4 minutes 11.2 seconds (files took 8.94 seconds to load)
-2270 examples, 1 failure, 10 pending
-
-Failed examples:
-
-rspec ./spec/system/casa_cases/edit_spec.rb:179 # Edit CASA Case logged in as supervisor edits case
-```
-
 ### [RSpec] Case Contact Casa Case Association Mismatch x4  
 ```
   1) CaseContactsController POST #create with valid params assigns @casa_cases
