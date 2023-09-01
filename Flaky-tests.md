@@ -1610,8 +1610,8 @@ Seen with the below error
      # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Chrome not reachable
-Last Seen: August 29, 2023
+### [Docker] Chrome not reachable x2
+Last Seen: August 30, 2023
 ```
 1.2) Failure/Error: Unable to infer file and line number from backtrace
 
