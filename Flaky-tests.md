@@ -1607,3 +1607,31 @@ Last Seen: August 30, 2023
           # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara.rb:327:in `reset_sessions!'
           # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
+
+### [Docker] Timeout When Trying to Download Court Date Report
+Last Seen: September 2, 2023
+```
+  1) court_dates/edit as a volunteer can download a report which focuses on the court date
+     Failure/Error:
+       Timeout.timeout(TIMEOUT) do
+         sleep 0.1 until downloaded?
+       end
+
+     Timeout::Error:
+       execution expired
+
+     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_court_dates_edit_2_as_a_volunteer_can_download_a_report_which_focuses_on_the_court_date_407.png
+
+
+     # /usr/local/bundle/gems/timeout-0.4.0/lib/timeout.rb:43:in `rescue in handle_timeout'
+     # /usr/local/bundle/gems/timeout-0.4.0/lib/timeout.rb:40:in `handle_timeout'
+     # /usr/local/bundle/gems/timeout-0.4.0/lib/timeout.rb:195:in `timeout'
+     # ./spec/support/download_helpers.rb:43:in `wait_for_download'
+     # ./spec/system/court_dates/view_spec.rb:33:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+     # ------------------
+     # --- Caused by: ---
+     # Timeout::ExitException:
+     #   execution expired
+     #   ./spec/support/download_helpers.rb:44:in `sleep'
+```
