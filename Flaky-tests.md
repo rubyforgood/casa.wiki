@@ -474,7 +474,8 @@ Last Seen: August 28, 2023
 
 ### [Rspec] Failed to Locate Element on New Case Contact Page x4
 Last Seen: August 15, 2023  
-Linked Issue: https://github.com/rubyforgood/casa/issues/5128
+Linked Issue: https://github.com/rubyforgood/casa/issues/5128  
+Possibly fixed by: https://github.com/rubyforgood/casa/pull/5179
 ```
    1) case_contacts/new when admin with HTML in notes renders HTML correctly on the index page
      Failure/Error: expect(hello_line.first.include?(note_content)).to be true
