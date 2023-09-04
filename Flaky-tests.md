@@ -1192,8 +1192,8 @@ Failed examples:
 rspec ./spec/system/volunteers/edit_spec.rb:162 # volunteers/edit saves the user as inactive, but only if the admin confirms
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x4
-Last Seen: August 29, 2023  
+### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x5
+Last Seen: September 4, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5129
 ```
   1) supervisors/edit logged in as an admin can convert the supervisor to an admin
