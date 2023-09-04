@@ -40,33 +40,6 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/d034d4be8297ff
 	from /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/default.rb:119:in `response_for'
 ```
 
-### [Rspec] LearningHours Timeout x50
-Last Seen: July 28, 2023  
-Linked Issue: https://github.com/rubyforgood/casa/issues/4245  
-Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5029
-
-```
-   1) LearningHoursReport#to_csv when there are learning hours includes all learning hours
-     Failure/Error:
-       Timeout.timeout(TIMEOUT) do
-         sleep 0.025 while not_include_fields?(model, result, fields)
-       end
-
-     Timeout::Error:
-       execution expired
-     ...
-     # ./spec/support/csv_exporter_helper.rb:5:in `wait_for_csv_parse'
-     # ./spec/models/learning_hours_report_spec.rb:23:in `block (5 levels) in <top (required)>'
-     # ./spec/models/learning_hours_report_spec.rb:22:in `each'
-     # ./spec/models/learning_hours_report_spec.rb:22:in `each_with_index'
-     # ./spec/models/learning_hours_report_spec.rb:22:in `block (4 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-     # ------------------
-     # --- Caused by: ---
-     # Timeout::ExitException:
-     #   execution expired
-     #   ./spec/support/csv_exporter_helper.rb:6:in `sleep'
-```
 ### RSpec Failure x11
 ```
    1) /casa_cases as a volunteer GET /index shows only duties from the user
