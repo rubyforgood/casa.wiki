@@ -1160,7 +1160,7 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x17
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x18
 Last Seen: September 5, 2023 
 Linked Issue: https://github.com/rubyforgood/casa/issues/5126
 ```
@@ -1203,8 +1203,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5129
      # ./spec/system/supervisors/edit_spec.rb:131:in `block (3 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor x4
-Last Seen: September 3, 2023  
+### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor x5
+Last Seen: September 6, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5130
 ```
   1) casa_admins/edit can convert the admin to a supervisor
