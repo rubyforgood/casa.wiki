@@ -77,8 +77,8 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/d034d4be8297ff
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### Rspec user.case_contacts_for does not raise an error x8
-Last Seen: July 8, 2023
+### Rspec user.case_contacts_for does not raise an error x9
+Last Seen: September 5, 2023
 
 ```
   1) User#case_contacts_for does not return case_contacts neither unassigned cases or inactive cases
@@ -1192,7 +1192,7 @@ Failed examples:
 rspec ./spec/system/volunteers/edit_spec.rb:162 # volunteers/edit saves the user as inactive, but only if the admin confirms
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x5
+### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x6
 Last Seen: September 4, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5129
 ```
@@ -1466,8 +1466,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5123
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to a Supervisor x2
-Last Seen: August 31, 2023
+### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to a Supervisor x3
+Last Seen: September 5, 2023
 ```
   1) supervisors/edit logged in as an admin can resend invitation to a supervisor
      Failure/Error: expect(page).to have_content("Invitation sent")
