@@ -304,8 +304,8 @@ Last Seen: July 30, 2023
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Rspec] Missing Resolve Reminder Button for Followups x2
-Last Seen: August 29, 2023
+### [Rspec] Missing Resolve Reminder Button for Followups x3
+Last Seen: September 9, 2023
 ```
 1) followups/create Creating a followup when confirming the Swal alert creates a followup without a note when the note textarea is empty
      Failure/Error: expect(page).to have_button("Resolve Reminder")
