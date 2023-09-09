@@ -1169,8 +1169,8 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x20
-Last Seen: September 8, 2023 
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x21
+Last Seen: September 9, 2023 
 Linked Issue: https://github.com/rubyforgood/casa/issues/5126
 ```
    1) volunteers/edit saves the user as inactive, but only if the admin confirms
