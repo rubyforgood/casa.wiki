@@ -1097,8 +1097,8 @@ Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5036
      # ./spec/models/learning_hours_report_spec.rb:20:in `block (4 levels) in <top (required)>'
 ```
 
-### [Rspec] Unable to find after court order copy notification x2
-Last Seen: September 4, 2023
+### [Rspec] Unable to find after court order copy notification x3
+Last Seen: September 7, 2023
 ```
 
   1) Edit CASA Case logged in as volunteer Copy all court orders from a case should not move court orders from one case to another
@@ -1106,6 +1106,15 @@ Last Seen: September 4, 2023
        expected to find text "Court orders have been copied" in "Inbox\nMy Cases\nCase Contacts\nLearning Hours\nEmancipation Checklist(s)\nGroup Actions\nMenu\nUser 2631\nEditing CINA-1819\nUpdate CASA Case\n\nCourt Details\nCourt Report Status\nNot submitted\nSubmitted\nIn review\nCompleted\nCourt Orders - Please check that you didn't enter any youth names\nCopy all orders from case:\nCINA-1821\nCopy\nSopor deleniti decerno. Urbanus apostolus velociter. Deserunt qui stultus. Unde tabella conservo. Aequus caries crebro. Confugo antepono absens. Et eaque conventus. Tactus in ascit. Timor teneo alter.\nSet Implementation Status\nUnimplemented\nPartially implemented\nImplemented\nDelete\nAdd a court order\nCourt dates:\nMay 1, 2023 (Attached Report)\nJune 29, 2023 (Attached Report)\nJune 30, 2023\nJuly 20, 2023 (Attached Report)\nAdd a court date\n\nUpdate CASA Case\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions\n×\n!\nCopy all orders from case #CINA-1821?\nAre you sure you want to copy all orders from case #CINA-1821?\nCopy\nCancel"
 
      # ./spec/system/casa_cases/edit_spec.rb:634:in `block (4 levels) in <top (required)>'
+
+  1) Edit CASA Case logged in as admin Copy all court orders from a case should copy all court orders from selected case
+     Failure/Error: expect(page).to have_text("Court orders have been copied")
+       expected to find text "Court orders have been copied" in "Inbox\nSupervisors\nVolunteers\nOther Duties\nCases\nAdmins\nGroup Actions\nMenu\nUser 1338\nEditing CINA-1043\nUpdate CASA Case\n\nCase number\nCourt Details\nYouth's Birth Month & Year\nMonth\nJanuary\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember\nYear\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\n2014\n2013\n2012\n2011\n2010\n2009\n2008\n2007\n2006\n2005\n2004\n2003\n2002\n2001\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n1992\n1991\n1990\n1989\nYouth's Date in Care\nMonth\nJanuary\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember\nYear\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\n2014\n2013\n2012\n2011\n2010\n2009\n2008\n2007\n2006\n2005\n2004\n2003\n2002\n2001\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n1992\n1991\n1990\n1989\nCourt Report Status\nNot submitted\nSubmitted\nIn review\nCompleted\nCourt Orders - Please check that you didn't enter any youth names\nCopy all orders from case:\nCINA-1041\nCopy\nArguo dedico qui. Quasi accendo video. Solio cognatus aestivus. Agnitio assentator teres. Quia catena argentum. Abbas sustineo numquam. Aegrus adsum commemoro. Debitis sunt aestus. Bibo corona est. Velit sodalitas aut. Magnam acceptus rerum. Bestia voluptate ducimus. Vestrum casus corona. Denique vae temporibus. Conicio cavus patior. Tot temporibus ocer. Concido audax voveo. Voluptas absorbeo cum. Uberrime quis vesper. Atque dolores argumentum. Viridis libero advoco. Volutabrum vero ceno. Cibo deprecator enim. Usus crinis coma.\nSet Implementation Status\nUnimplemented\nPartially implemented\nImplemented\nDelete\nAdd a court order\nCourt dates: No Court Dates\nAdd a court date\n2. Select All Contact Types\n*\nCheck All Uncheck All\nGroup 545\nType 632\n\nUpdate CASA Case\nDeactivate CASA Case\nManage Volunteers\n\n×\n!\nCopy all orders from case #CINA-1041?\nAre you sure you want to copy all orders from case #CINA-1041?\nCopy\nCancel"
+
+     [Screenshot Image]: /home/runner/work/casa/casa/tmp/capybara/failures_r_spec_example_groups_edit_casa_case_logged_in_as_admin_copy_all_court_orders_from_a_case_should_copy_all_court_orders_from_selected_case_411.png
+
+
+     # ./spec/system/casa_cases/edit_spec.rb:149:in `block (4 levels) in <top (required)>'
 ```
 
 ### [Docker] Can not find alert warning when trying to delete a future court date as a supervisor x4
