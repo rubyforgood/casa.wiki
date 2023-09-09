@@ -1192,8 +1192,8 @@ Failed examples:
 rspec ./spec/system/volunteers/edit_spec.rb:162 # volunteers/edit saves the user as inactive, but only if the admin confirms
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x6
-Last Seen: September 4, 2023  
+### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x7
+Last Seen: September 6, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5129
 ```
   1) supervisors/edit logged in as an admin can convert the supervisor to an admin
@@ -1608,4 +1608,14 @@ Last Seen: September 2, 2023
      # Timeout::ExitException:
      #   execution expired
      #   ./spec/support/download_helpers.rb:44:in `sleep'
+```
+
+### [Docker] Found Extra Case Selected when Trying to make a new Case Contact
+Last Seen: September 6, 2023
+```
+   1) case_contacts/new volunteer user case default selection when there are params defined select the cases defined in the params
+     Failure/Error: expect(page).not_to have_checked_field(second_case.case_number)
+       expected not to find visible field "CINA-298" that is not disabled that is checked, found 1 match: ""
+     # ./spec/system/case_contacts/new_spec.rb:636:in `block (5 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
