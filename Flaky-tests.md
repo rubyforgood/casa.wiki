@@ -1201,7 +1201,7 @@ Failed examples:
 rspec ./spec/system/volunteers/edit_spec.rb:162 # volunteers/edit saves the user as inactive, but only if the admin confirms
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x7
+### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x8
 Last Seen: September 6, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5129
 ```
@@ -1629,7 +1629,7 @@ Last Seen: September 6, 2023
      # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
-# [Rspec] Failed to Delete a Court Order
+### [Rspec] Failed to Delete a Court Order
 Last Seen: September 15, 2023
 ```
 1) Edit CASA Case logged in as supervisor deleting court orders can delete a court order
@@ -1637,4 +1637,14 @@ Last Seen: September 15, 2023
        expected not to find text "Aeneus sordeo suspendo. Substantia subseco tergiversatio. Est balbus decet. Tabernus ventito culpa. Aperio cattus vulariter. Umerus consectetur et. Abbas deripio sui. Titulus paens vulnero. Et fugiat certus. Traho in commodi. Solvo alienus amiculum. Surculus cenaculum voluptatem. Centum correptius arceo. Earum culpa aveho. Ter auctor urbs. Traho termes deripio. Crepusculum est acceptus. Vicissitudo clementia annus. Commemoro solutio sustineo." in "Supervisors\nVolunteers\nOther Duties\nCases\nGroup Actions\nMenu\nMalissa Fisher IV\nEditing CINA-1853\nUpdate CASA Case\n\nCourt Details\nYouth's Date in Care\nMonth\nJanuary\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember\nYear\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\n2014\n2013\n2012\n2011\n2010\n2009\n2008\n2007\n2006\n2005\n2004\n2003\n2002\n2001\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n1992\n1991\n19[90](https://github.com/rubyforgood/casa/actions/runs/6204206162/job/16845972018#step:7:91)\n1989\nCourt Report Status\nNot submitted\nSubmitted\nIn review\nCompleted\nCourt Orders - Please check that you didn't enter any youth names\nAeneus sordeo suspendo. Substantia subseco tergiversatio. Est balbus decet. Tabernus ventito culpa. Aperio cattus vulariter. Umerus consectetur et. Abbas deripio sui. Titulus paens vulnero. Et fugiat certus. Traho in commodi. Solvo alienus amiculum. Surculus cenaculum voluptatem. Centum correptius arceo. Earum culpa aveho. Ter auctor urbs. Traho termes deripio. Crepusculum est acceptus. Vicissitudo clementia annus. Commemoro solutio sustineo.\nSet Implementation Status\nUnimplemented\nPartially implemented\nImplemented\nDelete\nAdd a court order\nCourt dates: No Court Dates\nAdd a court date\n2. Select All Contact Types\n*\nCheck All Uncheck All\nGroup 11[91](https://github.com/rubyforgood/casa/actions/runs/6204206162/job/16845972018#step:7:92)\nYouth\n\nUpdate CASA Case\nManage Volunteers\n\nAssign a New Volunteer\nSelect a Volunteer\n           Assign Volunteer\nThere are no active, unassigned volunteers available.\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions\n×\n!\nDelete court order?\nAre you sure you want to remove this court order? Doing so will delete all records of it unless it was included in a previous court report.\nDelete\nGo back"
 
      # ./spec/system/casa_cases/edit_spec.rb:395:in `block (4 levels) in <top (required)>'
+```
+
+### [Docker] Supervisor import does not show confirmation text
+Last Seen: September 11, 2023
+```
+  2) imports/index import supervisors csv with phone numbers shows sms opt in modal
+     Failure/Error: expect(page).to have_text("You successfully imported")
+       expected to find text "You successfully imported" in "Supervisors\nVolunteers\nOther Duties\nCases\nAdmins\nGroup Actions\nGenerate Court Reports\nReimbursement Queue\nExport Data\nSystem Imports\nMileage Rates\nEdit Organization\nBanners\nMenu\nUser 2268\nImports\nSystem Imports\nYou should import files in the following order:\nVolunteers\nSupervisors\nCases\nImport Volunteers\nImport Supervisors\nImport Cases\n\n\n1. Download and reference example Supervisor CSV file\n2. Upload your CSV file\nClick the choose file button and navigate to the saved file and select it.\nDo not change any of the values in the first line of the example csv file.\nThen click the \"Import Supervisors CSV\" button to import your supervisors.\nImport Supervisors CSV\n\n\nCSV Import Error\nYou must attach a CSV file in order to import information!\nOK\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions"
+
+     # ./spec/system/imports/index_spec.rb:77:in `block (3 levels) in <top (required)>'
 ```
