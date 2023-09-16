@@ -19,8 +19,8 @@ We've only started timestamping them after June 27 2023.
 [Docker] means it has only been obeserved to fail in a docker environment. [Rspec] means it fails in and outside of docker.  
 x# at the end of a test title is the number of times it has been seen in github actions. If there is not a number it has only been seen to fail once and may not actually be a flaky test.
 
-### [Rspec] Failure Outside of Tests x19
-Last Seen: September 5, 2023
+### [Rspec] Failure Outside of Tests x20
+Last Seen: September 9, 2023
 ```
 /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/http_lib_adapters/net_http.rb:104:in `request': Real HTTP connections are disabled. Unregistered request: DELETE http://selenium_chrome:4444/wd/hub/session/d034d4be8297ff065c9d5d97e786247e with headers {'Accept'=>'application/json', 'Accept-Encoding'=>'gzip;q=1.0,deflate;q=0.6,identity;q=0.3', 'Content-Type'=>'application/json; charset=UTF-8', 'User-Agent'=>'selenium/4.10.0 (ruby linux)'} (WebMock::NetConnectNotAllowedError)
 
@@ -1212,8 +1212,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5129
      # ./spec/system/supervisors/edit_spec.rb:131:in `block (3 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor x5
-Last Seen: September 6, 2023  
+### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor x6
+Last Seen: September 9, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5130
 ```
   1) casa_admins/edit can convert the admin to a supervisor
@@ -1548,8 +1548,8 @@ Seen with the below error
      # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Chrome not reachable x3
-Last Seen: September 5, 2023
+### [Docker] Chrome not reachable x4
+Last Seen: September 9, 2023
 ```
 1.2) Failure/Error: Unable to infer file and line number from backtrace
 
@@ -1627,4 +1627,14 @@ Last Seen: September 6, 2023
        expected not to find visible field "CINA-298" that is not disabled that is checked, found 1 match: ""
      # ./spec/system/case_contacts/new_spec.rb:636:in `block (5 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+```
+
+# [Rspec] Failed to Delete a Court Order
+Last Seen: September 15, 2023
+```
+1) Edit CASA Case logged in as supervisor deleting court orders can delete a court order
+     Failure/Error: expect(page).to_not have_text(text)
+       expected not to find text "Aeneus sordeo suspendo. Substantia subseco tergiversatio. Est balbus decet. Tabernus ventito culpa. Aperio cattus vulariter. Umerus consectetur et. Abbas deripio sui. Titulus paens vulnero. Et fugiat certus. Traho in commodi. Solvo alienus amiculum. Surculus cenaculum voluptatem. Centum correptius arceo. Earum culpa aveho. Ter auctor urbs. Traho termes deripio. Crepusculum est acceptus. Vicissitudo clementia annus. Commemoro solutio sustineo." in "Supervisors\nVolunteers\nOther Duties\nCases\nGroup Actions\nMenu\nMalissa Fisher IV\nEditing CINA-1853\nUpdate CASA Case\n\nCourt Details\nYouth's Date in Care\nMonth\nJanuary\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember\nYear\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\n2014\n2013\n2012\n2011\n2010\n2009\n2008\n2007\n2006\n2005\n2004\n2003\n2002\n2001\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n1992\n1991\n19[90](https://github.com/rubyforgood/casa/actions/runs/6204206162/job/16845972018#step:7:91)\n1989\nCourt Report Status\nNot submitted\nSubmitted\nIn review\nCompleted\nCourt Orders - Please check that you didn't enter any youth names\nAeneus sordeo suspendo. Substantia subseco tergiversatio. Est balbus decet. Tabernus ventito culpa. Aperio cattus vulariter. Umerus consectetur et. Abbas deripio sui. Titulus paens vulnero. Et fugiat certus. Traho in commodi. Solvo alienus amiculum. Surculus cenaculum voluptatem. Centum correptius arceo. Earum culpa aveho. Ter auctor urbs. Traho termes deripio. Crepusculum est acceptus. Vicissitudo clementia annus. Commemoro solutio sustineo.\nSet Implementation Status\nUnimplemented\nPartially implemented\nImplemented\nDelete\nAdd a court order\nCourt dates: No Court Dates\nAdd a court date\n2. Select All Contact Types\n*\nCheck All Uncheck All\nGroup 11[91](https://github.com/rubyforgood/casa/actions/runs/6204206162/job/16845972018#step:7:92)\nYouth\n\nUpdate CASA Case\nManage Volunteers\n\nAssign a New Volunteer\nSelect a Volunteer\n           Assign Volunteer\nThere are no active, unassigned volunteers available.\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions\n×\n!\nDelete court order?\nAre you sure you want to remove this court order? Doing so will delete all records of it unless it was included in a previous court report.\nDelete\nGo back"
+
+     # ./spec/system/casa_cases/edit_spec.rb:395:in `block (4 levels) in <top (required)>'
 ```
