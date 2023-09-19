@@ -1648,3 +1648,55 @@ Last Seen: September 11, 2023
 
      # ./spec/system/imports/index_spec.rb:77:in `block (3 levels) in <top (required)>'
 ```
+
+### [Docker] static page index of null
+Last Seen: September 15, 2023
+```
+1) static/index when visiting the CASA volunteer landing page when all organizations have logos displays all organizations that have attached logos
+     Failure/Error: idx = @offsets[x - 1] + x
+
+     NoMethodError:
+       undefined method `+' for nil:NilClass
+     # /usr/local/bundle/gems/bullet-7.0.7/lib/bullet/rack.rb:17:in `call'
+     # /usr/local/bundle/gems/scout_apm-5.3.5/lib/scout_apm/middleware.rb:17:in `call'
+     # /usr/local/bundle/gems/rack-attack-6.7.0/lib/rack/attack.rb:103:in `call'
+     # /usr/local/bundle/gems/warden-1.2.9/lib/warden/manager.rb:36:in `block in call'
+     # /usr/local/bundle/gems/warden-1.2.9/lib/warden/manager.rb:34:in `catch'
+     # /usr/local/bundle/gems/warden-1.2.9/lib/warden/manager.rb:34:in `call'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/tempfile_reaper.rb:15:in `call'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/etag.rb:27:in `call'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/conditional_get.rb:27:in `call'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/head.rb:12:in `call'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/session/abstract/id.rb:266:in `context'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/session/abstract/id.rb:260:in `call'
+     # /usr/local/bundle/gems/bugsnag-6.26.0/lib/bugsnag/integrations/rack.rb:51:in `call'
+     # /usr/local/bundle/gems/lograge-0.13.0/lib/lograge/rails_ext/rack/logger.rb:18:in `call_app'
+     # /usr/local/bundle/gems/railties-7.0.7.2/lib/rails/rack/logger.rb:25:in `block in call'
+     # /usr/local/bundle/gems/railties-7.0.7.2/lib/rails/rack/logger.rb:25:in `call'
+     # /usr/local/bundle/gems/request_store-1.5.1/lib/request_store/middleware.rb:19:in `call'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/method_override.rb:24:in `call'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/runtime.rb:22:in `call'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/sendfile.rb:110:in `call'
+     # /usr/local/bundle/gems/railties-7.0.7.2/lib/rails/engine.rb:530:in `call'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/urlmap.rb:[74](https://github.com/rubyforgood/casa/actions/runs/6204459144/job/16846552988#step:8:75):in `block in call'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/urlmap.rb:58:in `each'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/urlmap.rb:58:in `call'
+     # /usr/local/bundle/gems/rack-2.2.8/lib/rack/builder.rb:244:in `call'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/server/middleware.rb:60:in `call'
+     # /usr/local/bundle/gems/puma-6.3.1/lib/puma/configuration.rb:270:in `call'
+     # /usr/local/bundle/gems/puma-6.3.1/lib/puma/request.rb:100:in `block in handle_request'
+     # /usr/local/bundle/gems/puma-6.3.1/lib/puma/thread_pool.rb:344:in `with_force_shutdown'
+     # /usr/local/bundle/gems/puma-6.3.1/lib/puma/request.rb:[99](https://github.com/rubyforgood/casa/actions/runs/6204459144/job/16846552988#step:8:100):in `handle_request'
+     # /usr/local/bundle/gems/puma-6.3.1/lib/puma/server.rb:443:in `process_client'
+     # /usr/local/bundle/gems/puma-6.3.1/lib/puma/server.rb:245:in `block in run'
+     # /usr/local/bundle/gems/puma-6.3.1/lib/puma/thread_pool.rb:151:in `block in spawn_thread'
+     # ------------------
+     # --- Caused by: ---
+     # Capybara::CapybaraError:
+     #   Your application server raised an error - It has been raised in your test code because Capybara.raise_server_errors == true
+     #   /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:163:in `raise_server_error!'
+
+Failed examples:
+
+rspec ./spec/system/static/index_spec.rb:16 # static/index when visiting the CASA volunteer landing page when all organizations have logos displays all organizations that have attached logos
+```
