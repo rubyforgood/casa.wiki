@@ -1169,7 +1169,7 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x24
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x25
 Last Seen: September 18, 2023 
 Linked Issue: https://github.com/rubyforgood/casa/issues/5126
 ```
@@ -1746,4 +1746,32 @@ Last Seen: September 18, 2023
 Failed examples:
 
 rspec ./spec/system/casa_cases/edit_spec.rb:67 # Edit CASA Case logged in as admin deactivates a case when part of the same organization
+```
+
+### [Docker] Unable to Find Enable Twilio Button
+Last Seen: September 18, 2023
+```
+1) casa_org/edit hides Twilio Form if twilio is not enabled
+     Failure/Error: uncheck "Enable Twilio"
+
+     Capybara::ElementNotFound:
+       Unable to find checkbox "Enable Twilio" that is not disabled
+
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:312:in `block in synced_resolve'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:[77](https://github.com/rubyforgood/casa/actions/runs/6230898190/job/16943410658#step:8:78):in `synchronize'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:301:in `synced_resolve'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:60:in `find'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:368:in `block in _check_with_label'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:84:in `synchronize'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:367:in `_check_with_label'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:1[79](https://github.com/rubyforgood/casa/actions/runs/6230898190/job/16943410658#step:8:80):in `uncheck'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:773:in `uncheck'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `uncheck'
+     # ./spec/system/casa_org/edit_spec.rb:44:in `block (2 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+
+Failed examples:
+
+rspec ./spec/system/casa_org/edit_spec.rb:37 # casa_org/edit hides Twilio Form if twilio is not enabled
 ```
