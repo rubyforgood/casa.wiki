@@ -1169,7 +1169,7 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x22
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x23
 Last Seen: September 9, 2023 
 Linked Issue: https://github.com/rubyforgood/casa/issues/5126
 ```
@@ -1699,4 +1699,37 @@ Last Seen: September 15, 2023
 Failed examples:
 
 rspec ./spec/system/static/index_spec.rb:16 # static/index when visiting the CASA volunteer landing page when all organizations have logos displays all organizations that have attached logos
+```
+
+### [Docker] Failed to find confirmation modal when trying to delete a court date
+Last Seen: September 18, 2023
+```
+1) court_dates/edit as an admin can delete a future court date
+     Failure/Error:
+       accept_alert "Are you sure?" do
+         page.find("a", text: "Delete Future Court Date").click
+       end
+
+     Capybara::ModalNotFound:
+       Unable to find modal dialog with Are you sure?
+
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:452:in `rescue in find_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:440:in `find_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/selenium/driver.rb:2[75](https://github.com/rubyforgood/casa/actions/runs/6230928638/job/16911683524#step:8:76):in `accept_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:[84](https://github.com/rubyforgood/casa/actions/runs/6230928638/job/16911683524#step:8:85)9:in `accept_modal'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:659:in `accept_alert'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `accept_alert'
+     # ./spec/system/court_dates/edit_spec.rb:65:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+     # ------------------
+     # --- Caused by: ---
+     # Selenium::WebDriver::Error::TimeoutError:
+     #   timed out after 2 seconds (no such alert
+     #     (Session info: headless chrome=[94](https://github.com/rubyforgood/casa/actions/runs/6230928638/job/16911683524#step:8:95).0.4606.61))
+     #   /usr/local/bundle/gems/selenium-webdriver-4.12.0/lib/selenium/webdriver/common/wait.rb:73:in `until'
+
+Failed examples:
+
+rspec ./spec/system/court_dates/edit_spec.rb:57 # court_dates/edit as an admin can delete a future court date
 ```
