@@ -91,8 +91,8 @@ Last Seen: September 5, 2023
      # ./spec/models/user_spec.rb:85:in `block (3 levels) in <top (required)>'
 ```
 
-### [Rspec] Expected to find text "X" in "Y" x7
-Last Seen: August 28, 2023  
+### [Rspec] Expected to find text "X" in "Y" x8
+Last Seen: September 18, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5125
 ```
    1) all_casa_admin/dashboard/show when authenticated user organization table displays the correct number of case contacts
@@ -1169,8 +1169,8 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x23
-Last Seen: September 9, 2023 
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x24
+Last Seen: September 18, 2023 
 Linked Issue: https://github.com/rubyforgood/casa/issues/5126
 ```
    1) volunteers/edit saves the user as inactive, but only if the admin confirms
