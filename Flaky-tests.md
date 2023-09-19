@@ -91,7 +91,7 @@ Last Seen: September 5, 2023
      # ./spec/models/user_spec.rb:85:in `block (3 levels) in <top (required)>'
 ```
 
-### [Rspec] Expected to find text "X" in "Y" x8
+### [Rspec] Expected to find text "X" in "Y" x9
 Last Seen: September 18, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5125
 ```
@@ -1619,8 +1619,8 @@ Last Seen: September 2, 2023
      #   ./spec/support/download_helpers.rb:44:in `sleep'
 ```
 
-### [Docker] Found Extra Case Selected when Trying to make a new Case Contact
-Last Seen: September 6, 2023
+### [Docker] Found Extra Case Selected when Trying to make a new Case Contact x2
+Last Seen: September 15, 2023
 ```
    1) case_contacts/new volunteer user case default selection when there are params defined select the cases defined in the params
      Failure/Error: expect(page).not_to have_checked_field(second_case.case_number)
