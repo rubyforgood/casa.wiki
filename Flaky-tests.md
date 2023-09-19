@@ -1775,3 +1775,24 @@ Failed examples:
 
 rspec ./spec/system/casa_org/edit_spec.rb:37 # casa_org/edit hides Twilio Form if twilio is not enabled
 ```
+
+### [Docker] Mismatched Court Orders After Creating a Court Case
+Last Seen: September 18, 2023
+```
+  1) /casa_cases/:casa_case_id/court_dates/:id POST /create with valid parameters with case_court_orders_attributes being passed as a parameter sets fields correctly
+     Failure/Error: expect(court_date.case_court_orders[0].text).to eq texts[0]
+
+       expected: "1-New Order Text One"
+            got: "0-New Order Text Two"
+
+       (compared using ==)
+     # ./spec/requests/court_dates_spec.rb:231:in `block (5 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+
+Finished in 6 minutes 33 seconds (files took 8.68 seconds to load)
+2516 examples, 1 failure, 13 pending
+
+Failed examples:
+
+rspec ./spec/requests/court_dates_spec.rb:227 # /casa_cases/:casa_case_id/court_dates/:id POST /create with valid parameters with case_court_orders_attributes being passed as a parameter sets fields correctly
+```
