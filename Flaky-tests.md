@@ -1255,8 +1255,8 @@ Failed examples:
 rspec ./spec/system/supervisors/edit_spec.rb:74 # supervisors/edit logged in as an admin can deactivate a supervisor
 ```
 
-### [Docker] Failed to click on new case button as admin x5
-Last Seen August 30, 2023  
+### [Docker] Failed to click on new case button as admin x6
+Last Seen September 19, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5131
 ```
   1) casa_cases/new when signed in as a Casa Org Admin when all fields are filled is successful
