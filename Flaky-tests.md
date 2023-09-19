@@ -1486,8 +1486,8 @@ Last Seen: September 18, 2023
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Could not Find Modal With Deactivation Button When Trying to Deactivate an Admin x2
-Last Seen: September 5, 2023
+### [Docker] Could not Find Modal With Deactivation Button When Trying to Deactivate an Admin x3
+Last Seen: September 18, 2023
 ```
   2) casa_admins/edit can successfully deactivate
      Failure/Error:
@@ -1548,8 +1548,8 @@ Seen with the below error
      # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Chrome not reachable x4
-Last Seen: September 9, 2023
+### [Docker] Chrome not reachable x5
+Last Seen: September 15, 2023
 ```
 1.2) Failure/Error: Unable to infer file and line number from backtrace
 
@@ -1732,4 +1732,18 @@ Last Seen: September 18, 2023
 Failed examples:
 
 rspec ./spec/system/court_dates/edit_spec.rb:57 # court_dates/edit as an admin can delete a future court date
+```
+
+### [Rspec] Failed to Find Confirmation Text After Deactivating a Case
+Last Seen: September 18, 2023
+```
+1) Edit CASA Case logged in as admin deactivates a case when part of the same organization
+     Failure/Error: expect(page).to have_text("Case #{casa_case.case_number} has been deactivated")
+       expected to find text "Case CINA-1242 has been deactivated" in "Supervisors\nVolunteers\nOther Duties\nCases\nAdmins\nGroup Actions\nMenu\nUser 1534\nEditing CINA-1242\nUpdate CASA Case\n\nCase number\nCourt Details\nYouth's Birth Month & Year\nMonth\nJanuary\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember\nYear\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\n2014\n2013\n2012\n2011\n2010\n2009\n2008\n2007\n2006\n2005\n2004\n2003\n2002\n2001\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n1992\n1991\n19[90](https://github.com/rubyforgood/casa/actions/runs/6231004375/job/16913832210#step:7:91)\n1989\nYouth's Date in Care\nMonth\nJanuary\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember\nYear\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\n2014\n2013\n2012\n2011\n2010\n2009\n2008\n2007\n2006\n2005\n2004\n2003\n2002\n2001\n2000\n1999\n1998\n1997\n1996\n1995\n1994\n1993\n1992\n19[91](https://github.com/rubyforgood/casa/actions/runs/6231004375/job/16913832210#step:7:92)\n1990\n1989\nCourt Report Status\nNot submitted\nSubmitted\nIn review\nCompleted\nCourt Orders - Please check that you didn't enter any youth names\nCopy all orders from case:\nCINA-1240\nCopy\nAdsum verus verumtamen. Commodi sublime contabesco. Cohibeo comes ceno. Cultellus defetiscor agnitio. Alo aut amaritudo. Debeo arbor id. Tracto defaeco vado. Necessitatibus adimpleo alius. Mollitia saepe vesco. Autem acidus demonstro. Supra ultra est. Cognomen tremo apparatus. Est adnuo totus.\nSet Implementation Status\nUnimplemented\nPartially implemented\nImplemented\nDelete\nAdd a court order\nCourt dates: No Court Dates\nAdd a court date\n2. Select All Contact Types\n*\nCheck All Uncheck All\nGroup 604\nType 767\n\nUpdate CASA Case\nDeactivate CASA Case\nManage Volunteers\n\n!\nDeactivating a CASA Case will unassign any volunteers currently assigned to this case.\nYes, deactivate\nNo, go back"
+
+     # ./spec/system/casa_cases/edit_spec.rb:72:in `block (3 levels) in <top (required)>'
+
+Failed examples:
+
+rspec ./spec/system/casa_cases/edit_spec.rb:67 # Edit CASA Case logged in as admin deactivates a case when part of the same organization
 ```
