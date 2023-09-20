@@ -1172,7 +1172,7 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x26
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x27
 Last Seen: September 19, 2023 
 Linked Issue: https://github.com/rubyforgood/casa/issues/5126
 ```
@@ -1701,7 +1701,7 @@ Failed examples:
 rspec ./spec/system/static/index_spec.rb:16 # static/index when visiting the CASA volunteer landing page when all organizations have logos displays all organizations that have attached logos
 ```
 
-### [Docker] Failed to find confirmation modal when trying to delete a court date x2
+### [Docker] Failed to find confirmation modal when trying to delete a court date x3
 Last Seen: September 18, 2023
 ```
 1) court_dates/edit as an admin can delete a future court date
