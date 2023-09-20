@@ -1606,9 +1606,6 @@ Last Seen: September 2, 2023
      Timeout::Error:
        execution expired
 
-     [Screenshot Image]: /usr/src/app/tmp/capybara/failures_r_spec_example_groups_court_dates_edit_2_as_a_volunteer_can_download_a_report_which_focuses_on_the_court_date_407.png
-
-
      # /usr/local/bundle/gems/timeout-0.4.0/lib/timeout.rb:43:in `rescue in handle_timeout'
      # /usr/local/bundle/gems/timeout-0.4.0/lib/timeout.rb:40:in `handle_timeout'
      # /usr/local/bundle/gems/timeout-0.4.0/lib/timeout.rb:195:in `timeout'
@@ -1798,4 +1795,19 @@ Finished in 6 minutes 33 seconds (files took 8.68 seconds to load)
 Failed examples:
 
 rspec ./spec/requests/court_dates_spec.rb:227 # /casa_cases/:casa_case_id/court_dates/:id POST /create with valid parameters with case_court_orders_attributes being passed as a parameter sets fields correctly
+```
+
+### [Rspec] Failed to Find Element with Id resolve
+Last Seen: September 18, 2023
+```
+1) notifications/index FollowupNotification when followup doesn't have a note lists followup notifications, showing the information in a single line when there are no notes
+     Failure/Error:
+       within("#resolve", wait: 5) do
+         expect(page).to have_content "Resolve Reminder"
+       end
+
+     Capybara::ElementNotFound:
+       Unable to find css "#resolve"
+
+     # ./spec/system/notifications/index_spec.rb:[95](https://github.com/rubyforgood/casa/actions/runs/6222055444/job/16885218564?pr=5214#step:7:96):in `block (4 levels) in <top (required)>'
 ```
