@@ -1204,7 +1204,7 @@ Failed examples:
 rspec ./spec/system/volunteers/edit_spec.rb:162 # volunteers/edit saves the user as inactive, but only if the admin confirms
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x9
+### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x10
 Last Seen: September 18, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5129
 ```
@@ -1478,7 +1478,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5123
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to a Supervisor x4
+### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to a Supervisor x5
 Last Seen: September 18, 2023
 ```
   1) supervisors/edit logged in as an admin can resend invitation to a supervisor
