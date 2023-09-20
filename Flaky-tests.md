@@ -1551,8 +1551,8 @@ Seen with the below error
      # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Chrome not reachable x6
-Last Seen: September 18, 2023
+### [Docker] Chrome not reachable x7
+Last Seen: September 19, 2023
 ```
 1.2) Failure/Error: Unable to infer file and line number from backtrace
 
@@ -1748,8 +1748,8 @@ Failed examples:
 rspec ./spec/system/casa_cases/edit_spec.rb:67 # Edit CASA Case logged in as admin deactivates a case when part of the same organization
 ```
 
-### [Docker] Unable to Find Enable Twilio Button x4
-Last Seen: September 18, 2023
+### [Docker] Unable to Find Enable Twilio Button x5
+Last Seen: September 19, 2023
 ```
 1) casa_org/edit hides Twilio Form if twilio is not enabled
      Failure/Error: uncheck "Enable Twilio"
