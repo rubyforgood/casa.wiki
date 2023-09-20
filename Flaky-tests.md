@@ -1701,7 +1701,7 @@ Failed examples:
 rspec ./spec/system/static/index_spec.rb:16 # static/index when visiting the CASA volunteer landing page when all organizations have logos displays all organizations that have attached logos
 ```
 
-### [Docker] Failed to find confirmation modal when trying to delete a court date
+### [Docker] Failed to find confirmation modal when trying to delete a court date x2
 Last Seen: September 18, 2023
 ```
 1) court_dates/edit as an admin can delete a future court date
