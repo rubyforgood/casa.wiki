@@ -1204,8 +1204,8 @@ Failed examples:
 rspec ./spec/system/volunteers/edit_spec.rb:162 # volunteers/edit saves the user as inactive, but only if the admin confirms
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x8
-Last Seen: September 6, 2023  
+### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x9
+Last Seen: September 18, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5129
 ```
   1) supervisors/edit logged in as an admin can convert the supervisor to an admin
@@ -1215,8 +1215,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5129
      # ./spec/system/supervisors/edit_spec.rb:131:in `block (3 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor x6
-Last Seen: September 9, 2023  
+### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor x7
+Last Seen: September 18, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5130
 ```
   1) casa_admins/edit can convert the admin to a supervisor
@@ -1466,7 +1466,7 @@ Most system tests fail with a stack trace like
             # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin x8
+### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin x9
 Last Seen: September 19, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5123
 ```
