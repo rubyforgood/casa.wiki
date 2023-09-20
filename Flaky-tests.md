@@ -1811,3 +1811,19 @@ Last Seen: September 18, 2023
 
      # ./spec/system/notifications/index_spec.rb:[95](https://github.com/rubyforgood/casa/actions/runs/6222055444/job/16885218564?pr=5214#step:7:96):in `block (4 levels) in <top (required)>'
 ```
+
+### [Docker] SMS Sent about an Unassigned Case
+Last Seen: September 11, 2023
+```
+1) Volunteer.email_court_report_reminder should not send sms about unassigned cases
+     Failure/Error: CourtReportDueSmsReminderService.court_report_reminder(volunteer, report_due_date)
+
+       (CourtReportDueSmsReminderService).court_report_reminder(#<Volunteer id: 12[73](https://github.com/rubyforgood/casa/actions/runs/6145997574/job/16946209616?pr=5207#step:8:74), email: "email1525@example.com", created_at: "2023-09-20 00:32:30.393163000 +000...tions: false, receive_email_notifications: true, old_emails: [], receive_reimbursement_email: false>, 2023-09-27 00:00:00.000000000 +0000)
+           expected: 0 times with arguments: (#<Volunteer id: 1273, email: "email1529@example.com", created_at: "2023-09-20 00:32:30.418244000 +000...tions: false, receive_email_notifications: true, old_emails: [], receive_reimbursement_email: false>, anything)
+           received: 1 time with arguments: (#<Volunteer id: 1273, email: "email1525@example.com", created_at: "2023-09-20 00:32:30.393163000 +000...tions: false, receive_email_notifications: true, old_emails: [], receive_reimbursement_email: false>, 2023-09-27 00:00:00.000000000 +0000)
+     # ./app/models/volunteer.rb:67:in `block (2 levels) in send_court_report_reminder'
+     # ./app/models/volunteer.rb:62:in `block in send_court_report_reminder'
+     # ./app/models/volunteer.rb:61:in `send_court_report_reminder'
+     # ./spec/models/volunteer_spec.rb:60:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+```
