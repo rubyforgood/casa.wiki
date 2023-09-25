@@ -1649,8 +1649,8 @@ Last Seen: September 11, 2023
      # ./spec/system/imports/index_spec.rb:77:in `block (3 levels) in <top (required)>'
 ```
 
-### [Docker] static page index of null
-Last Seen: September 15, 2023
+### [Docker] static page index of null x2
+Last Seen: September 23, 2023
 ```
 1) static/index when visiting the CASA volunteer landing page when all organizations have logos displays all organizations that have attached logos
      Failure/Error: idx = @offsets[x - 1] + x
