@@ -193,6 +193,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5125
 ### [Rspec] Add Language to User Does Not Respect Organization Boundaries x4
 Last Seen: September 9, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5133
+Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5238
 ```
    1) UserPolicy add_language? when user is an admin does not allow an admin to add a language to a volunteer in a different organization
      Failure/Error: is_expected.not_to permit(casa_admin, volunteer_b)
