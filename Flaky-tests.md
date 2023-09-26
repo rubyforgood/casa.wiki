@@ -1838,3 +1838,13 @@ Last Seen: September 25, 2023
 
      # ./spec/system/other_duties/new_spec.rb:21:in `block (3 levels) in <top (required)>'
 ```
+
+### [Docker] Admin does not receive confirmation text after deactivating a supervisor
+Last Seen: September 25, 2023
+```
+  1) supervisors/edit logged in as an admin can deactivate a supervisor
+     Failure/Error: expect(page).to have_text("Supervisor was deactivated on")
+       expected to find text "Supervisor was deactivated on" in ""
+
+     # ./spec/system/supervisors/edit_spec.rb:87:in `block (3 levels) in <top (required)>'
+```
