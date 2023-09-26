@@ -1828,3 +1828,13 @@ Last Seen: September 11, 2023
      # ./spec/models/volunteer_spec.rb:60:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
+
+### [Docker] Volunteer missing new duty link
+Last Seen: September 25, 2023
+```
+1) other_duties/new as a volunteer should see a New Duty link
+     Failure/Error: expect(page).to have_link("New Duty", href: new_other_duty_path)
+       expected to find link "New Duty" with href "/other_duties/new" but there were no matches
+
+     # ./spec/system/other_duties/new_spec.rb:21:in `block (3 levels) in <top (required)>'
+```
