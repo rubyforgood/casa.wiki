@@ -1205,8 +1205,8 @@ Failed examples:
 rspec ./spec/system/volunteers/edit_spec.rb:162 # volunteers/edit saves the user as inactive, but only if the admin confirms
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x10
-Last Seen: September 18, 2023  
+### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x11
+Last Seen: September 25, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5129
 ```
   1) supervisors/edit logged in as an admin can convert the supervisor to an admin
@@ -1228,8 +1228,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5130
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Supervisor x6
-Last Seen: September 19, 2023  
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Supervisor x7
+Last Seen: September 25, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5127
 ```
    2) supervisors/edit logged in as an admin can deactivate a supervisor
@@ -1479,8 +1479,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5123
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to a Supervisor x5
-Last Seen: September 18, 2023
+### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to a Supervisor x6
+Last Seen: September 25, 2023
 ```
   1) supervisors/edit logged in as an admin can resend invitation to a supervisor
      Failure/Error: expect(page).to have_content("Invitation sent")
@@ -1552,7 +1552,7 @@ Seen with the below error
      # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Chrome not reachable x9
+### [Docker] Chrome not reachable x10
 Last Seen: September 25, 2023
 ```
 1.2) Failure/Error: Unable to infer file and line number from backtrace
@@ -1749,7 +1749,7 @@ Failed examples:
 rspec ./spec/system/casa_cases/edit_spec.rb:67 # Edit CASA Case logged in as admin deactivates a case when part of the same organization
 ```
 
-### [Docker] Unable to Find Enable Twilio Button x6
+### [Docker] Unable to Find Enable Twilio Button x7
 Last Seen: September 25, 2023
 ```
 1) casa_org/edit hides Twilio Form if twilio is not enabled
