@@ -1173,8 +1173,8 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x32
-Last Seen: September 25, 2023 
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x33
+Last Seen: October 2, 2023 
 Linked Issue: https://github.com/rubyforgood/casa/issues/5126
 ```
    1) volunteers/edit saves the user as inactive, but only if the admin confirms
@@ -1552,8 +1552,8 @@ Seen with the below error
      # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Chrome not reachable x10
-Last Seen: September 25, 2023
+### [Docker] Chrome not reachable x11
+Last Seen: October 2, 2023
 ```
 1.2) Failure/Error: Unable to infer file and line number from backtrace
 
