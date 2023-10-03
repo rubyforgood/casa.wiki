@@ -1519,8 +1519,8 @@ Last Seen: September 25, 2023
      #   /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/wait.rb:73:in `until'
 ```
 
-### [Docker] Failed to find reactivate case link
-Last Seen: August 25, 2023
+### [Docker] Failed to find reactivate case link x2
+Last Seen: October 2, 2023
 ```
   1) Edit CASA Case logged in as admin reactivates a case
      Failure/Error: click_link("Reactivate CASA Case")
@@ -1749,7 +1749,7 @@ Failed examples:
 rspec ./spec/system/casa_cases/edit_spec.rb:67 # Edit CASA Case logged in as admin deactivates a case when part of the same organization
 ```
 
-### [Docker] Unable to Find Enable Twilio Button x8
+### [Docker] Unable to Find Enable Twilio Button x9
 Last Seen: October 2, 2023
 ```
 1) casa_org/edit hides Twilio Form if twilio is not enabled
