@@ -1620,8 +1620,8 @@ Last Seen: September 2, 2023
      #   ./spec/support/download_helpers.rb:44:in `sleep'
 ```
 
-### [Docker] Found Extra Case Selected when Trying to make a new Case Contact x2
-Last Seen: September 15, 2023
+### [Docker] Found Extra Case Selected when Trying to make a new Case Contact x3
+Last Seen: October 2, 2023
 ```
    1) case_contacts/new volunteer user case default selection when there are params defined select the cases defined in the params
      Failure/Error: expect(page).not_to have_checked_field(second_case.case_number)
