@@ -1735,8 +1735,8 @@ Failed examples:
 rspec ./spec/system/court_dates/edit_spec.rb:57 # court_dates/edit as an admin can delete a future court date
 ```
 
-### [Rspec] Failed to Find Confirmation Text After Deactivating a Case
-Last Seen: September 18, 2023
+### [Rspec] Failed to Find Confirmation Text After Deactivating a Case x2
+Last Seen: October 2, 2023
 ```
 1) Edit CASA Case logged in as admin deactivates a case when part of the same organization
      Failure/Error: expect(page).to have_text("Case #{casa_case.case_number} has been deactivated")
