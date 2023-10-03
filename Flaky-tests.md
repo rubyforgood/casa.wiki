@@ -1848,3 +1848,68 @@ Last Seen: September 25, 2023
 
      # ./spec/system/supervisors/edit_spec.rb:87:in `block (3 levels) in <top (required)>'
 ```
+
+### [Docker] Case Contact Scope Query Mismatch
+Last Seen: October 2, 2023
+```
+1) CaseContact scopes .with_casa_case when parameter is not nil returns contacts with the given casa case ids
+     Failure/Error: expect(described_class.with_casa_case(casa_case.id)).to eq(case_contacts)
+
+       expected: [#<CaseContact id: 278, creator_id: 736, casa_case_id: 363, duration_minutes: 60, occurred_at: "2023-...: 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>]
+            got: #<ActiveRecord::Relation [#<CaseContact id: 280, creator_id: 738, casa_case_id: 363, duration_minutes... 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>]>
+
+       (compared using ==)
+
+       Diff:
+       @@ -1,4 +1,46 @@
+       -[#<CaseContact id: 278, creator_id: 736, casa_case_id: 363, duration_minutes: 60, occurred_at: "2023-10-02 11:53:36.689549234 +0000", created_at: "2023-10-02 11:53:36.691717000 +0000", updated_at: "2023-10-02 11:53:36.691717000 +0000", contact_made: false, medium_type: "in-person", miles_driven: 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>,
+       - #<CaseContact id: 279, creator_id: 737, casa_case_id: 363, duration_minutes: 60, occurred_at: "2023-10-02 11:53:36.706620335 +0000", created_at: "2023-10-02 11:53:36.708665000 +0000", updated_at: "2023-10-02 11:53:36.708665000 +0000", contact_made: false, medium_type: "in-person", miles_driven: 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>,
+       - #<CaseContact id: 280, creator_id: 738, casa_case_id: 363, duration_minutes: 60, occurred_at: "2023-10-02 11:53:36.[72](https://github.com/rubyforgood/casa/actions/runs/6379670820/job/17312585346?pr=5256#step:8:73)3315536 +0000", created_at: "2023-10-02 11:53:36.725410000 +0000", updated_at: "2023-10-02 11:53:36.725410000 +0000", contact_made: false, medium_type: "in-person", miles_driven: 0, want_driving_reimbursement: false, notes: nil, deleted_at: nil, reimbursement_complete: false>]
+       +[#<CaseContact:0x00007fd99a9[73](https://github.com/rubyforgood/casa/actions/runs/6379670820/job/17312585346?pr=5256#step:8:74)490
+       +  id: 280,
+       +  creator_id: 738,
+       +  casa_case_id: 363,
+       +  duration_minutes: 60,
+       +  occurred_at: Mon, 02 Oct 2023 11:53:36.723315000 UTC +00:00,
+       +  created_at: Mon, 02 Oct 2023 11:53:36.725410000 UTC +00:00,
+       +  updated_at: Mon, 02 Oct 2023 11:53:36.725410000 UTC +00:00,
+       +  contact_made: false,
+       +  medium_type: "in-person",
+       +  miles_driven: 0,
+       +  want_driving_reimbursement: false,
+       +  notes: nil,
+       +  deleted_at: nil,
+       +  reimbursement_complete: false>,
+       + #<CaseContact:0x00007fd99a973350
+       +  id: 2[78](https://github.com/rubyforgood/casa/actions/runs/6379670820/job/17312585346?pr=5256#step:8:79),
+       +  creator_id: 736,
+       +  casa_case_id: 363,
+       +  duration_minutes: 60,
+       +  occurred_at: Mon, 02 Oct 2023 11:53:36.689549000 UTC +00:00,
+       +  created_at: Mon, 02 Oct 2023 11:53:36.691717000 UTC +00:00,
+       +  updated_at: Mon, 02 Oct 2023 11:53:36.691717000 UTC +00:00,
+       +  contact_made: false,
+       +  medium_type: "in-person",
+       +  miles_driven: 0,
+       +  want_driving_reimbursement: false,
+       +  notes: nil,
+       +  deleted_at: nil,
+       +  reimbursement_complete: false>,
+       + #<CaseContact:0x00007fd99a973210
+       +  id: 2[79](https://github.com/rubyforgood/casa/actions/runs/6379670820/job/17312585346?pr=5256#step:8:80),
+       +  creator_id: 737,
+       +  casa_case_id: 363,
+       +  duration_minutes: 60,
+       +  occurred_at: Mon, 02 Oct 2023 11:53:36.706620000 UTC +00:00,
+       +  created_at: Mon, 02 Oct 2023 11:53:36.70[86](https://github.com/rubyforgood/casa/actions/runs/6379670820/job/17312585346?pr=5256#step:8:87)65000 UTC +00:00,
+       +  updated_at: Mon, 02 Oct 2023 11:53:36.708665000 UTC +00:00,
+       +  contact_made: false,
+       +  medium_type: "in-person",
+       +  miles_driven: 0,
+       +  want_driving_reimbursement: false,
+       +  notes: nil,
+       +  deleted_at: nil,
+       +  reimbursement_complete: false>]
+     # ./spec/models/case_contact_spec.rb:434:in `block (5 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+```
