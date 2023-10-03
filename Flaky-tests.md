@@ -1173,7 +1173,7 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x33
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x34
 Last Seen: October 2, 2023 
 Linked Issue: https://github.com/rubyforgood/casa/issues/5126
 ```
@@ -1911,5 +1911,26 @@ Last Seen: October 2, 2023
        +  deleted_at: nil,
        +  reimbursement_complete: false>]
      # ./spec/models/case_contact_spec.rb:434:in `block (5 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+```
+
+### [Docker] Failed to Find Submit Button when Entering Other Duty
+Last Seen: October 2, 2023
+```
+1) other_duties/new as a volunteer should have an error if a new duty is attempted to be created without any notes
+     Failure/Error: click_on "Submit"
+
+     Capybara::ElementNotFound:
+       Unable to find link or button "Submit"
+
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:312:in `block in synced_resolve'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:84:in `synchronize'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:301:in `synced_resolve'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:60:in `find'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:26:in `click_link_or_button'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:[77](https://github.com/rubyforgood/casa/actions/runs/6384631382/job/17327685197?pr=5257#step:8:78)3:in `click_on'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `click_on'
+     # ./spec/system/other_duties/new_spec.rb:43:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
