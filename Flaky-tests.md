@@ -1216,8 +1216,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5129
      # ./spec/system/supervisors/edit_spec.rb:131:in `block (3 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor x7
-Last Seen: September 18, 2023  
+### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor x8
+Last Seen: October 2, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5130
 ```
   1) casa_admins/edit can convert the admin to a supervisor
@@ -1467,8 +1467,8 @@ Most system tests fail with a stack trace like
             # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin x11
-Last Seen: September 28, 2023  
+### [Docker] Did not Recieve Confirmation Text After Re-Sending an invitation to an Admin x12
+Last Seen: October 2, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5123
 ```
   2) casa_admins/edit can resend invitation to a another admin
