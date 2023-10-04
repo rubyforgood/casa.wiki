@@ -1228,8 +1228,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5130
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Supervisor x7
-Last Seen: September 25, 2023  
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Supervisor x8
+Last Seen: October 3, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5127
 ```
    2) supervisors/edit logged in as an admin can deactivate a supervisor
