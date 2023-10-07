@@ -1219,6 +1219,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5129
 ### [Docker] Did not Receive Confirmation Text After Changing Admin to Supervisor x8
 Last Seen: October 2, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5130
+Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5239/files
 ```
   1) casa_admins/edit can convert the admin to a supervisor
      Failure/Error: expect(page).to have_text("Admin was changed to Supervisor.")
