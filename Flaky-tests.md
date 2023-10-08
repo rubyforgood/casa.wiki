@@ -1207,7 +1207,8 @@ rspec ./spec/system/volunteers/edit_spec.rb:162 # volunteers/edit saves the user
 
 ### [Docker] Did not Recieve Confirmation Text After Changing Supervisor to Admin x13
 Last Seen: October 2, 2023  
-Linked Issue: https://github.com/rubyforgood/casa/issues/5129
+Linked Issue: https://github.com/rubyforgood/casa/issues/5129  
+Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5241
 ```
   1) supervisors/edit logged in as an admin can convert the supervisor to an admin
      Failure/Error: expect(page).to have_text("Supervisor was changed to Admin.")
