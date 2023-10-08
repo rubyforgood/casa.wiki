@@ -446,6 +446,21 @@ Last Seen: August 28, 2023
      # ./spec/models/volunteer_spec.rb:48:in `block (3 levels) in <top (required)>'
 ```
 
+### [Rspec] Volunteer Mailer Sends Extra Email
+Last Seen: October 7, 2023
+```
+1) Volunteer.email_court_report_reminder sends one mailer
+     Failure/Error: VolunteerMailer.court_report_reminder(volunteer, report_due_date)
+
+       (VolunteerMailer (class)).court_report_reminder(#<Volunteer id: 1245, email: "email1469@example.com", created_at: "2023-10-07 21:42:58.74091[90](https://github.com/rubyforgood/casa/actions/runs/6443613040/job/17495744723#step:7:91)00 +000...ons: true, old_emails: [], receive_reimbursement_email: false, monthly_learning_hours_report: false>, 2023-10-14 00:00:00.000000000 +0000)
+           expected: 0 times with arguments: (#<Volunteer id: 1245, email: "email1464@example.com", created_at: "2023-10-07 21:42:58.714538000 +000...ons: true, old_emails: [], receive_reimbursement_email: false, monthly_learning_hours_report: false>, anything)
+           received: 1 time with arguments: (#<Volunteer id: 1245, email: "email1469@example.com", created_at: "2023-10-07 21:42:58.740[91](https://github.com/rubyforgood/casa/actions/runs/6443613040/job/17495744723#step:7:92)9000 +000...ons: true, old_emails: [], receive_reimbursement_email: false, monthly_learning_hours_report: false>, 2023-10-14 00:00:00.000000000 +0000)
+     # ./app/models/volunteer.rb:66:in `block (2 levels) in send_court_report_reminder'
+     # ./app/models/volunteer.rb:62:in `block in send_court_report_reminder'
+     # ./app/models/volunteer.rb:61:in `send_court_report_reminder'
+     # ./spec/models/volunteer_spec.rb:43:in `block (3 levels) in <top (required)>'
+```
+
 ### [Rspec] Failed to Locate Element on New Case Contact Page x4
 Last Seen: August 15, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5128
