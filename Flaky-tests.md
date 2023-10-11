@@ -1951,3 +1951,24 @@ Last Seen: October 2, 2023
      # ./spec/system/other_duties/new_spec.rb:43:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
+
+### [Docker] Failed to Find Casa Case Button when Deleting a Court Case
+Last Seen: October 9, 2023
+```
+1) court_dates/edit as a supervisor can delete a future court date
+     Failure/Error: click_on casa_case.case_number
+
+     Capybara::ElementNotFound:
+       Unable to find link or button "CINA-991"
+
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:312:in `block in synced_resolve'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:84:in `synchronize'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:301:in `synced_resolve'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:60:in `find'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:26:in `click_link_or_button'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:[77](https://github.com/rubyforgood/casa/actions/runs/6455795632/job/17523994901?pr=5266#step:8:78)3:in `click_on'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `click_on'
+     # ./spec/system/court_dates/edit_spec.rb:[79](https://github.com/rubyforgood/casa/actions/runs/6455795632/job/17523994901?pr=5266#step:8:80):in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+```
