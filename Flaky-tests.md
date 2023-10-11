@@ -77,8 +77,8 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/d034d4be8297ff
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### Rspec user.case_contacts_for does not raise an error x9
-Last Seen: September 5, 2023
+### Rspec user.case_contacts_for does not raise an error x10
+Last Seen: October 10, 2023
 
 ```
   1) User#case_contacts_for does not return case_contacts neither unassigned cases or inactive cases
@@ -1188,7 +1188,7 @@ Finished in 6 minutes 11 seconds (files took 8.46 seconds to load)
 2495 examples, 1 failure, 11 pending
 ```
 
-### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x38
+### [Docker] Unable to Find Warning Modal Before Attempting to Deactivate a Volunteer x39
 Last Seen: October 10, 2023 
 Linked Issue: https://github.com/rubyforgood/casa/issues/5126
 ```
@@ -1569,8 +1569,8 @@ Seen with the below error
      # /usr/local/bundle/gems/webmock-3.19.0/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Chrome not reachable x13
-Last Seen: October 8, 2023
+### [Docker] Chrome not reachable x14
+Last Seen: October 10, 2023
 ```
 1.2) Failure/Error: Unable to infer file and line number from backtrace
 
@@ -1970,5 +1970,16 @@ Last Seen: October 9, 2023
      # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
      # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `click_on'
      # ./spec/system/court_dates/edit_spec.rb:[79](https://github.com/rubyforgood/casa/actions/runs/6455795632/job/17523994901?pr=5266#step:8:80):in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+```
+
+### [Docker] Could not find other duties title on page
+Last Seen: October 10, 2023
+```
+  3) other_duties/new as a volunteer should see all their other duties
+     Failure/Error: expect(page).to have_text("Other Duties")
+       expected to find text "Other Duties" in ""
+
+     # ./spec/system/other_duties/new_spec.rb:33:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
