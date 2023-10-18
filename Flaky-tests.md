@@ -1815,8 +1815,8 @@ Failed examples:
 rspec ./spec/requests/court_dates_spec.rb:227 # /casa_cases/:casa_case_id/court_dates/:id POST /create with valid parameters with case_court_orders_attributes being passed as a parameter sets fields correctly
 ```
 
-### [Rspec] Failed to Find Element with Id resolve
-Last Seen: September 18, 2023
+### [Rspec] Failed to Find Element with Id resolve x2
+Last Seen: October 18, 2023
 ```
 1) notifications/index FollowupNotification when followup doesn't have a note lists followup notifications, showing the information in a single line when there are no notes
      Failure/Error:
