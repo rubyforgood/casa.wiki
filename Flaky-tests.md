@@ -1983,3 +1983,26 @@ Last Seen: October 10, 2023
      # ./spec/system/other_duties/new_spec.rb:33:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
+
+### [Docker] Failed to find case contacts button when viewing case contacts
+Last Seen: October 18, 2023  
+```
+
+  1) case_contacts/index with case contacts can show only case contacts for one case
+     Failure/Error: click_on "Case Contacts"
+
+     Capybara::ElementNotFound:
+       Unable to find link or button "Case Contacts"
+
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:312:in `block in synced_resolve'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:84:in `synchronize'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:301:in `synced_resolve'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:60:in `find'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:26:in `click_link_or_button'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:773:in `click_on'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
+     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `click_on'
+     # ./spec/system/case_contacts/index_spec.rb:105:in `block (4 levels) in <top (required)>'
+     # ./spec/system/case_contacts/index_spec.rb:93:in `block (3 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+```
