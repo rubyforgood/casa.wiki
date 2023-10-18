@@ -1931,8 +1931,8 @@ Last Seen: October 2, 2023
      # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Failed to Find Submit Button when Entering Other Duty
-Last Seen: October 2, 2023
+### [Docker] Failed to Find Submit Button when Entering Other Duty x2
+Last Seen: October 18, 2023
 ```
 1) other_duties/new as a volunteer should have an error if a new duty is attempted to be created without any notes
      Failure/Error: click_on "Submit"
