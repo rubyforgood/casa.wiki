@@ -1536,8 +1536,8 @@ Last Seen: September 25, 2023
      #   /usr/local/bundle/gems/selenium-webdriver-4.11.0/lib/selenium/webdriver/common/wait.rb:73:in `until'
 ```
 
-### [Docker] Failed to find reactivate case link x2
-Last Seen: October 2, 2023
+### [Rspec] Failed to find reactivate case link x3
+Last Seen: October 16, 2023
 ```
   1) Edit CASA Case logged in as admin reactivates a case
      Failure/Error: click_link("Reactivate CASA Case")
