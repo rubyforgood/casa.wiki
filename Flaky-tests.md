@@ -1290,8 +1290,8 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5131
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
-### [Docker] Failed to submit additional expenses form
-Last Seen: August 7, 2023
+### [Docker] Failed to submit additional expenses form x2
+Last Seen: October 23, 2023
 ```
 1) additional_expenses when setting additional expenses verifies that an additional expense without a description will cause an error
      Failure/Error: click_on "Submit"
