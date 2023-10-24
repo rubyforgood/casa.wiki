@@ -35,7 +35,7 @@
 ##### Run [Afterparty](https://github.com/theSteveMitchell/after_party) Tasks
 &ensp;&ensp;`rake after_party:run`
 ##### Reset Your Test Database  
-&ensp;&ensp;`rake db:reset`  
+&ensp;&ensp;`rake db:reset && rake after_party:run`  
 ##### Open the Rails Console in the Production Environment(requires heroku access)  
 &ensp;&ensp;`heroku run rails c --app casa-production`  
 ##### Truncate database and reseed(requires heroku access)
