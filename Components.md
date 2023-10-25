@@ -17,7 +17,7 @@ const notifier = notificationsElement.length ? new Notifier(notificationsElement
 `message` - The message to be displayed to the user  
 `level` - `info` for a green notification, `warn` for an orange notification, `error` for a red notification  
 `isDismissable`(optional) - `true`(default) provides a button for the user to delete the notification. `false` to not provide the button.  
-Returns a [Notification]() object
+Returns a [Notification](https://github.com/rubyforgood/casa/wiki/Components#notification) object
 
 **`totalNotificationCount ()`**  
 Returns the total number of notifications shown. Only notifications created by `notify` are counted.
