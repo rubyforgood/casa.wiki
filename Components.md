@@ -28,7 +28,7 @@ Returns the total number of notifications shown. Only notifications created by `
 Adds one to the notifier's count of async operations waiting to be resolved. While the count is greater than 0, the below saving notification is shown  
 ![Notifier Screenshot Async Waiting](https://github.com/rubyforgood/casa/assets/8918762/255f0471-6b0d-490c-97ea-f5fb44f42c5c)
 
-**`resolveAsyncOperation (errorMsg)`**
+**`resolveAsyncOperation (errorMsg)`**  
 ![Notifier Screenshot Async Complete](https://github.com/rubyforgood/casa/assets/8918762/8ecc6e79-22e1-4f10-91db-6df865011dde)
 
 
