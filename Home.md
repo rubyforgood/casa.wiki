@@ -25,6 +25,7 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
 
 [Afterparty vs Seed Data](after_party-vs-seed-data)  
 [API](https://github.com/rubyforgood/casa/blob/main/doc/API.md)  
+[Components](https://github.com/rubyforgood/casa/wiki/Components)
 [Creating a testing environment for github actions bots](Github-Actions)  
 [Editing .docx templates](How-to-edit-docx-templates---word-document-court-report)  
 [Getting Github Actions CI to Run Your Rspec Tests](Getting-Github-Actions-CI-to-Run-Your-Rspec-Tests)  
