@@ -7,6 +7,10 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+## HOW we send emails
+
+https://app-smtp.brevo.com/log
+
 ## Emails we send: 
 
 https://casa-qa.herokuapp.com/rails/mailers
