@@ -64,7 +64,7 @@ If the user has access to a dismiss button, the dismiss button will be made unav
 Throws `ReferenceError` if the notification has already been removed from the page.
 
 ## Local Time
-A backend only component. Displays a time using the current request's timestamp.  
+A backend only component. Displays a localized time.  
 
 ### Parameters
 `format` - A string to be passed to [`strftime`](https://apidock.com/ruby/Time/strftime)  
