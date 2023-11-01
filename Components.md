@@ -67,7 +67,7 @@ Throws `ReferenceError` if the notification has already been removed from the pa
 A backend only component. Displays a time using the current request's timestamp.  
 
 ### Parameters
-`format` - A string to be passed to [`strftime`](https://apidock.com/ruby/Time/strftime)
+`format` - A string to be passed to [`strftime`](https://apidock.com/ruby/Time/strftime)  
 `unix_timestamp` - an integer representing the unix timestamp to be displayed  
 `time_zone` - The time zone to display the time in.
 
