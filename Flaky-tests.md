@@ -1804,7 +1804,6 @@ Last Seen: September 18, 2023
 
        (compared using ==)
      # ./spec/requests/court_dates_spec.rb:231:in `block (5 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 
 Finished in 6 minutes 33 seconds (files took 8.68 seconds to load)
 2516 examples, 1 failure, 13 pending
@@ -1842,7 +1841,6 @@ Last Seen: September 11, 2023
      # ./app/models/volunteer.rb:62:in `block in send_court_report_reminder'
      # ./app/models/volunteer.rb:61:in `send_court_report_reminder'
      # ./spec/models/volunteer_spec.rb:60:in `block (3 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
 ### [Docker] Volunteer missing new duty link x2
@@ -1927,7 +1925,6 @@ Last Seen: October 2, 2023
        +  deleted_at: nil,
        +  reimbursement_complete: false>]
      # ./spec/models/case_contact_spec.rb:434:in `block (5 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
 ### [Docker] Failed to Find Submit Button when Entering Other Duty x2
@@ -1939,16 +1936,7 @@ Last Seen: October 18, 2023
      Capybara::ElementNotFound:
        Unable to find link or button "Submit"
 
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:312:in `block in synced_resolve'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:84:in `synchronize'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:301:in `synced_resolve'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:60:in `find'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:26:in `click_link_or_button'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:[77](https://github.com/rubyforgood/casa/actions/runs/6384631382/job/17327685197?pr=5257#step:8:78)3:in `click_on'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `click_on'
      # ./spec/system/other_duties/new_spec.rb:43:in `block (3 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
 ### [Docker] Failed to Find Casa Case Button when Deleting a Court Case
@@ -1960,16 +1948,7 @@ Last Seen: October 9, 2023
      Capybara::ElementNotFound:
        Unable to find link or button "CINA-991"
 
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:312:in `block in synced_resolve'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:84:in `synchronize'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:301:in `synced_resolve'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:60:in `find'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:26:in `click_link_or_button'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:[77](https://github.com/rubyforgood/casa/actions/runs/6455795632/job/17523994901?pr=5266#step:8:78)3:in `click_on'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `click_on'
      # ./spec/system/court_dates/edit_spec.rb:[79](https://github.com/rubyforgood/casa/actions/runs/6455795632/job/17523994901?pr=5266#step:8:80):in `block (3 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
 ### [Docker] Could not find other duties title on page
@@ -1980,7 +1959,6 @@ Last Seen: October 10, 2023
        expected to find text "Other Duties" in ""
 
      # ./spec/system/other_duties/new_spec.rb:33:in `block (3 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
 
 ### [Docker] Failed to find case contacts button when viewing case contacts
@@ -1993,15 +1971,16 @@ Last Seen: October 18, 2023
      Capybara::ElementNotFound:
        Unable to find link or button "Case Contacts"
 
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:312:in `block in synced_resolve'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/base.rb:84:in `synchronize'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:301:in `synced_resolve'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/finders.rb:60:in `find'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/node/actions.rb:26:in `click_link_or_button'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/session.rb:773:in `click_on'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `call'
-     # /usr/local/bundle/gems/capybara-3.39.2/lib/capybara/dsl.rb:52:in `click_on'
      # ./spec/system/case_contacts/index_spec.rb:105:in `block (4 levels) in <top (required)>'
      # ./spec/system/case_contacts/index_spec.rb:93:in `block (3 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+```
+
+### [Docker] Failed to find Learning Topic on Empty Page
+Last Seen: October 30, 2023
+```
+  1) volunteers/new displays learning hour topic for volunteers when enabled
+     Failure/Error: expect(page).to have_text("Learning Topic")
+       expected to find text "Learning Topic" in ""
+
+     # ./spec/system/volunteers/new_spec.rb:58:in `block (2 levels) in <top (required)>'
 ```
