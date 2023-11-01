@@ -67,11 +67,12 @@ Throws `ReferenceError` if the notification has already been removed from the pa
 A backend only component. Displays a time using the current request's timestamp.  
 
 ### Parameters
-`format` - Either 12 or 24 hour  
+`format` - A string to be passed to [`strftime`](https://apidock.com/ruby/Time/strftime)
 `unix_timestamp` - an integer representing the unix timestamp to be displayed
+`time_zone` - The time zone to display the time in.
 
 Example usage:
 ```erb
-<%= render (LocalTimeComponent.new(format: 12, unix_timestamp: 1694349775))%>
+  <%= render (LocalTimeComponent.new(format: "A date: %b %d, %Y", unix_timestamp: 1694349775, time_zone: current_user&.decorate&.local_time_zone)) %>
 ```
 ![image](https://github.com/rubyforgood/casa/assets/8918762/6bb086ca-e43f-4b14-8e5d-b7d1b6799a2f)
