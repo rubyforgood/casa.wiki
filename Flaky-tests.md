@@ -1984,3 +1984,14 @@ Last Seen: October 30, 2023
 
      # ./spec/system/volunteers/new_spec.rb:58:in `block (2 levels) in <top (required)>'
 ```
+
+### [Rspec] Failed to preserve hidden column preference
+Last Seen: November 1, 2023
+```
+  1) view all volunteers supervisor user can persist 'show/hide' column preference settings
+     Failure/Error: expect(page).to have_no_text("Last Attempted Contact")
+       expected not to find text "Last Attempted Contact" in "Email Supervisor Assigned To Transition Aged Youth Case Number(s) Last Attempted Contact Hours spent in last 30 days Extra Languages Actions\nNo data available in table"
+
+     # ./spec/system/volunteers/index_spec.rb:299:in `block (4 levels) in <top (required)>'
+     # ./spec/system/volunteers/index_spec.rb:295:in `block (3 levels) in <top (required)>'
+```
