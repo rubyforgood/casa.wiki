@@ -75,4 +75,4 @@ Example usage:
 ```erb
   <%= render (LocalTimeComponent.new(format: "A date: %b %d, %Y", unix_timestamp: 1694349775, time_zone: current_user&.decorate&.local_time_zone)) %>
 ```
-![image](https://github.com/rubyforgood/casa/assets/8918762/6bb086ca-e43f-4b14-8e5d-b7d1b6799a2f)
+![image](https://github.com/rubyforgood/casa/assets/8918762/54aa6aac-5755-4cad-a925-f13b96aafef4)
