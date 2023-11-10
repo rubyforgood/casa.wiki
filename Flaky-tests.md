@@ -1331,7 +1331,8 @@ Last Seen: November 6, 2023
 
 ### [Docker] System Test Configuration? Failure x38
 Last Seen: November 6, 2023  
-Linked Issue: https://github.com/rubyforgood/casa/issues/5124
+Linked Issue: https://github.com/rubyforgood/casa/issues/5124  
+Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5343  
 
 Most system tests fail with a stack trace like
 ```
