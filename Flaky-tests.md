@@ -40,43 +40,6 @@ stub_request(:delete, "http://selenium_chrome:4444/wd/hub/session/d034d4be8297ff
 	from /usr/local/bundle/gems/selenium-webdriver-4.10.0/lib/selenium/webdriver/remote/http/default.rb:119:in `response_for'
 ```
 
-### RSpec Failure x11
-```
-   1) /casa_cases as a volunteer GET /index shows only duties from the user
-     Failure/Error: expect(response.body).not_to include(other.decorate.truncate_notes)
-       expected "<!DOCTYPE html>\n<html>\n<head>\n  <title>CASA Volunteer Tracking</title>\n\n  \n  \n\n  <meta name=...block (4 levels) in <top (required)>'\\n\\n\");\n  }\n}\n\n/*]]>*/</script>\n\n\n</body>\n</html>\n" not to include "<p>Bring in that floating fat man, the Baron!</p>"
-     # ./spec/requests/casa_cases_spec.rb:555:in `block (4 levels) in <top (required)>'
-
-   2) /casa_cases as a volunteer GET /index shows only duties from the user
-     Failure/Error: expect(response.body).not_to include(other.decorate.truncate_notes)
-       expected "<!DOCTYPE html>\n<html>\n<head>\n  <title>CASA Volunteer Tracking</title>\n\n  \n  \n\n  <meta name=...block (4 levels) in <top (required)>'\\n\\n\");\n  }\n}\n\n/*]]>*/</script>\n\n\n</body>\n</html>\n" not to include "<p>The highest function of ecology is understanding consequences.</p>"
-     # ./spec/requests/casa_cases_spec.rb:555:in `block (4 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-```
-
-### Docker Case Contact Report too many records changed
-```
-   1) CaseContactReport filter behavior contact type group filter functionality 3 contacts each with 1 contact type groups: Legal, Placement and 1 random when select 1 contact type group returns 1 case contact whose contact_types belong to that group
-     Failure/Error: expect(report.case_contacts.length).to eq(1)
-
-       expected: 1
-            got: 2
-
-       (compared using ==)
-     # ./spec/models/case_contact_report_spec.rb:271:in `block (6 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-
-  2) CaseContactReport filter behavior contact type group filter functionality 3 contacts each with 1 contact type groups: Legal, Placement and 1 random when select prompt option (value is empty) and 1 contact type group returns 1 case contact whose contact_types belong to that group
-     Failure/Error: expect(report.case_contacts.length).to eq(1)
-
-       expected: 1
-            got: 2
-
-       (compared using ==)
-     # ./spec/models/case_contact_report_spec.rb:281:in `block (6 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-```
-
 ### Rspec user.case_contacts_for does not raise an error x10
 Last Seen: October 10, 2023
 
@@ -107,88 +70,6 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/5125
      # ./spec/system/all_casa_admins/dashboard/show_spec.rb:60:in `block (4 levels) in <top (required)>'
 
 ```
-  
-### [Rspec] New Case Contact changes too many records x2  
-```
-  1) case_contacts/new volunteer user is successful without a. Miles Driven or driving reimbursement
-     Failure/Error:
-       expect {
-         click_on "Continue Submitting"
-       }.to change(CaseContact, :count).by(1).and change(AdditionalExpense, :count).by(1)
-
-          expected `CaseContact.count` to have changed by 1, but was changed by 2
-
-       ...and:
-
-          expected `AdditionalExpense.count` to have changed by 1, but was changed by 2
-```
-
-### [Rspec] Too Many Contact Type Groups x2
-```
-  1) CaseContactsController GET new when the case does not have specific contact types assigned assigns all the organizations contact type groups to @current_organization_groups
-     Failure/Error: expect(assigns(:current_organization_groups)).to eq([contact_type_group_one, contact_type_group_two])
-
-       expected: [#<ContactTypeGroup id: 9, casa_org_id: 2, name: "Group 9", created_at: "2022-10-27 19:55:40.24849200...2-10-27 19:55:40.255440000 +0000", updated_at: "2022-10-27 19:55:40.255440000 +0000", active: true>]
-            got: [#<ContactTypeGroup id: 10, casa_org_id: 2, name: "Group 10", created_at: "2022-10-27 19:55:40.255440...2-10-27 19:55:40.248492000 +0000", updated_at: "2022-10-27 19:55:40.248492000 +0000", active: true>]
-
-       (compared using ==)
-
-       Diff:
-       @@ -1,3 +1,3 @@
-       -[#<ContactTypeGroup id: 9, casa_org_id: 2, name: "Group 9", created_at: "2022-10-27 19:55:40.248492000 +0000", updated_at: "2022-10-27 19:55:40.248492000 +0000", active: true>,
-       - #<ContactTypeGroup id: 10, casa_org_id: 2, name: "Group 10", created_at: "2022-10-27 19:55:40.255440000 +0000", updated_at: "2022-10-27 19:55:40.255440000 +0000", active: true>]
-       +[#<ContactTypeGroup id: 10, casa_org_id: 2, name: "Group 10", created_at: "2022-10-27 19:55:40.255440000 +0000", updated_at: "2022-10-27 19:55:40.255440000 +0000", active: true>,
-       + #<ContactTypeGroup id: 9, casa_org_id: 2, name: "Group 9", created_at: "2022-10-27 19:55:40.248492000 +0000", updated_at: "2022-10-27 19:55:40.248492000 +0000", active: true>]
-     # ./spec/controllers/case_contacts_controller_spec.rb:84:in `block (4 levels) in <top (required)>'
-```
-
-### [RSpec] Case Contact Casa Case Association Mismatch x4  
-```
-  1) CaseContactsController POST #create with valid params assigns @casa_cases
-     Failure/Error: expect(assigns(:casa_cases)).to eq(volunteer.casa_cases)
-
-       expected: #<ActiveRecord::Associations::CollectionProxy [#<CasaCase id: 293, case_number: "CINA-257", created_a...port_submitted_at: nil, court_report_status: "not_submitted", slug: "cina-256", date_in_care: nil>]>
-            got: #<ActiveRecord::AssociationRelation [#<CasaCase id: 292, case_number: "CINA-256", created_at: "2021-0...port_submitted_at: nil, court_report_status: "not_submitted", slug: "cina-257", date_in_care: nil>]>
-
-       (compared using ==)
-
-       Diff:
-       @@ -1,6 +1,6 @@
-       -[#<CasaCase:0x00007fb19aef31b8
-       -  id: 293,
-       -  case_number: "CINA-257",
-       +[#<CasaCase:0x00007fb19af18bc0
-       +  id: 292,
-       +  case_number: "CINA-256",
-          created_at: Fri, 01 Jan 2021 00:00:00.000000000 UTC +00:00,
-          updated_at: Fri, 01 Jan 2021 00:00:00.000000000 UTC +00:00,
-          casa_org_id: 300,
-
-       @@ -8,11 +8,11 @@
-          active: true,
-          court_report_submitted_at: nil,
-          court_report_status: "not_submitted",
-       -  slug: "cina-257",
-       +  slug: "cina-256",
-          date_in_care: nil>,
-       - #<CasaCase:0x00007fb19aef30a0
-       -  id: 292,
-       -  case_number: "CINA-256",
-       + #<CasaCase:0x00007fb19af18a30
-       +  id: 293,
-       +  case_number: "CINA-257",
-          created_at: Fri, 01 Jan 2021 00:00:00.000000000 UTC +00:00,
-          updated_at: Fri, 01 Jan 2021 00:00:00.000000000 UTC +00:00,
-          casa_org_id: 300,
-       @@ -20,6 +20,6 @@
-          active: true,
-          court_report_submitted_at: nil,
-          court_report_status: "not_submitted",
-       -  slug: "cina-256",
-       +  slug: "cina-257",
-          date_in_care: nil>]
-     # ./spec/controllers/case_contacts_controller_spec.rb:139:in `block (4 levels) in <top (required)>'
-```
 
 ### [Rspec] Add Language to User Does Not Respect Organization Boundaries x4
 Last Seen: September 9, 2023  
@@ -199,15 +80,6 @@ Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5238
      Failure/Error: is_expected.not_to permit(casa_admin, volunteer_b)
        Expected UserPolicy not to grant add_language? on #<Volunteer:0x00007fb930f511a8> but add_language? was granted
      # ./spec/policies/user_policy_spec.rb:79:in `block (4 levels) in <top (required)>'
-```
-
-### [Docker] Edit CASA Case logged in as supervisor views deactivated case
-```
-  1) Edit CASA Case logged in as supervisor views deactivated case
-     Failure/Error: expect(page).not_to have_text("Day")
-       expected not to find text "Day" in "Please enable javascript\nThis app requires javascript to work\nMenu\nInbox Supervisors Volunteers Other Duties Cases\nLocation CASA Org 510 Role Supervisor\nEdit Profile Generate Court Reports Export Data Prof. Dayle McCullough email693@example.com Log out\nEditing CINA-395\nCase was deactivated on: 11-01-2022\n© CASA / Volunteer Tracking Built by Ruby For Good Report a site issue SMS Terms & Conditions"
-     # ./spec/system/casa_cases/edit_spec.rb:224:in `block (3 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
 ### [Rspec] Followup Exports Name Order x5
@@ -224,64 +96,6 @@ Last Seen: October 26, 2023
      # ./spec/services/followup_export_csv_service_spec.rb:23:in `block (3 levels) in <top (required)>'
 ```
 
-### [Docker] Judge Scope Order Mismatch x8
-Linked Issue: https://github.com/rubyforgood/casa/issues/5057  
-Possibly Fixed by: https://github.com/rubyforgood/casa/pull/5065  
-```
- 1) Judge default scope orders alphabetically by name
-     Failure/Error: expect(described_class.for_organization(casa_org)).to eq(judges.sort_by(&:name))
-
-       expected: [#<Judge id: 28, casa_org_id: 919, created_at: "2022-12-03 19:44:44.173323000 +0000", updated_at: "20...50000 +0000", updated_at: "2022-12-03 19:44:44.177050000 +0000", active: true, name: "Son Flatley">]
-            got: #<ActiveRecord::Relation [#<Judge id: 28, casa_org_id: 919, created_at: "2022-12-03 19:44:44.17332300...0000 +0000", updated_at: "2022-12-03 19:44:44.177050000 +0000", active: true, name: "Son Flatley">]>
-
-       (compared using ==)
-
-       Diff:
-       @@ -1,6 +1,36 @@
-       -[#<Judge id: 28, casa_org_id: 919, created_at: "2022-12-03 19:44:44.173323000 +0000", updated_at: "2022-12-03 19:44:44.173323000 +0000", active: true, name: "Jay Lockman">,
-       - #<Judge id: 26, casa_org_id: 919, created_at: "2022-12-03 19:44:44.164927000 +0000", updated_at: "2022-12-03 19:44:44.164927000 +0000", active: true, name: "Lyle Pfeffer">,
-       - #<Judge id: 30, casa_org_id: 919, created_at: "2022-12-03 19:44:44.181460000 +0000", updated_at: "2022-12-03 19:44:44.181460000 +0000", active: true, name: "Ms. Winifred Huel">,
-       - #<Judge id: 27, casa_org_id: 919, created_at: "2022-12-03 19:44:44.169224000 +0000", updated_at: "2022-12-03 19:44:44.169224000 +0000", active: true, name: "Msgr. Lashell Dach">,
-       - #<Judge id: 29, casa_org_id: 919, created_at: "2022-12-03 19:44:44.177050000 +0000", updated_at: "2022-12-03 19:44:44.177050000 +0000", active: true, name: "Son Flatley">]
-       +[#<Judge:0x00007f0408859720
-       +  id: 28,
-       +  casa_org_id: 919,
-       +  created_at: Sat, 03 Dec 2022 19:44:44.173323000 UTC +00:00,
-       +  updated_at: Sat, 03 Dec 2022 19:44:44.173323000 UTC +00:00,
-       +  active: true,
-       +  name: "Jay Lockman">,
-       + #<Judge:0x00007f0408859658
-       +  id: 26,
-       +  casa_org_id: 919,
-       +  created_at: Sat, 03 Dec 2022 19:44:44.164927000 UTC +00:00,
-       +  updated_at: Sat, 03 Dec 2022 19:44:44.164927000 UTC +00:00,
-       +  active: true,
-       +  name: "Lyle Pfeffer">,
-       + #<Judge:0x00007f0408859590
-       +  id: 27,
-       +  casa_org_id: 919,
-       +  created_at: Sat, 03 Dec 2022 19:44:44.169224000 UTC +00:00,
-       +  updated_at: Sat, 03 Dec 2022 19:44:44.169224000 UTC +00:00,
-       +  active: true,
-       +  name: "Msgr. Lashell Dach">,
-       + #<Judge:0x00007f04088594c8
-       +  id: 30,
-       +  casa_org_id: 919,
-       +  created_at: Sat, 03 Dec 2022 19:44:44.181460000 UTC +00:00,
-       +  updated_at: Sat, 03 Dec 2022 19:44:44.181460000 UTC +00:00,
-       +  active: true,
-       +  name: "Ms. Winifred Huel">,
-       + #<Judge:0x00007f0408859400
-       +  id: 29,
-       +  casa_org_id: 919,
-       +  created_at: Sat, 03 Dec 2022 19:44:44.177050000 UTC +00:00,
-       +  updated_at: Sat, 03 Dec 2022 19:44:44.177050000 UTC +00:00,
-       +  active: true,
-       +  name: "Son Flatley">]
-     # ./spec/models/judge_spec.rb:30:in `block (3 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-```
-
 ### [Rspec] Casa Cases Controller incorrect error status code x3
 Last Seen: July 30, 2023
 ```
@@ -293,15 +107,6 @@ Last Seen: July 30, 2023
 
        (compared using ==)
      # ./spec/controllers/casa_cases_controller_spec.rb:28:in `block (5 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-```
-
-### [Docker] Casa Admin Page Contains Volunteer Email x2  
-```
-   1) all_casa_admin/dashboard/show when authenticated user lets admin navigate to an organization and see casa_admins
-     Failure/Error: expect(page).to_not have_text vol.email
-       expected not to find text "email3@example.com" in "Please enable javascript\nThis app requires javascript to work\nMenu\nPatch Notes\nLocation CASA / Volunteer Tracking Role All Casa Admin\nemail3@example.com Edit Profile Log out\nCASA Org 3\nAdministrators\nNew CASA Admin Return to Organizations\nName Email Created At Actions User 1 email1@example.com February 15, 2023 Edit User 2 email2@example.com February 15, 2023 Edit\nDetails\nNumber of admins: 2 Number of supervisors: 0 Number of active volunteers: 0 Number of inactive volunteers: 0 Number of active cases: 0 Number of inactive cases: 0 Number of all case contacts including inactives: 0 Number of active supervisor to volunteer assignments: 0 Number of active case assignments: 0\n© CASA / Volunteer Tracking Built by Ruby For Good Report a site issue SMS Terms & Conditions"
-     # ./spec/system/all_casa_admins/dashboard/show_spec.rb:32:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
 
@@ -333,25 +138,6 @@ Last Seen: September 25, 2023
      # ./spec/policies/supervisor_policy_spec.rb:58:in `block (3 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
 ```
-
-
-### [Docker] add_language allowed between organizations 
-```
-     1) UserPolicy add_language? when user is a supervisor does not allow a supervisor to add a language to a volunteer in a different organization
-     Failure/Error: is_expected.not_to permit(supervisor, volunteer_b)
-       Expected UserPolicy not to grant add_language? on #<Volunteer:0x00007f1499f9c630> but add_language? was granted
-     # ./spec/policies/user_policy_spec.rb:71:in `block (4 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-```
-
-### [Docker] volunteer edit? allowed between orgs
-```
-  1) VolunteerPolicy edit? different org when user is a casa admin does not allow for different org
-     Failure/Error: is_expected.not_to permit(admin, record)
-       Expected VolunteerPolicy not to grant edit? on #<Volunteer:0x00007f7914e96dc8> but edit? was granted
-     # ./spec/policies/volunteer_policy_spec.rb:36:in `block (5 levels) in <top (required)>'
-     # /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/rspec.rb:37:in `block (2 levels) in <top (required)>'
-``` 
 
 ### [Rspec] Extra Old Email in Volunteer Email Export x14  
 Linked Issue: https://github.com/rubyforgood/casa/issues/4895  
@@ -430,20 +216,6 @@ Last Seen: August 28, 2023
        +  deleted_at: nil,
        +  reimbursement_complete: false>]
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
-```
-
-### [Rspec] Volunteer Mailer Sent Reminder About an Unassigned Case
-```
-   1) Volunteer.email_court_report_reminder should not send reminders about unassigned cases
-     Failure/Error: VolunteerMailer.court_report_reminder(volunteer, report_due_date)
-
-       (VolunteerMailer (class)).court_report_reminder(#<Volunteer id: 1224, email: "email1473@example.com", created_at: "2023-06-26 19:51:00.342945000 +000...tions: false, receive_email_notifications: true, old_emails: [], receive_reimbursement_email: false>, 2023-07-03 00:00:00.000000000 +0000)
-           expected: 0 times with arguments: (#<Volunteer id: 1224, email: "email1471@example.com", created_at: "2023-06-26 19:51:00.324979000 +000...tions: false, receive_email_notifications: true, old_emails: [], receive_reimbursement_email: false>, anything)
-           received: 1 time with arguments: (#<Volunteer id: 1224, email: "email1473@example.com", created_at: "2023-06-26 19:51:00.342945000 +000...tions: false, receive_email_notifications: true, old_emails: [], receive_reimbursement_email: false>, 2023-07-03 00:00:00.000000000 +0000)
-     # ./app/models/volunteer.rb:66:in `block (2 levels) in send_court_report_reminder'
-     # ./app/models/volunteer.rb:62:in `block in send_court_report_reminder'
-     # ./app/models/volunteer.rb:61:in `send_court_report_reminder'
-     # ./spec/models/volunteer_spec.rb:48:in `block (3 levels) in <top (required)>'
 ```
 
 ### [Rspec] Volunteer Mailer Sends Extra Email
