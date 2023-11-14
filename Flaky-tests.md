@@ -19,8 +19,8 @@ We've only started timestamping them after June 27 2023.
 [Docker] means it has only been obeserved to fail in a docker environment. [Rspec] means it fails in and outside of docker.  
 x# at the end of a test title is the number of times it has been seen in github actions. If there is not a number it has only been seen to fail once and may not actually be a flaky test.
 
-### [Rspec] Failure Outside of Tests x28
-Last Seen: November 13, 2023
+### [Rspec] Failure Outside of Tests x29
+Last Seen: November 14, 2023
 ```
 /usr/local/bundle/gems/webmock-3.18.1/lib/webmock/http_lib_adapters/net_http.rb:104:in `request': Real HTTP connections are disabled. Unregistered request: DELETE http://selenium_chrome:4444/wd/hub/session/d034d4be8297ff065c9d5d97e786247e with headers {'Accept'=>'application/json', 'Accept-Encoding'=>'gzip;q=1.0,deflate;q=0.6,identity;q=0.3', 'Content-Type'=>'application/json; charset=UTF-8', 'User-Agent'=>'selenium/4.10.0 (ruby linux)'} (WebMock::NetConnectNotAllowedError)
 
