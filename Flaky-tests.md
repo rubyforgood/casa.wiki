@@ -1768,3 +1768,14 @@ Last Seen: November 6, 2023
      # ./spec/system/volunteers/index_spec.rb:299:in `block (4 levels) in <top (required)>'
      # ./spec/system/volunteers/index_spec.rb:295:in `block (3 levels) in <top (required)>'
 ```
+
+### [Docker] Failure to remove a case from a case group
+Last Seen: November 13, 2023  
+```
+1) Case Groups remove from a case group
+     Failure/Error: expect(page).to_not have_text(casa_case2.case_number)
+       expected not to find text "CINA-247" in "Supervisors\nVolunteers\nOther Duties\nCases\nAdmins\nBanners\nGroup Actions\nUser 362\nCase Groups\nCase Groups\nCase groups are used to bulk create court dates for all cases in a group. For example, if siblings attend the same court data you can create a case group for them and then use the Bulk Court Date form to create a court date for all of them.\nNew Case Group\nName Case Numbers Updated At Actions\nA family\nCINA-246\nCINA-247\nless than a minute ago\nEdit\nDelete\n© CASA / Volunteer Tracking\nBuilt with by Ruby For Good\nReport a site issue\nSMS Terms & Conditions"
+
+     # ./spec/system/case_groups/case_groups_spec.rb:[67](https://github.com/rubyforgood/casa/actions/runs/6859128679/job/18650965491?pr=5357#step:8:68):in `block (2 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+```
