@@ -65,7 +65,7 @@ Throws `ReferenceError` if the notification has already been removed from the pa
 
 ## Ranged Date Picker
 ![image](https://github.com/rubyforgood/casa/assets/8918762/a5f15415-ee02-495d-8e27-f9f861a3ea0a)
-A minimum and maximum date can be set for this date picker. If the date is found to be out of range, the form the picker is part of will not submit and an error will be shown to the user.
+A minimum and maximum date can be set for this date picker. If the date is found to be out of range, the form the date picker is a part of will not allow submitting and an error will be shown to the user.
 
 ### HTML parameters
 
