@@ -1779,3 +1779,31 @@ Last Seen: November 13, 2023
      # ./spec/system/case_groups/case_groups_spec.rb:[67](https://github.com/rubyforgood/casa/actions/runs/6859128679/job/18650965491?pr=5357#step:8:68):in `block (2 levels) in <top (required)>'
      # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
 ```
+
+### [Rspec] Volunteer Table Name Sorted Order
+Last Seen: November 16, 2023
+```
+  1) VolunteerDatatable with supervisors who have volunteers who have cases order by supervisor_name when ascending is successful
+     Failure/Error: expect(CGI.unescapeHTML(values[idx][:supervisor][:name])).to eq model.supervisor.display_name
+
+       expected: "Fr. Rossie Schmitt"
+            got: "Frederic Robel"
+
+       (compared using ==)
+     # ./spec/datatables/volunteer_datatable_spec.rb:162:in `block (7 levels) in <top (required)>'
+     # ./spec/datatables/volunteer_datatable_spec.rb:161:in `each'
+     # ./spec/datatables/volunteer_datatable_spec.rb:161:in `each_with_index'
+     # ./spec/datatables/volunteer_datatable_spec.rb:161:in `block (6 levels) in <top (required)>'
+
+  2) VolunteerDatatable with supervisors who have volunteers who have cases order by supervisor_name when descending is successful
+     Failure/Error: expect(CGI.unescapeHTML(values[idx][:supervisor][:name])).to eq model.supervisor.display_name
+
+       expected: "Frederic Robel"
+            got: "Fr. Rossie Schmitt"
+
+       (compared using ==)
+     # ./spec/datatables/volunteer_datatable_spec.rb:173:in `block (7 levels) in <top (required)>'
+     # ./spec/datatables/volunteer_datatable_spec.rb:172:in `each'
+     # ./spec/datatables/volunteer_datatable_spec.rb:172:in `each_with_index'
+     # ./spec/datatables/volunteer_datatable_spec.rb:172:in `block (6 levels) in <top (required)>'
+```
