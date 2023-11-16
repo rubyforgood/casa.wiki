@@ -63,26 +63,6 @@ Throws `ReferenceError` if the notification has already been removed from the pa
 If the user has access to a dismiss button, the dismiss button will be made unavailable. If the dismiss button is not accessible from the user, it will be made accessible to the user.
 Throws `ReferenceError` if the notification has already been removed from the page.
 
-## Ranged Date Picker
-![image](https://github.com/rubyforgood/casa/assets/8918762/a5f15415-ee02-495d-8e27-f9f861a3ea0a)
-A minimum and maximum date can be set for this date picker. If the date is found to be out of range, the form the date picker is a part of will not allow submitting and an error will be shown to the user.
-
-### HTML parameters
-
-`component_name` - A word or phrase to complete this sentence: "Date for `component_name` is before minimum allowed date of 1/1/1111"  
-`form` - The form the datepicker is part of. Usually from a line that looks like `form_with(...) do |form|`  
-`initial_value` - The default value of the datepicker. Can be any string.  
-`max_date` - The latest valid date. Either `today` or [a date format the javascript Date object can parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date#date_time_string_format)  
-`min_date` - The earliest valid date. Either `today` or [a date format the javascript Date object can parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date#date_time_string_format)  
-
-
-### Example Usage
-```erb
-<%= render "layouts/components/ranged_date_picker",
-    form: form, model_field: :occurred_at, initial_value: occurred_at.to_date,
-    max_date: "today", component_name: "occurred on" %>
-```
-
 ## Local Time
 A backend only component. Displays a localized time.  
 
@@ -96,3 +76,26 @@ Example usage:
   <%= render (LocalTimeComponent.new(format: "A date: %b %d, %Y", unix_timestamp: 1694349775, time_zone: current_user&.decorate&.local_time_zone)) %>
 ```
 ![image](https://github.com/rubyforgood/casa/assets/8918762/54aa6aac-5755-4cad-a925-f13b96aafef4)
+
+## Form Validation Components
+These are components that initialize when their parent form is given a class of `component-validated-form`
+
+### Ranged Date Picker
+![image](https://github.com/rubyforgood/casa/assets/8918762/a5f15415-ee02-495d-8e27-f9f861a3ea0a)
+A minimum and maximum date can be set for this date picker. If the date is found to be out of range, the form the date picker is a part of will not allow submitting and an error will be shown to the user.
+
+#### HTML parameters
+
+`component_name` - A word or phrase to complete this sentence: "Date for `component_name` is before minimum allowed date of 1/1/1111"  
+`form` - The form the datepicker is part of. Usually from a line that looks like `form_with(...) do |form|`  
+`initial_value` - The default value of the datepicker. Can be any string.  
+`max_date` - The latest valid date. Either `today` or [a date format the javascript Date object can parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date#date_time_string_format)  
+`min_date` - The earliest valid date. Either `today` or [a date format the javascript Date object can parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date#date_time_string_format)  
+
+
+#### Example Usage
+```erb
+<%= render "layouts/components/ranged_date_picker",
+    form: form, model_field: :occurred_at, initial_value: occurred_at.to_date,
+    max_date: "today", component_name: "occurred on" %>
+```
