@@ -1601,7 +1601,7 @@ Last Seen: October 18, 2023
      # ./spec/system/notifications/index_spec.rb:[95](https://github.com/rubyforgood/casa/actions/runs/6222055444/job/16885218564?pr=5214#step:7:96):in `block (4 levels) in <top (required)>'
 ```
 
-### [Docker] SMS Sent about an Unassigned Case x2
+### [RSpec] SMS Sent about an Unassigned Case x2
 Last Seen: November 28, 2023
 ```
 1) Volunteer.email_court_report_reminder should not send sms about unassigned cases
