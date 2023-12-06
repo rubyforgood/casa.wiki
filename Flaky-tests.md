@@ -154,6 +154,7 @@ Linked Issue: https://github.com/rubyforgood/casa/issues/4895
 ```
 
 ### [RSpec] Case Contact Filter Mismatch x5
+Linked Issue: https://github.com/rubyforgood/casa/issues/5424  
 Last Seen: December 5, 2023
 ```
 
