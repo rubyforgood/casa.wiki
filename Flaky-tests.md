@@ -54,8 +54,8 @@ Last Seen: November 28, 2023
      # ./spec/models/user_spec.rb:85:in `block (3 levels) in <top (required)>'
 ```
 
-### [Rspec] Expected to find text "X" in "Y" x9
-Last Seen: September 18, 2023  
+### [Rspec] Expected to find text "X" in "Y" x10
+Last Seen: December 10, 2023  
 Linked Issue: https://github.com/rubyforgood/casa/issues/5125
 ```
    1) all_casa_admin/dashboard/show when authenticated user organization table displays the correct number of case contacts
