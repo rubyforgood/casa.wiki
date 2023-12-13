@@ -1808,3 +1808,12 @@ Last Seen: November 16, 2023
      # ./spec/datatables/volunteer_datatable_spec.rb:172:in `each_with_index'
      # ./spec/datatables/volunteer_datatable_spec.rb:172:in `block (6 levels) in <top (required)>'
 ```
+
+### [RSpec] Admin can Edit Volunteers Across Org?
+Last Seen: December 11, 2023  
+```
+  1) VolunteerPolicy edit? different org when user is a casa admin does not allow for different org
+     Failure/Error: is_expected.not_to permit(admin, record)
+       Expected VolunteerPolicy not to grant edit? on #<Volunteer:0x00007f2ca4f18c18> but edit? was granted
+     # ./spec/policies/volunteer_policy_spec.rb:36:in `block (5 levels) in <top (required)>'
+```
