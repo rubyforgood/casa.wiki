@@ -219,8 +219,8 @@ Last Seen: December 5, 2023
      # ./spec/models/case_contact_report_spec.rb:318:in `block (5 levels) in <top (required)>'
 ```
 
-### [Rspec] Volunteer Mailer Sends Extra Email
-Last Seen: October 7, 2023
+### [Rspec] Volunteer Mailer Sends Extra Email x2
+Last Seen: December 19, 2023
 ```
 1) Volunteer.email_court_report_reminder sends one mailer
      Failure/Error: VolunteerMailer.court_report_reminder(volunteer, report_due_date)
