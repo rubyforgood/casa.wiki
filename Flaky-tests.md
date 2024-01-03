@@ -1817,3 +1817,13 @@ Last Seen: December 11, 2023
        Expected VolunteerPolicy not to grant edit? on #<Volunteer:0x00007f2ca4f18c18> but edit? was granted
      # ./spec/policies/volunteer_policy_spec.rb:36:in `block (5 levels) in <top (required)>'
 ```
+
+### [Docker] Supervisor can Edit Volunteers Across Orgs?
+Last Seen: January 2, 2024
+```
+  1) VolunteerPolicy edit? different org when user is a supervisor does not allow
+     Failure/Error: is_expected.not_to permit(supervisor, record)
+       Expected VolunteerPolicy not to grant edit? on #<Volunteer:0x00007f34cec88200> but edit? was granted
+     # ./spec/policies/volunteer_policy_spec.rb:42:in `block (5 levels) in <top (required)>'
+     # /usr/local/bundle/gems/webmock-3.19.1/lib/webmock/rspec.rb:39:in `block (2 levels) in <top (required)>'
+```
