@@ -1770,8 +1770,8 @@ Last Seen: December 5, 2023
      # ./spec/system/volunteers/index_spec.rb:295:in `block (3 levels) in <top (required)>'
 ```
 
-### [Docker] Failure to remove a case from a case group x2
-Last Seen: December 19, 2023  
+### [Docker] Failure to remove a case from a case group x3
+Last Seen: January 9, 2024  
 ```
 1) Case Groups remove from a case group
      Failure/Error: expect(page).to_not have_text(casa_case2.case_number)
