@@ -9,6 +9,9 @@ Here are the possible outcomes of tests:
 |fails the first time but passes in one of the retries|quarantined as a flaky test|NO|
 |fails the first time and all retries|considered a failing test and not quarantined|**YES**|
 
+An example:
+![Screenshot 2024-04-20 at 9 55 41 AM](https://github.com/rubyforgood/casa/assets/50247514/56088691-f731-46a8-b6ae-9021da482e23)
+
 # Settings
 _All settings are changed in `rails_helper.rb`._
 
