@@ -77,7 +77,7 @@ Copy the id of the Google sheet (the id of a Google sheet is the alpha-numeric h
 
 ### Create Sheet ID Variable
 
-Click the **Settings** tab for the project. In the sidebar, click **Security --> Secrets and variables --> Actions**. Click the **Variables** tab. Click **New repository variable**. Set the **Name** as _QuarantineSheetId_ and paste the sheet's ID into the value. Click **Add variable**.
+Click the **Settings** tab for the project. In the sidebar, click **Security --> Secrets and variables --> Actions**. Click the **Variables** tab. Click **New repository variable**. Set the **Name** as _QUARANTINE_SHEET_ID_ and paste the sheet's ID into the value. Click **Add variable**.
 
 ![Screenshot 2024-04-21 at 8 53 42 AM](https://github.com/rubyforgood/casa/assets/50247514/9414d7e1-6c61-4924-9ff2-ba7f3f1784a8)
 
@@ -95,4 +95,4 @@ Once installed, navigate to the directory where the service-account.json file wa
 jq -c . < service-account.json
 ```
 
-In the same section (**Security --> Secrets and variables --> Actions**), click the **Secrets** tab. Click the **New repository secret** button. Set the **Name** as _ServiceAccountJson_ and paste the one-line JSON you just created above. Click **Add secret**.
+In the same section (**Security --> Secrets and variables --> Actions**), click the **Secrets** tab. Click the **New repository secret** button. Set the **Name** as _SERVICE_ACCOUNT_JSON_ and paste the one-line JSON you just created above. Click **Add secret**.
