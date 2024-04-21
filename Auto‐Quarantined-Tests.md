@@ -95,4 +95,4 @@ Once installed, navigate to the directory where the service-account.json file wa
 jq -c . < service-account.json
 ```
 
-In the same section (**Security --> Secrets and variables --> Actions**), click the **Secrets** tab. Click the **New repository secret** button. Set the **Name** as _SERVICE_ACCOUNT_JSON_ and paste the one-line JSON you just created above. Click **Add secret**.
+In the same section (**Security --> Secrets and variables --> Actions**), click the **Secrets** tab. Click the **New repository secret** button. Set the **Name** as _QUARANTINE_SERVICE_ACCOUNT_JSON_ and paste the one-line JSON you just created above. Click **Add secret**.
