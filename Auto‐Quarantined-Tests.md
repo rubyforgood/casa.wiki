@@ -36,6 +36,8 @@ config.quarantine_record_tests = ENV["CI"]
 
 ## Google Cloud
 
+In the Google Cloud Project console, do the following.
+
 ### Enable APIs for a New Project
 Create a new project. For that project, enable the following APIs:
 1. Google Drive API
@@ -69,13 +71,28 @@ Copy the following titles into the first row of the worksheet (see above).
 |---|---|---|---|---|---|---|
 |id|full_description|updated_at|last_status|location|extra_attributes|consecutive_passes|
 
-Copy the id of the Google sheet (the id of a Google sheet is the alpha-numeric hash between `spreadsheets/d/` and `/edit` in the url). This goes in `rails_helper.rb` in the project:
+Copy the id of the Google sheet (the id of a Google sheet is the alpha-numeric hash between `spreadsheets/d/` and `/edit` in the url). 
+
+## Github
+
+### Create Sheet ID Variable
+
+Click the **Settings** tab for the project. In the sidebar, click **Security --> Secrets and variables --> Actions**. Click the **Variables** tab. Click **New repository variable**. Set the **Name** as _QuarantineSheetId_ and paste the sheet's ID into the value. Click **Add variable**.
+
+![Screenshot 2024-04-21 at 8 53 42 AM](https://github.com/rubyforgood/casa/assets/50247514/9414d7e1-6c61-4924-9ff2-ba7f3f1784a8)
+
+### Create Service Account Secret
+
+Github recommends that secrets be single line, so we're going to minify the service-account.json file into a single line. You can use [jq](https://jqlang.github.io/jq/) for this. 
+
+To install jq on a Mac, use Homebrew:
 ```
-config.quarantine_database = {
-  type: :google_sheets,
-  authorization: {type: :service_account_key, file: Rails.root.join("config", "service-account.json")},
-  spreadsheet: {
-    type: :by_key,
-    key: "KEY_GOES_HERE"},
-}
+brew install jq
 ```
+
+Once installed, navigate to the directory where the service-account.json file was downloaded, and run the following. Copy the output.
+```
+jq -c . < service-account.json
+```
+
+In the same section (**Security --> Secrets and variables --> Actions**), click the **Secrets** tab. Click the **New repository secret** button. Set the **Name** as _ServiceAccountJson_ and paste the one-line JSON you just created above. Click **Add secret**.
