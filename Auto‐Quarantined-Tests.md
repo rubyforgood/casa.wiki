@@ -95,15 +95,9 @@ Move the encrypted file into the `spec/quarantine/` directory.
 
 ## Github
 
-### Create Sheet ID Variable
+### Store the passphrase
 
-Click the **Settings** tab for the project. In the sidebar, click **Security --> Secrets and variables --> Actions**. Click the **Variables** tab. Click **New repository variable**. Set the **Name** as _QUARANTINE_RSPEC_SHEET_ID_ and paste the sheet's ID into the value. Click **Add variable**.
-
-![Screenshot 2024-04-21 at 8 53 42 AM](https://github.com/rubyforgood/casa/assets/50247514/9414d7e1-6c61-4924-9ff2-ba7f3f1784a8)
-
-Do the same for the Docker workflow, setting the the **Name** as _QUARANTINE_DOCKER_SHEET_ID_.
-
-In the same section (**Security --> Secrets and variables --> Actions**), click the **Secrets** tab. Click the **New repository secret** button. Set the **Name** as _QUARANTINE_SERVICE_ACCOUNT_PASSPHRASE_ and paste the passphrase you used to encrypt the `service-account.json` file. Click **Add secret**.
+Click the **Settings** tab for the project. In the sidebar, click **Security --> Secrets and variables --> Actions**. Click the **Secrets** tab. Click the **New repository secret** button. Set the **Name** as _QUARANTINE_SERVICE_ACCOUNT_PASSPHRASE_ and paste the passphrase you used to encrypt the `service-account.json` file. Click **Add secret**.
 
 # Test
 
