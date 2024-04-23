@@ -1,6 +1,6 @@
 # How it works
 
-We're making use of the [Quarantine](https://github.com/flexport/quarantine) gem. When a test fails, Quarantine will initiate [Rspec::Retry](https://github.com/NoRedInk/rspec-retry) to give it another X chances to pass. 
+We're making use of the [Quarantine](https://github.com/flexport/quarantine) gem. When a test fails, Quarantine will initiate [Rspec::Retry](https://github.com/NoRedInk/rspec-retry) to give it another 3 chances to pass. 
 
 Here are the possible outcomes of tests:
 |Test Result|Outcome|Fails Suite?|
@@ -52,11 +52,11 @@ Go to **APIs & Services --> Credentials**, and click **+Create Credentials**. Ch
 
 Once created, click the new account's **Keys** tab. Click **Add Key --> Create new key** and choose the **JSON** key type. The key will automatically be downloaded to your computer with the name **service-account.json**. 
 
-Copy the service account's email address.
-
 ## Google Drive
 
-Create a new Google sheet that will serve as the "database" for quarantined tests. Give the sheet an appropriate name. 
+### Docker Workflow
+
+Create a new Google sheet that will serve as the "database" for quarantined tests. Give the sheet an appropriate name (ie. **CASA Docker Quarantine**). 
 
 Share edit permissions on the spreadsheet with the service account by pasting the email address into the share modal.
 ![Screenshot 2024-04-20 at 8 08 20 AM](https://github.com/rubyforgood/casa/assets/50247514/f4c89ec0-a709-4f8d-a741-7e265d968325)
@@ -73,26 +73,43 @@ Copy the following titles into the first row of the worksheet (see above).
 
 Copy the id of the Google sheet (the id of a Google sheet is the alpha-numeric hash between `spreadsheets/d/` and `/edit` in the url). 
 
+Paste this in the repo's file `.github/workflows/docker.yml` as the id on the line containing: `QUARANTINE_SHEET_ID`. Set the `CI` line to true.
+
+### RSpec Workflow
+
+Do the steps above.
+* Set the name of the spreadsheet to something like **CASA RSpec Quarantine**. 
+* Paste the sheet ID in the file `.github/workflows/rspec.yml` as the id on the line containing: `QUARANTINE_SHEET_ID`.
+* Set the `CI` line to true.
+
+## Repository
+
+### Encrypt the Service Account File
+
+Encrypt the service-account.json file with a passphrase. Save the passphrase. You'll need to input it in Github later.
+```
+gpg --symmetric --cipher-algo AES256 service-account.json
+```
+
+Move the encrypted file into the `spec/quarantine/` directory.
+
 ## Github
 
 ### Create Sheet ID Variable
 
-Click the **Settings** tab for the project. In the sidebar, click **Security --> Secrets and variables --> Actions**. Click the **Variables** tab. Click **New repository variable**. Set the **Name** as _QUARANTINE_SHEET_ID_ and paste the sheet's ID into the value. Click **Add variable**.
+Click the **Settings** tab for the project. In the sidebar, click **Security --> Secrets and variables --> Actions**. Click the **Variables** tab. Click **New repository variable**. Set the **Name** as _QUARANTINE_RSPEC_SHEET_ID_ and paste the sheet's ID into the value. Click **Add variable**.
 
 ![Screenshot 2024-04-21 at 8 53 42 AM](https://github.com/rubyforgood/casa/assets/50247514/9414d7e1-6c61-4924-9ff2-ba7f3f1784a8)
 
-### Create Service Account Secret
+Do the same for the Docker workflow, setting the the **Name** as _QUARANTINE_DOCKER_SHEET_ID_.
 
-Github recommends that secrets be single line, so we're going to minify the service-account.json file into a single line. You can use [jq](https://jqlang.github.io/jq/) for this. 
+In the same section (**Security --> Secrets and variables --> Actions**), click the **Secrets** tab. Click the **New repository secret** button. Set the **Name** as _QUARANTINE_SERVICE_ACCOUNT_PASSPHRASE_ and paste the passphrase you used to encrypt the `service-account.json` file. Click **Add secret**.
 
-To install jq on a Mac, use Homebrew:
-```
-brew install jq
-```
+# Test
 
-Once installed, navigate to the directory where the service-account.json file was downloaded, and run the following. Copy the output.
+You can test this locally. First put the unencrypted `service-account.json` into the `spec/quarantine` directory (it's ignored by git). Then run the following from the root of the repository.
 ```
-jq -c . < service-account.json
+CI=true bundle exec rspec spec/quarantine/quarantine_spec.rb
 ```
 
-In the same section (**Security --> Secrets and variables --> Actions**), click the **Secrets** tab. Click the **New repository secret** button. Set the **Name** as _SERVICE_ACCOUNT_JSON_ and paste the one-line JSON you just created above. Click **Add secret**.
+After the test is done, you should see a record for the quarantined spec in the spreadsheet.
