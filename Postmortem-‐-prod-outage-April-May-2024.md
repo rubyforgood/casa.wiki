@@ -6,3 +6,4 @@
 1. https://github.com/rubyforgood/casa/pull/5643
 1. https://github.com/rubyforgood/casa/pull/5642
 1. https://github.com/rubyforgood/casa/pull/5641
+1. https://github.com/rubyforgood/casa/pull/5659
