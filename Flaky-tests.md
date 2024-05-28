@@ -1831,3 +1831,12 @@ Last Seen: January 2, 2024
 ### [Docker] Long Hang x2
 Last Seen: May 18, 2024  
 No output. Only a very long runtime that gets cancelled.
+
+### [RSpec] Long Hang
+Last Seen: May 28, 2024
+https://github.com/rubyforgood/casa/actions/runs/9276837646/attempts/1
+```
+Tue, 28 May 2024 21:55:33 GMT Randomized with seed 42196
+Tue, 28 May 2024 21:57:53 GMT /home/runner/work/casa/casa/vendor/bundle/ruby/3.2.0/gems/blueprinter-0.30.0/lib/blueprinter/configuration.rb:34: warning: Oj::Rails.mimic_JSON was called implicitly. Call it explicitly beforehand if you want to remove this warning.
+Tue, 28 May 2024 22:58:40 GMT Error: The operation was canceled.
+```
