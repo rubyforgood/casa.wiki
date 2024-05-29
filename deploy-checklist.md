@@ -5,6 +5,12 @@ Note: if you click the deploy button, you have responsibility for making sure th
 1. **DATABASE BACKUP:** Take a [prod](https://data.heroku.com/datastores/ac706322-f54a-49f4-a077-ac528cd504b0#durability) heroku database backup  (Durability Tab)
     - [If you ever need to restore from backup, click here](https://devcenter.heroku.com/articles/heroku-postgres-backups#restoring-backups)
 1. ~~Look at heroku and make sure the latest qa is in staging https://dashboard.heroku.com/pipelines/ba68b367-e58a-400a-af77-5d993367c2b9~~
+1. Create a new release [here](https://github.com/rubyforgood/casa/releases)
+    - click choose a tag, create a new tag by entering the current date as the tag name
+    - set the target as main and the most recent tag as the previous tag 
+    - Generate release notes
+    - Sort the release notes into logical categories similar to previous releases
+    - Publish the release
 1. Check [qa](https://casa-qa.herokuapp.com/) 
     - check each new feature and make sure they work and don't cause errors
     - find possible new features [here](https://github.com/rubyforgood/casa/pulse)
