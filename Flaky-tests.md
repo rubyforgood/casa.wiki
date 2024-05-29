@@ -1832,7 +1832,7 @@ Last Seen: January 2, 2024
 Last Seen: May 18, 2024  
 No output. Only a very long runtime that gets cancelled.
 
-### [RSpec] Long Hang
+### [RSpec] Long Hang x2
 Last Seen: May 28, 2024
 https://github.com/rubyforgood/casa/actions/runs/9276837646/attempts/1
 ```
