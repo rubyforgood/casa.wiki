@@ -15,7 +15,6 @@ Note: if you click the deploy button, you have responsibility for making sure th
     - check each new feature and make sure they work and don't cause errors
     - find possible new features [here](https://github.com/rubyforgood/casa/pulse)
 1. Check [#bot-bugsnag](https://discord.com/channels/1145803216638984284/1145803694835773501) in the discord for uncaught errors! Even if there is no error on the UI.n
-1. Check [for "report an issue" responses here](https://docs.google.com/spreadsheets/d/1pYa8pX2AxjQ_9eagCYRhxNGzHIiFllsgWpJX6cW9zj4/edit#gid=1619879826)
 1. Check in on [metrics](https://github.com/rubyforgood/casa/wiki/Metrics-%5Bprod%5D), [email metrics](https://app-smtp.sendinblue.com/statistics) and [bugsnag](https://app.bugsnag.com/ruby-for-good/casa/errors), [scout metrics](https://scoutapm.com/apps/347782?time=d:7-day)
 1. Log into [prod](https://casavolunteertracking.org/all_casa_admins/sign_in) as an all casa admin and update the patch notes  
 1. Log out  
