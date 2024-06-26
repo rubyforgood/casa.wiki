@@ -1,12 +1,12 @@
-Heroku gets mad if we have too much in our database. You will get an email (if you have heroku access)
+❗❗❗NEVER DO THIS IN PROD ❗❗❗ 
 
-The most likely culprit is the `versions` table, which isn't (yet) wiped when we re-seed (but it should be, whups)
+This happens if we have too many rows in our test database. You would have gotten an email (if you have heroku access)
 
-`heroku run rails c --app casa-qa`
+These are the steps to reseed QA:  
 
-`PaperTrail::Version.delete_all`
-
-Do NOT do this in prod. 
+1. `heroku pg:reset --confirm casa-qa --app casa-qa`  
+1. `heroku run rails db:migrate --app casa-qa`  
+1. `heroku run rails db:seed --app casa-qa`  
 
 If we need to upgrade the database to allow more rows, do something like this: 
 
