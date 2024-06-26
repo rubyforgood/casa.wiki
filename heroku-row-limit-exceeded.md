@@ -6,8 +6,6 @@ The most likely culprit is the `versions` table, which isn't (yet) wiped when we
 
 `PaperTrail::Version.delete_all`
 
-`heroku run rails c --app casa-r4g-staging`
-
 Do NOT do this in prod. 
 
 If we need to upgrade the database to allow more rows, do something like this: 
