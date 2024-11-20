@@ -52,7 +52,7 @@ rspec ./spec/system/casa_cases/index_spec.rb:8 # casa_cases/index is filterable 
 ```
   
 ### Failed to hide banner after dismissing it  
-First Seen: Nov 20, 2024
+First Seen: Nov 20, 2024  
 Last Seen: Nov 20, 2024
 ```
   1) banners/dismiss when user dismisses a banner hides banner
