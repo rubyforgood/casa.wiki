@@ -66,3 +66,90 @@ Last Seen: Nov 20, 2024
 
 rspec ./spec/system/banners/dismiss_spec.rb:9 # banners/dismiss when user dismisses a banner hides banner
 ```
+
+### Failed to find notifications above the patch notes  
+First Seen: Nov 20, 2024  
+Last Seen: Nov 20, 2024
+
+```
+1) notifications/index when there is a deploy date when there are notifications has all notifications created after and including the deploy date above the patch note
+     Got 3 failures from failure aggregation block.
+     # ./spec/views/notifications/index.html.erb_spec.rb:46:in `block (4 levels) in <top (required)>'
+     # ./spec/rails_helper.rb:100:in `block (2 levels) in <top (required)>'
+     # ./spec/rails_helper.rb:82:in `block (3 levels) in <top (required)>'
+     # ./spec/rails_helper.rb:81:in `block (2 levels) in <top (required)>'
+
+     1.1) Failure/Error: expect(notifications_html[0].text).to match(/User \d+ has flagged a Case Contact that needs follow up/)
+
+            expected "\n  \n    \n        \n    \n    \n      \n        Emancipation Checklist Reminder\n        about 1 m...ring our youth for emancipation. Make sure to check the emancipation checklist.\n      \n    \n  \n" to match /User \d+ has flagged a Case Contact that needs follow up/
+            Diff:
+            @@ -1,15 +1,29 @@
+            -/User \d+ has flagged a Case Contact that needs follow up/
+            +
+            +  
+            +    
+            +        
+            +    
+            +    
+            +      
+            +        Emancipation Checklist Reminder
+            +        about 1 month ago
+            +      
+            +      
+            +        Your case CINA-1[62](https://github.com/rubyforgood/casa/actions/runs/11963632007/job/33354425560#step:9:63)9 is a transition aged youth. We want to make sure that along the way, we’re preparing our youth for emancipation. Make sure to check the emancipation checklist.
+            +      
+            +    
+            +  
+          # ./spec/views/notifications/index.html.erb_spec.rb:47:in `block (5 levels) in <top (required)>'
+
+     1.2) Failure/Error: expect(notifications_html[1].text).to match(/Your case CINA-\d+ is a transition aged youth/)
+
+            expected "\n  \n    \n        \n    \n    \n      \n        Youth Birthday Notification\n        about 1 month...\n      \n        Your youth, case number: CINA-1[63](https://github.com/rubyforgood/casa/actions/runs/11963632007/job/33354425560#step:9:64)0 has a birthday next month.\n      \n    \n  \n" to match /Your case CINA-\d+ is a transition aged youth/
+            Diff:
+            @@ -1,15 +1,29 @@
+            -/Your case CINA-\d+ is a transition aged youth/
+            +
+            +  
+            +    
+            +        
+            +    
+            +    
+            +      
+            +        Youth Birthday Notification
+            +        about 1 month ago
+            +      
+            +      
+            +        Your youth, case number: CINA-1630 has a birthday next month.
+            +      
+            +    
+            +  
+          # ./spec/views/notifications/index.html.erb_spec.rb:48:in `block (5 levels) in <top (required)>'
+
+     1.3) Failure/Error: expect(notifications_html[2].text).to match(/Your youth, case number: CINA-\d+ has a birthday next month/)
+
+            expected "\n  \n    \n        \n    \n    \n      \n        New followup\n        about 1 month ago\n      \n ...up.\nNote: Amet sit quis. Nam est nostrum. Et quod dolorum.\nClick to see more.\n      \n    \n  \n" to match /Your youth, case number: CINA-\d+ has a birthday next month/
+            Diff:
+            @@ -1,17 +1,33 @@
+            -/Your youth, case number: CINA-\d+ has a birthday next month/
+            +
+            +  
+            +    
+            +        
+            +    
+            +    
+            +      
+            +        New followup
+            +        about 1 month ago
+            +      
+            +      
+            +        User 2260 has flagged a Case Contact that needs follow up.
+            +Note: Amet sit quis. Nam est nostrum. Et quod dolorum.
+            +Click to see more.
+            +      
+            +    
+            +  
+          # ./spec/views/notifications/index.html.erb_spec.rb:49:in `block (5 levels) in <top (required)>'
+Failed examples:
+
+rspec ./spec/views/notifications/index.html.erb_spec.rb:40 # notifications/index when there is a deploy date when there are notifications has all notifications created after and including the deploy date above the patch note
+```
