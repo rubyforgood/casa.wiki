@@ -205,3 +205,41 @@ Failed examples:
 
 rspec ./spec/views/notifications/index.html.erb_spec.rb:40 # notifications/index when there is a deploy date when there are notifications has all notifications created after and including the deploy date above the patch note
 ```
+
+### Too many volunteer emails sent out  
+First Seen: Nov 26, 2024  
+Last Seen: Nov 26, 2024  
+```
+1) Volunteer.email_court_report_reminder sends one mailer
+     Failure/Error: VolunteerMailer.court_report_reminder(volunteer, report_due_date)
+
+       (VolunteerMailer (class)).court_report_reminder(#<Volunteer id: 1416, email: "email1679@example.com", created_at: "2024-11-27 02:01:10.818708000 +000...nt_email: false, token: "verysecuretoken", monthly_learning_hours_report: false, date_of_birth: nil>, 2024-12-04 00:00:00.000000000 +0000)
+           expected: 0 times with arguments: (#<Volunteer id: 1416, email: "email1675@example.com", created_at: "2024-11-27 02:01:10.799435000 +000...nt_email: false, token: "verysecuretoken", monthly_learning_hours_report: false, date_of_birth: nil>, anything)
+           received: 1 time with arguments: (#<Volunteer id: 1416, email: "email1679@example.com", created_at: "2024-11-27 02:01:10.818708000 +000...nt_email: false, token: "verysecuretoken", monthly_learning_hours_report: false, date_of_birth: nil>, 2024-12-04 00:00:00.000000000 +0000)
+     # ./app/models/volunteer.rb:76:in `block (2 levels) in send_court_report_reminder'
+     # ./app/models/volunteer.rb:72:in `block in send_court_report_reminder'
+     # ./app/models/volunteer.rb:71:in `send_court_report_reminder'
+     # ./spec/models/volunteer_spec.rb:42:in `block (3 levels) in <top (required)>'
+     # ./spec/rails_helper.rb:100:in `block (2 levels) in <top (required)>'
+     # ./spec/rails_helper.rb:82:in `block (3 levels) in <top (required)>'
+     # ./spec/rails_helper.rb:81:in `block (2 levels) in <top (required)>'
+
+  2) Volunteer.email_court_report_reminder should not send reminders about unassigned cases
+     Failure/Error: VolunteerMailer.court_report_reminder(volunteer, report_due_date)
+
+       (VolunteerMailer (class)).court_report_reminder(#<Volunteer id: 1420, email: "email1683@example.com", created_at: "2024-11-27 02:01:10.908[61](https://github.com/rubyforgood/casa/actions/runs/12042310517/job/33575741960#step:9:62)0000 +000...nt_email: false, token: "verysecuretoken", monthly_learning_hours_report: false, date_of_birth: nil>, 2024-12-04 00:00:00.000000000 +0000)
+           expected: 0 times with arguments: (#<Volunteer id: 1420, email: "email1687@example.com", created_at: "2024-11-27 02:01:10.932219000 +000...nt_email: false, token: "verysecuretoken", monthly_learning_hours_report: false, date_of_birth: nil>, anything)
+           received: 1 time with arguments: (#<Volunteer id: 1420, email: "email1683@example.com", created_at: "2024-11-27 02:01:10.908610000 +000...nt_email: false, token: "verysecuretoken", monthly_learning_hours_report: false, date_of_birth: nil>, 2024-12-04 00:00:00.000000000 +0000)
+     # ./app/models/volunteer.rb:76:in `block (2 levels) in send_court_report_reminder'
+     # ./app/models/volunteer.rb:72:in `block in send_court_report_reminder'
+     # ./app/models/volunteer.rb:71:in `send_court_report_reminder'
+     # ./spec/models/volunteer_spec.rb:47:in `block (3 levels) in <top (required)>'
+     # ./spec/rails_helper.rb:100:in `block (2 levels) in <top (required)>'
+     # ./spec/rails_helper.rb:82:in `block (3 levels) in <top (required)>'
+     # ./spec/rails_helper.rb:81:in `block (2 levels) in <top (required)>'
+
+Failed examples:
+
+rspec ./spec/models/volunteer_spec.rb:38 # Volunteer.email_court_report_reminder sends one mailer
+rspec ./spec/models/volunteer_spec.rb:45 # Volunteer.email_court_report_reminder should not send reminders about unassigned cases
+```
