@@ -1,6 +1,6 @@
-### Failed to find volunteer when filtering  
-First Seen: Nov 20, 2024
-Last Seen: Nov 20, 2024
+### Suspected Testing Tool Crash
+First Seen: Nov 20, 2024  
+Last Seen: Dec 17, 2024  
 ```
   1) casa_cases/index is filterable and linkable
      Failure/Error: raise ActionController::RoutingError, "No route matches [#{env['REQUEST_METHOD']}] #{env['PATH_INFO'].inspect}"
@@ -49,6 +49,58 @@ Last Seen: Nov 20, 2024
 Failed examples:
 
 rspec ./spec/system/casa_cases/index_spec.rb:8 # casa_cases/index is filterable and linkable
+```
+
+```
+1) placements/edit updates placement with valid form data
+     Failure/Error: raise ActionController::RoutingError, "No route matches [#{env['REQUEST_METHOD']}] #{env['PATH_INFO'].inspect}"
+
+     ActionController::RoutingError:
+       No route matches [GET] "/users/assets/images/favicon.svg"
+
+     [Screenshot Image]: /home/runner/work/casa/casa/tmp/screenshots/failures_r_spec_example_groups_placements_edit_updates_placement_with_valid_form_data_[60](https://github.com/rubyforgood/casa/actions/runs/12327703923/job/34410033510#step:9:61)9.png
+
+
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/actionpack-7.2.2.1/lib/action_dispatch/middleware/debug_exceptions.rb:35:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/actionpack-7.2.2.1/lib/action_dispatch/middleware/show_exceptions.rb:32:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/lograge-0.14.0/lib/lograge/rails_ext/rack/logger.rb:18:in `call_app'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/railties-7.2.2.1/lib/rails/rack/logger.rb:29:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/actionpack-7.2.2.1/lib/action_dispatch/middleware/remote_ip.rb:96:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/request_store-1.7.0/lib/request_store/middleware.rb:19:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/actionpack-7.2.2.1/lib/action_dispatch/middleware/request_id.rb:33:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/rack-3.1.8/lib/rack/method_override.rb:28:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/rack-3.1.8/lib/rack/runtime.rb:24:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/actionpack-7.2.2.1/lib/action_dispatch/middleware/executor.rb:16:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/actionpack-7.2.2.1/lib/action_dispatch/middleware/static.rb:27:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/rack-3.1.8/lib/rack/sendfile.rb:114:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/rack-cors-2.0.2/lib/rack/cors.rb:102:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/railties-7.2.2.1/lib/rails/engine.rb:535:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/rack-3.1.8/lib/rack/urlmap.rb:76:in `block in call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/rack-3.1.8/lib/rack/urlmap.rb:60:in `each'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/rack-3.1.8/lib/rack/urlmap.rb:60:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/rack-3.1.8/lib/rack/builder.rb:277:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/capybara-3.40.0/lib/capybara/server/animation_disabler.rb:25:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/capybara-3.40.0/lib/capybara/server/middleware.rb:60:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/puma-6.5.0/lib/puma/configuration.rb:279:in `call'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/puma-6.5.0/lib/puma/request.rb:99:in `block in handle_request'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/puma-6.5.0/lib/puma/thread_pool.rb:389:in `with_force_shutdown'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/puma-6.5.0/lib/puma/request.rb:98:in `handle_request'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/puma-6.5.0/lib/puma/server.rb:468:in `process_client'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/puma-6.5.0/lib/puma/server.rb:249:in `block in run'
+     # /home/runner/work/casa/casa/vendor/bundle/ruby/3.3.0/gems/puma-6.5.0/lib/puma/thread_pool.rb:1[66](https://github.com/rubyforgood/casa/actions/runs/12327703923/job/34410033510#step:9:67):in `block in spawn_thread'
+     # 
+     #   Showing full backtrace because every line was filtered out.
+     #   See docs for RSpec::Configuration#backtrace_exclusion_patterns and
+     #   RSpec::Configuration#backtrace_inclusion_patterns for more information.
+     # ------------------
+     # --- Caused by: ---
+     # Capybara::ElementNotFound:
+     #   Unable to find link "Edit"
+     #   ./spec/system/placements/edit_spec.rb:17:in `block (2 levels) in <top (required)>'
+
+Failed examples:
+
+rspec ./spec/system/placements/edit_spec.rb:20 # placements/edit updates placement with valid form data
 ```
   
 ### Failed to hide banner after dismissing it  
