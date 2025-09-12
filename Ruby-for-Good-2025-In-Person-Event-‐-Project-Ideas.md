@@ -17,7 +17,6 @@
 - Where: ENV/credentials + wherever the webhook is sent (likely an initializer/service).
 - Why: Open maintenance task. [GitHub Issue](https://github.com/rubyforgood/casa/issues/6437)
 - Done when: Test webhook posts successfully in non-prod with a dummy channel; config documented in README “Common issues”.
-
 **Add missing NOT NULL + indexes for common filters**
 - Where: `db/migrate/*`
 - How: Grep controllers for `where(...)`/`joins(...)`; add indexes for columns used in filters/sorts (e.g., foreign keys, status enums).
