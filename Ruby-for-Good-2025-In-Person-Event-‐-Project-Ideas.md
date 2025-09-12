@@ -53,7 +53,7 @@
 **Fix “Report a site issue” link target**
 
 - Where: search for “report a site issue” in views and partials.
-- Why: Needs to go to an email/form the org controls. [GitHub](https://github.com/rubyforgood/casa/issues/5751?utm_source=chatgpt.com)
+- Why: Needs to go to an email/form the org controls. [GitHub Issue](https://github.com/rubyforgood/casa/issues/5751?utm_source=chatgpt.com)
 - Done when: Link points to the new destination; capybara test asserts correct href.
   ```
   expect(page).to have_link("Report a site issue", href: expected_url)
