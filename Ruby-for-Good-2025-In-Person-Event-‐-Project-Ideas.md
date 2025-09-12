@@ -1,13 +1,5 @@
 ## Small Bites (good hackathon starters)
 
-**Add “Active Volunteers (logged ≥1 contact)” to /health**
-- Where: `app/controllers/health_controller.rb`, `app/views/health/*`
-- Why: Explicit request to show this count. [GitHub](https://github.com/rubyforgood/casa/issues/6174?utm_source=chatgpt.com)
-- Done when: Page shows a single unique-volunteer count derived from CaseContacts in the last MAU window, with a request spec.
-	```
-	expect(page).to have_content("Active volunteers:")
-	```
-
 **Fix “Report a site issue” link target**
 
 - Where: search for “report a site issue” in views and partials.
