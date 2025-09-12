@@ -24,7 +24,8 @@
 - Note: Repo is Rails 7; standards + tooling are present. Keep style consistent. **NO GITHUB ISSUE FOUND**
 
 **Convert one jQuery interaction to Stimulus**
-- Where: pick a page still using inline jQuery; rewrite as a Stimulus controller per README refactor note. [GitHub](https://github.com/rubyforgood/casa)
+- Where: pick a page still using inline jQuery; rewrite as a Stimulus controller per README refactor note. **NO GITHUB ISSUE FOUND**
+
 - Done when: no inline JS; behavior lives in `app/javascript/controllers/*_controller.js`, tested with a system spec.
     ```
     // app/javascript/controllers/toggle_controller.js
@@ -36,18 +37,20 @@
 - Where: `swagger/v1/*`, GitHub Action.
 - How: Use `swagger-cli validate` or `openapi-generator-cli validate`.
 - Done when: CI fails on invalid schema; add a README line “Validating API schema”.
-- Context: Swagger dir exists. [GitHub](https://github.com/rubyforgood/casa)
+- Context: Swagger dir exists. **NO GITHUB ISSUE FOUND**
 
 **Document and add a Docker healthcheck**
 - Where: `Dockerfile` and/or `docker-compose.yml`
 - How: Add `HEALTHCHECK CMD curl -f` `[http://localhost:3000/health](http://localhost:3000/health)` `|| exit 1`
 - Done when: `docker ps` shows healthy; compose respects it.
-- Context: Docker files exist. [GitHub](https://github.com/rubyforgood/casa)
+- Context: Docker files exist. **NO GITHUB ISSUE FOUND**
+
 
 **Lock in linter autofix commands in contributing guide snippet**
 - Where: `README.md` “Developing! ![:sparkles:](https://a.slack-edge.com/production-standard-emoji-assets/14.0/apple-medium/2728.png)![:sparkles:](https://a.slack-edge.com/production-standard-emoji-assets/14.0/apple-medium/2728.png)”
 - Why: Make the 3 lint commands copy-pasteable in one task runner (e.g., `bin/lint:fix`).
-- Done when: `bin/lint:fix` runs `standardrb --fix`, `erblint --autocorrect`, `npm run lint:fix`; docs updated. [GitHub](https://github.com/rubyforgood/casa)
+- Done when: `bin/lint:fix` runs `standardrb --fix`, `erblint --autocorrect`, `npm run lint:fix`; docs updated. **NO GITHUB ISSUE FOUND**
+
 
 **Fix “Report a site issue” link target**
 
