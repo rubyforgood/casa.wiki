@@ -22,7 +22,7 @@
 - Where: `db/migrate/*`
 - How: Grep controllers for `where(...)`/`joins(...)`; add indexes for columns used in filters/sorts (e.g., foreign keys, status enums).
 - Done when: migration adds `null: false` where appropriate and b-tree indexes for query hot paths; explain rationale in migration comment.
-- Note: Repo is Rails 7; standards + tooling are present. Keep style consistent. [GitHub](https://github.com/rubyforgood/casa)
+- Note: Repo is Rails 7; standards + tooling are present. Keep style consistent. **No GitHub Link**
 
 **Convert one jQuery interaction to Stimulus**
 - Where: pick a page still using inline jQuery; rewrite as a Stimulus controller per README refactor note. [GitHub](https://github.com/rubyforgood/casa)
