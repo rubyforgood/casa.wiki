@@ -1,14 +1,5 @@
 ## Small Bites (good hackathon starters)
 
-**Fix “Report a site issue” link target**
-
-- Where: search for “report a site issue” in views and partials.
-- Why: Needs to go to an email/form the org controls. [GitHub](https://github.com/rubyforgood/casa/issues/5751?utm_source=chatgpt.com)
-- Done when: Link points to the new destination; capybara test asserts correct href.
-  ```
-  expect(page).to have_link("Report a site issue", href: expected_url)
-  ```
-
 **Unflake one (1) system spec by asserting DB change after submit**
 - Where: pick any “System Test Overhaul” issue and tackle that file (e.g. `spec/system/..._spec.rb`). [GitHub+1](https://github.com/rubyforgood/casa/issues/6322?utm_source=chatgpt.com)
 - Pattern:
@@ -58,6 +49,16 @@
 - Where: `README.md` “Developing! ![:sparkles:](https://a.slack-edge.com/production-standard-emoji-assets/14.0/apple-medium/2728.png)![:sparkles:](https://a.slack-edge.com/production-standard-emoji-assets/14.0/apple-medium/2728.png)”
 - Why: Make the 3 lint commands copy-pasteable in one task runner (e.g., `bin/lint:fix`).
 - Done when: `bin/lint:fix` runs `standardrb --fix`, `erblint --autocorrect`, `npm run lint:fix`; docs updated. [GitHub](https://github.com/rubyforgood/casa)
+
+**Fix “Report a site issue” link target**
+
+- Where: search for “report a site issue” in views and partials.
+- Why: Needs to go to an email/form the org controls. [GitHub](https://github.com/rubyforgood/casa/issues/5751?utm_source=chatgpt.com)
+- Done when: Link points to the new destination; capybara test asserts correct href.
+  ```
+  expect(page).to have_link("Report a site issue", href: expected_url)
+  ```
+
 
 ## Medium projects (pair up)
 
