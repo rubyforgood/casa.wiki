@@ -10,7 +10,7 @@
 
 **Make Admin Dashboard minimally responsive**
 - Where: the admin dashboard view + CSS utilities.
-- Why: There’s an open issue calling this out. #6454
+- Why: There’s an open issue calling this out. [GitHub Issue](https://github.com/rubyforgood/casa/issues/6454)
 - Done when: On a ~375px viewport, cards stack, tables scroll, no horizontal overflow; add a view spec/screenshot note.
 
 **Wire the Scout Discord webhook (config only)**
