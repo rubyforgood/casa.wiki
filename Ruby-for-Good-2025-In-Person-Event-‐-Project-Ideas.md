@@ -79,7 +79,7 @@
 - Where: `lib/tasks/after_party/*`
 - How: Ensure each task checks for prior completion, wraps in transaction, logs result, and short-circuits safely.
 - Done when: running `bin/update` repeatedly is safe; add a test that re-runs tasks without side effects.
-- Context: AfterParty is in use. [NO GitHub ISSUE]
+- Context: AfterParty is in use. **NO GITHUB ISSUE FOUND**
 
 **Policy spec coverage pass for Pundit policies**
 - Where: `app/policies/*`, `spec/policies/*`
@@ -90,7 +90,7 @@
 **OpenAPI → request spec sync**
 - Where: choose 2–3 endpoints; write request specs that assert response schema using the swagger file.
 - Done when: CI validates example responses match schema (e.g., `json-schema` gem), preventing drift.
-- Context: `swagger/v1` present. [NO GitHub ISSUE]
+- Context: `swagger/v1` present. **NO GITHUB ISSUE FOUND**
 
 ## Bigger bets (lead a small crew)
 
@@ -111,6 +111,4 @@
 
 **Container/dev-env parity**
 - Scope: Add `HEALTHCHECK`, slim the image (multi-stage), ensure `docker-compose` supports first-time contributors (seed, a fake mailer, storage).
-- Output: `docker-compose up` leads to a working app + seeded admin in ≤1 command; README updated. [GitHub](https://github.com/rubyforgood/casa)
-
-**NO GITHUB ISSUE FOUND**
+- Output: `docker-compose up` leads to a working app + seeded admin in ≤1 command; README updated. **NO GITHUB ISSUE FOUND**
