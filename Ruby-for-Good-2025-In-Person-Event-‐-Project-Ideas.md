@@ -73,34 +73,33 @@
 - Where: Core layouts + a couple high-traffic admin pages.
 - How: Use CSS utilities to eliminate horizontal scroll, ensure tap targets ≥44px, consistent font scale.
 - Done when: Lighthouse “Best Practices/Accessibility” improves on mobile; notes in PR.
-- Trigger: “Mobile View for Admin Dashboard” indicates this need. [NO GitHub FOUND]
+- Trigger: “Mobile View for Admin Dashboard” indicates this need. **NO GITHUB ISSUE FOUND**
 
 **AfterParty tasks: idempotency + guardrails**
 - Where: `lib/tasks/after_party/*`
 - How: Ensure each task checks for prior completion, wraps in transaction, logs result, and short-circuits safely.
 - Done when: running `bin/update` repeatedly is safe; add a test that re-runs tasks without side effects.
-- Context: AfterParty is in use. [GitHub](https://github.com/rubyforgood/casa)
+- Context: AfterParty is in use. [NO GitHub ISSUE]
 
 **Policy spec coverage pass for Pundit policies**
 - Where: `app/policies/*`, `spec/policies/*`
 - How: Ensure each role’s allow/deny matrix is covered; add shared examples to standardize.
 - Done when: 100% branch coverage for policies; one shared example reused everywhere.
-- Context: Pundit is part of stack. [GitHub](https://github.com/rubyforgood/casa)
+- Context: Pundit is part of stack. **NO GITHUB ISSUE FOUND**
 
 **OpenAPI → request spec sync**
 - Where: choose 2–3 endpoints; write request specs that assert response schema using the swagger file.
 - Done when: CI validates example responses match schema (e.g., `json-schema` gem), preventing drift.
-- Context: `swagger/v1` present. [GitHub](https://github.com/rubyforgood/casa)
+- Context: `swagger/v1` present. [NO GitHub ISSUE]
 
 ## Bigger bets (lead a small crew)
 
 **System spec stabilization strike team**
 - Scope: Triage the “System Test Overhaul” set and create a repeatable pattern: (1) assert navigation, (2) assert DB change, (3) de-flake waits.
-- Output: A documented recipe + refactor 5–8 files. Issues exist for many specific specs. [GitHub](https://github.com/rubyforgood/casa/issues)
-
+- Output: A documented recipe + refactor 5–8 files. Issues exist for many specific specs. [NO GitHub ISSUE]
 **Stimulus migration sprint**
 - Scope: Inventory all jQuery usages; migrate a cluster (e.g., table filters + modals) to Stimulus with targets/actions.
-- Output: A mini styleguide for controllers; 3–4 pages migrated; remove dead jQuery. The refactor is already signposted. [GitHub](https://github.com/rubyforgood/casa)
+- Output: A mini styleguide for controllers; 3–4 pages migrated; remove dead jQuery. The refactor is already signposted. **NO GITHUB ISSUE FOUND**
 
 **Performance pass: N+1 and indexing**
 - Scope: Add Bullet (if not already) in dev/test, run high-traffic pages, kill N+1s with `includes`, add composite indexes for the worst offenders.
@@ -108,10 +107,10 @@
 
 **API contract tests + schema docs pipeline**
 - Scope: CI job that (a) validates `swagger/v1`, (b) fails on breaking changes unless a `BREAKING_CHANGE.md` is updated, (c) publishes HTML docs artifact.
-- Output: New GitHub Action workflow; link added to README. [GitHub](https://github.com/rubyforgood/casa)
+- Output: New GitHub Action workflow; link added to README. **NO GITHUB ISSUE FOUND**
 
 **Container/dev-env parity**
 - Scope: Add `HEALTHCHECK`, slim the image (multi-stage), ensure `docker-compose` supports first-time contributors (seed, a fake mailer, storage).
 - Output: `docker-compose up` leads to a working app + seeded admin in ≤1 command; README updated. [GitHub](https://github.com/rubyforgood/casa)
 
-![GitHub](https://a.slack-edge.com/80588/img/unfurl_icons/github.png)
+**NO GITHUB ISSUE FOUND**
