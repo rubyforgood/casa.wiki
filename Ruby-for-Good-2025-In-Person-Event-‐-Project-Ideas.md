@@ -73,7 +73,7 @@
 - Where: Core layouts + a couple high-traffic admin pages.
 - How: Use CSS utilities to eliminate horizontal scroll, ensure tap targets ≥44px, consistent font scale.
 - Done when: Lighthouse “Best Practices/Accessibility” improves on mobile; notes in PR.
-- Trigger: “Mobile View for Admin Dashboard” indicates this need. [GitHub](https://github.com/rubyforgood/casa/issues)
+- Trigger: “Mobile View for Admin Dashboard” indicates this need. [NO GitHub FOUND]
 
 **AfterParty tasks: idempotency + guardrails**
 - Where: `lib/tasks/after_party/*`
