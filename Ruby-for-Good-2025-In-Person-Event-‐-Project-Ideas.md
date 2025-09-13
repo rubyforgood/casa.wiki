@@ -66,7 +66,7 @@
 
 **Case Contact table UX revamp (scoped sub-component)**
 - Where: Implement a new table with accessible sorting, sticky header, and server-side pagination.
-- Why: There’s an open “New Case Contact Table” effort; carve out a self-contained piece (e.g., sort + sticky header). [GitHub](https://github.com/rubyforgood/casa/issues/6462)
+- Why: There’s an open “New Case Contact Table” effort; carve out a self-contained piece (e.g., sort + sticky header). [GitHub Issue](https://github.com/rubyforgood/casa/issues/6462)
 - Done when: Keyboard-navigable header sorts; aria-sort updates; feature spec covers sort order.
 
 **Admin mobile layout audit (site-wide)**
