@@ -6,4 +6,5 @@ These ought to be added to the model files as comments one day.
  - They have been observed to range between 2-4 cases.
 
 ### Banners  
- - Only one active at a time
+ - Only one active at a time  
+ - Associated with admin who created the banner  
