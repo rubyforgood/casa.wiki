@@ -1,31 +1,29 @@
-Feature Flags with Flipper
+# Feature Flags with Flipper
 
 We use the [Flipper](https://github.com/jnunemaker/flipper)￼ gem to manage feature flags. Flipper lets us:
-	•	Turn features on/off without deploying
-	•	Gradually roll out changes
-	•	Target specific users or organizations
+* Turn features on/off without deploying
+* Gradually roll out changes
+* Target specific users or organizations
 
 This page covers:
-	1.	How to access the Flipper UI
-	2.	How to create a flag
-	3.	How to use a flag in code
-	4.	How to target a subset of users or orgs
+1. How to access the Flipper UI
+2. How to create a flag
+3. How to use a flag in code
+4. How to target a subset of users or orgs
 
-⸻
+---
 
-1. Accessing the Flipper UI
+## 1. Accessing the Flipper UI
 
-1.1 URL
+### 1.1 URL
 
-The Flipper UI is mounted in our Rails routes. By default, it’s available at:
+The Flipper UI is mounted in our Rails routes. By default, it’s available at: `/flipper`
 
-/flipper
+Example: `https://<your-app-domain>/flipper`
 
-Example:
-https://<your-app-domain>/flipper
+If that path doesn’t load, check `config/routes.rb` for the mount:
 
-If that path doesn’t load, check config/routes.rb for the mount:
-
+```ruby
 # config/routes.rb
 require "flipper/ui"
 
@@ -33,8 +31,9 @@ Rails.application.routes.draw do
   # ...
   mount Flipper::UI.app(Flipper) => "/flipper"
 end
+```
 
-1.2 Authentication / Access control
+### 1.2 Authentication / Access control
 
 Typically, the Flipper UI should only be accessible to admins or in non-production environments.
 
