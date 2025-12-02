@@ -68,7 +68,7 @@ end
 You can create flags either through the UI or in code. The UI is preferred for most use cases.
 
 ### 2.1 Creating a flag via the UI
-1. Go to /flipper
+1. Go to `/flipper`
 2. On the main page, look for a field labeled “Add Feature” or similar.
 3. Enter a feature key (lowercase, snake_case is typical), e.g.:
     * `new_dashboard`
@@ -95,7 +95,7 @@ This is enough to make Flipper aware of the feature; you still control who gets 
 Once a flag exists, you can check it anywhere in your Rails app.
 
 Assumptions:
-* User (or another model) responds to `flipper_id` (often implemented as id or "User:#{id}").
+* User (or another model) responds to `flipper_id` (often implemented as `id` or `"User:#{id}"`).
 * You have access to `current_user` (or an equivalent).
 
 ### 3.1 Controllers
@@ -151,18 +151,18 @@ end
 Flipper has several “gates” to control who sees a feature:
 * Boolean: on/off for everyone
 * Actors: specific users/orgs
-* Groups: logical groups like :admins
+* Groups: logical groups like `:admins`
 * Percentage of actors: random rollout to a percentage of users
 * Percentage of time: random rollout based on request time (less common for us)
 
 We primarily use:
 * Specific users/orgs
-* Groups (e.g., admins)
+* Groups (e.g., `admins`)
 * Percentage of actors (gradual rollout)
 
 ### 4.1 Making models “Flipper actors”
 
-By default, Flipper looks for #flipper_id on any object you pass as the second argument.
+By default, Flipper looks for `#flipper_id` on any object you pass as the second argument.
 
 Example implementation on User:
 
@@ -184,15 +184,15 @@ class Organization < ApplicationRecord
 end
 ```
 
-Important: Use a namespaced `flipper_id` ("User;#{id}", "Org;#{id}") to avoid collisions.
+**Important:** Use a namespaced `flipper_id` (`"User;#{id}"`, `"Org;#{id}"`) to avoid collisions.
 
 ### 4.2 Enabling a flag for specific users
 
 Via UI
-1. Go to /flipper
-2. Click the feature (e.g. new_dashboard)
-3. In the Actors section, add a user by their flipper_id
-    * e.g. User;123
+1. Go to `/flipper`
+2. Click the feature (e.g. `new_dashboard`)
+3. In the Actors section, add a user by their `flipper_id`
+    * e.g. `User;123`
 4. Save.
 
 Only those users will see the feature, assuming the “boolean” gate is off.
@@ -221,7 +221,7 @@ end
 ```
 
 In the UI:
-* Under Actors, add Organization;ID for the org’s flipper_id.
+* Under Actors, add `Organization;ID` for the org’s `flipper_id`.
 
 This lets you roll out a feature org-by-org.
 
@@ -258,11 +258,11 @@ You can define multiple groups, such as `:internal`, `:beta_testers`, etc., as l
 ### 4.5 Percentage rollout (subset of users)
 
 To softly roll out to a percentage of users:
-1. Go to /flipper
+1. Go to `/flipper`
 2. Click the feature
 3. Under Percentage of actors, set a percentage (e.g. 10%)
 
-Now approximately 10% of actors (based on flipper_id hashing) will have the feature enabled.
+Now approximately 10% of actors (based on `flipper_id` hashing) will have the feature enabled.
 
 Usage in code stays the same:
 
