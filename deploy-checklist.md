@@ -2,7 +2,7 @@ Note: if you click the deploy button, you have responsibility for making sure th
 
 1. If possible, work with a pair!
 1. Reply to the "deploy now" slack reminder to record deploy details
-1. **DATABASE BACKUP:** Take a [prod](https://data.heroku.com/datastores/ac706322-f54a-49f4-a077-ac528cd504b0#durability) heroku database backup  (Durability Tab)
+1. **DATABASE BACKUP:** Take a [prod](https://dashboard.heroku.com/apps/casa-production/datastores/ac706322-f54a-49f4-a077-ac528cd504b0/durability) heroku database backup  (Durability Tab)
     - [If you ever need to restore from backup, click here](https://devcenter.heroku.com/articles/heroku-postgres-backups#restoring-backups)
 1. ~~Look at heroku and make sure the latest qa is in staging https://dashboard.heroku.com/pipelines/ba68b367-e58a-400a-af77-5d993367c2b9~~
 1. Create a new release [here](https://github.com/rubyforgood/casa/releases)
