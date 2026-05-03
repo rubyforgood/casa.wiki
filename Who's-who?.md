@@ -7,9 +7,9 @@
 This was current as of 30 April 2021
 
 **Current tech leads:**
-* https://github.com/compwron
-* https://github.com/littleforest
 * https://github.com/FireLemons
+* https://github.com/elasticspoon
+* https://github.com/compwron
 
 **Current PMs**
 * https://github.com/bcastillo32
@@ -18,6 +18,7 @@ This was current as of 30 April 2021
 * https://github.com/seanmarcia
 
 **Emeritus:**
+* https://github.com/littleforest
 * https://github.com/Zrrrpy - PM 💖💪✨
 * https://github.com/CovenantHuman - PM 💖💪✨
 * https://github.com/abachman
