@@ -1,3 +1,5 @@
+> _Last reviewed: 2025-12-02_
+
 # Feature Flags with Flipper
 
 We use the [Flipper](https://github.com/jnunemaker/flipper)￼ gem to manage feature flags. Flipper lets us:

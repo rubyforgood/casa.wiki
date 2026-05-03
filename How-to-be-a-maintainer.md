@@ -1,3 +1,5 @@
+> _Last reviewed: 2022-12-02_
+
 Theory of maintainership:
 
 **Someone** always has the keys to the kingdom. Sometimes it is us. Being a maintainer is a position of trust and requires good judgement *moreso even than skill*
@@ -14,7 +16,7 @@ Theory of maintainership:
 1. - github admin permissions
 1. - slack #casa-team-leads channel invite
 1. - get an official rubyforgood.org email
-1. - 1password access for bugsnag and (what's the thing that's not named sentry that detects n+1 slowness... it's orange...)
+1. - 1password access for bugsnag and Scout APM (the orange dashboard that flags n+1 slowness)
 
 **Tasks that maintainers split up among themselves:**
 

@@ -1,3 +1,5 @@
+> _Last reviewed: 2026-02-10_
+
 If you see this error on your casa fork, simply disable the workflow.
 
 In the current github UI, it looks like this to disable it.

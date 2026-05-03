@@ -11,7 +11,7 @@ The actual CASA application lives in a separate repo: `github.com/rubyforgood/ca
 ## Wiki page conventions
 
 - **Filename = wiki slug.** `Helpful-Commands.md` becomes the page `Helpful Commands`. Hyphens render as spaces. Don't rename files casually — it breaks every inbound link from other pages and from the application repo.
-- **Special characters in filenames.** Some files use URL-encoded characters (`Who's-who%3F.md` for `Who's who?`, `Metrics-%5Bprod%5D.md` for `Metrics [prod]`) and some use the Unicode hyphen `‐` (U+2010, not ASCII `-`) — e.g. `Postmortem-‐-prod-outage-April-May-2024.md`. Preserve these exactly when editing or linking.
+- **Special characters in filenames.** A couple of files have URL-unsafe characters in their slug — `Who's-who?.md` is linked from other pages as `Who's-who%3F`, and `Metrics-[prod].md` as `Metrics-%5Bprod%5D`. Preserve those encodings when linking. (Earlier versions of this wiki also used the Unicode hyphen `‐` (U+2010) in some filenames; those have been renamed to ASCII `-`.)
 - **Internal links** use either the bare wiki slug (`[Components](Components)`) or the full URL (`https://github.com/rubyforgood/casa/wiki/Components`). Both forms appear; match the surrounding style of the page you're editing.
 - **`Home.md` is the wiki landing page** and the index from which most other pages are reached. When adding a new page, add a link from `Home.md` (or another appropriate hub page) so it's discoverable.
 - **doctoc TOCs.** Many pages start with a doctoc-generated table of contents wrapped in `<!-- START doctoc ... -->` / `<!-- END doctoc ... -->` markers. If you change a page's headings, regenerate that block (`doctoc <file>`) rather than hand-editing it.

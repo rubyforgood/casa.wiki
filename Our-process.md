@@ -1,3 +1,5 @@
+> _Last reviewed: 2022-06-12_
+
 The details of our project management process will be irrelevant for pull request creation. Feel free to skip this article.  
 
 After an issue is taken following the procedure in [CONTRIBUTING.md](https://github.com/rubyforgood/casa/blob/main/doc/CONTRIBUTING.md), and a pull request is made, project leads will start looking at the pull request.

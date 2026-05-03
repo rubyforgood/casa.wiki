@@ -1,3 +1,7 @@
+> _Last reviewed: 2024-12-17_
+
+Related: [Auto-Quarantined Tests](Auto-Quarantined-Tests) — how the Quarantine gem decides when a flake gets auto-quarantined vs fails the suite.
+
 ### Suspected Testing Tool Crash
 First Seen: Nov 20, 2024  
 Last Seen: Dec 17, 2024  

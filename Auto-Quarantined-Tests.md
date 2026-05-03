@@ -1,3 +1,7 @@
+> _Last reviewed: 2024-04-23_
+
+Related: [Flaky tests](Flaky-tests) — running log of currently-quarantined tests.
+
 # How it works
 
 We're making use of the [Quarantine](https://github.com/flexport/quarantine) gem. When a test fails, Quarantine will initiate [Rspec::Retry](https://github.com/NoRedInk/rspec-retry) to give it another 3 chances to pass. 

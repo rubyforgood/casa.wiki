@@ -1,3 +1,5 @@
+> _Last reviewed: 2022-09-20_
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
@@ -50,7 +52,7 @@ If you represent a CASA organization which wants to use this, please contact us!
 See https://github.com/rubyforgood/casa/wiki for deploy & SRE notes
 
 ### Deployment
-[Follow this Deployment Checklist](./DEPLOY_CHECKLIST.md)
+[Follow this Deployment Checklist](deploy-checklist)
 
 ### Error tracking
 
