@@ -23,7 +23,7 @@ https://casa-qa.herokuapp.com/rails/mailers
 
 just in case we have to do this again
 
-```
+```ruby
 ActiveSupport::Notifications.unsubscribe "process.action_mailer"
 
 user = User.find_by(email: "emailllll")
