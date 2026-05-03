@@ -1,3 +1,24 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [How it works](#how-it-works)
+- [Settings](#settings)
+- [Setup](#setup)
+  - [Google Cloud](#google-cloud)
+    - [Enable APIs for a New Project](#enable-apis-for-a-new-project)
+    - [Add a Service Account](#add-a-service-account)
+  - [Google Drive](#google-drive)
+    - [Docker Workflow](#docker-workflow)
+    - [RSpec Workflow](#rspec-workflow)
+  - [Repository](#repository)
+    - [Encrypt the Service Account File](#encrypt-the-service-account-file)
+  - [Github](#github)
+    - [Store the passphrase](#store-the-passphrase)
+- [Test](#test)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > _Last reviewed: 2024-04-23_
 
 Related: [Flaky tests](Flaky-tests) — running log of currently-quarantined tests.

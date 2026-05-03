@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Reduce RSpec run time](#reduce-rspec-run-time)
+- [Squashing Commits](#squashing-commits)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > _Last reviewed: 2022-10-28_
 
 It's usually faster to run tests locally but sometimes you might want to let github actions run your test.

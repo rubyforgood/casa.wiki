@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Suspected Testing Tool Crash](#suspected-testing-tool-crash)
+- [Failed to hide banner after dismissing it](#failed-to-hide-banner-after-dismissing-it)
+- [Failed to find notifications above the patch notes](#failed-to-find-notifications-above-the-patch-notes)
+- [Too many volunteer emails sent out](#too-many-volunteer-emails-sent-out)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > _Last reviewed: 2024-12-17_
 
 Related: [Auto-Quarantined Tests](Auto-Quarantined-Tests) — how the Quarantine gem decides when a flake gets auto-quarantined vs fails the suite.

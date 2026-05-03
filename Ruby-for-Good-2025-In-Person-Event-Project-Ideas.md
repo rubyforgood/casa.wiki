@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Small Bites (good hackathon starters)](#small-bites-good-hackathon-starters)
+- [Medium projects (pair up)](#medium-projects-pair-up)
+- [Bigger bets (lead a small crew)](#bigger-bets-lead-a-small-crew)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > _Last reviewed: 2025-09-13_
 
 ## Small Bites (good hackathon starters)

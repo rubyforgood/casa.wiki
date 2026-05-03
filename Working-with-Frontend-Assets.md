@@ -1,3 +1,7 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > _Last reviewed: 2023-06-14_
 
 In this project, all of the javascript is bundled together and loaded on every page with only a few exceptions. There are 2 bundles one for the main application and one for all casa admin pages. This is so the client can use a cached version every page load after the first one. The same is done with css.

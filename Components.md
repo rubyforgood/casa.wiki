@@ -1,3 +1,20 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Notifier](#notifier)
+  - [Notifier Methods](#notifier-methods)
+- [Notification](#notification)
+  - [Notification Methods](#notification-methods)
+- [Local Time](#local-time)
+  - [Parameters](#parameters)
+- [Form Validation Components](#form-validation-components)
+  - [Ranged Date Picker](#ranged-date-picker)
+    - [HTML parameters](#html-parameters)
+    - [Example Usage](#example-usage)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > _Last reviewed: 2023-11-16_
 
 Web Components is a suite of different technologies allowing you to create reusable custom elements — with their functionality encapsulated away from the rest of your code — and utilize them in your web apps.

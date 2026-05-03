@@ -26,9 +26,7 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
 # Code Documentation
 ### Database
  - [Database Diagram](Database-diagram)
- - [Types of Data](Types-of-data)
  - [Types of Users](Types-of-users)
- - [Afterparty vs Seed Data](after_party-vs-seed-data)
  - [Data Setup](Data-Setup)
  - [Model Descriptions](Model-Descriptions)
 
@@ -49,7 +47,6 @@ Welcome! Information about stuff should end up here. Buyer beware, there's no wa
  - [Creating a testing environment for github actions bots](Github-Actions)
  - [Getting Github Actions CI to Run Your Rspec Tests](Getting-Github-Actions-CI-to-Run-Your-Rspec-Tests)
  - [Nodejs update checklist](Nodejs-update-checklist)
- - [Keeping Branches/Forks Updated with the "main" Branch](Keeping-Branch-Forks-Updated-with-the-%22main%22-Branch)
 
 # Troubleshooting
  - [Issue auto-unassign workflow failure](Issue-auto-unassign-workflow-failure)

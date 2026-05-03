@@ -4,6 +4,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+  - [HOW we send emails](#how-we-send-emails)
   - [Emails we send:](#emails-we-send)
 - [How to send impromptu emails](#how-to-send-impromptu-emails)
 

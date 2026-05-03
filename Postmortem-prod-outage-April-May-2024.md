@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+  - [Causes](#causes)
+  - [Temp Fix](#temp-fix)
+  - [Future Refactoring](#future-refactoring)
+- [Related PRS:](#related-prs)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > _Last reviewed: 2024-05-05_
 
 Had an issue on prod for a week where users could not create case contacts.

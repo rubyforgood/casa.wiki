@@ -1,3 +1,7 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > _Last reviewed: 2023-06-20_
 
 https://www.campaignmonitor.com/css/ keeps track of CSS feature support for email. You can see on the site basic features such as `<style>` tags don't have the same cross platform support as regular CSS.  

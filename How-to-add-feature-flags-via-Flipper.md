@@ -1,3 +1,28 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Feature Flags with Flipper](#feature-flags-with-flipper)
+  - [1. Accessing the Flipper UI](#1-accessing-the-flipper-ui)
+    - [1.1 URL](#11-url)
+    - [1.2 Authentication / Access control](#12-authentication--access-control)
+  - [2. Creating a Feature Flag](#2-creating-a-feature-flag)
+    - [2.1 Creating a flag via the UI](#21-creating-a-flag-via-the-ui)
+    - [2.2 Creating a flag in code (optional)](#22-creating-a-flag-in-code-optional)
+  - [3. Using a Feature Flag in Code](#3-using-a-feature-flag-in-code)
+    - [3.1 Controllers](#31-controllers)
+    - [3.2 Views](#32-views)
+    - [3.3 Background jobs / services](#33-background-jobs--services)
+  - [4. Targeting a Subset of Users or Orgs](#4-targeting-a-subset-of-users-or-orgs)
+    - [4.1 Making models “Flipper actors”](#41-making-models-flipper-actors)
+    - [4.2 Enabling a flag for specific users](#42-enabling-a-flag-for-specific-users)
+    - [4.3 Enabling a flag for specific organizations](#43-enabling-a-flag-for-specific-organizations)
+    - [4.4 Using groups (e.g., admins, internal, beta testers)](#44-using-groups-eg-admins-internal-beta-testers)
+    - [4.5 Percentage rollout (subset of users)](#45-percentage-rollout-subset-of-users)
+- [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > _Last reviewed: 2025-12-02_
 
 # Feature Flags with Flipper
