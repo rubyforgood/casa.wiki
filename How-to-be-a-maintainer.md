@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-> _Last reviewed: 2022-12-02_
+> _Last reviewed: 2026-05-02_
 
 Theory of maintainership:
 
@@ -16,7 +16,7 @@ Theory of maintainership:
 **Steps to be made a maintainer:**
 1. A current maintainer pings Sean & team in private slack channel #casa-team-leads stating that they plan to make the new person into a maintainer
 1. A current maintainer sets you up with permissions:
-1. - deploy permissions (heroku for now, cloud66 soon)
+1. - deploy permissions (heroku for now, something else someday maybe)
 1. - github admin permissions
 1. - slack #casa-team-leads channel invite
 1. - get an official rubyforgood.org email
@@ -31,7 +31,7 @@ Theory of maintainership:
 1. Talk to stakeholders at the weekly meeting
 1. Make github issues of stakeholder asks
 
-Who are the current maintainers? https://github.com/rubyforgood/casa/wiki/Who's-who%3F
+[Who are the current maintainers?](https://github.com/rubyforgood/casa/wiki/Who's-who%3F)
 
 Right now, people who sign up to be "team leads" for Ruby for Good conference are automatically accepted as "maintainers"
 
