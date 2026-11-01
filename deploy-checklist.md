@@ -23,6 +23,7 @@ Note: if you click the deploy button, you have responsibility for making sure th
 1. Check in on [metrics](https://github.com/rubyforgood/casa/wiki/Metrics-%5Bprod%5D), [email metrics](https://app-smtp.sendinblue.com/statistics) and [bugsnag](https://app.bugsnag.com/ruby-for-good/casa/errors), [scout metrics](https://scoutapm.com/apps/347782?time=d:7-day) [feature flags](https://casavolunteertracking.org/flipper/features)
 1. Log into [prod](https://casavolunteertracking.org/all_casa_admins/sign_in) as an all casa admin and update the patch notes  
 1. Log out  
+1. Check that scheduled jobs are present and have run in the last day https://dashboard.heroku.com/apps/casa-production/scheduler
 1. Click [the "promote" button](https://dashboard.heroku.com/pipelines/ba68b367-e58a-400a-af77-5d993367c2b9)
 1. Log into [prod](https://casavolunteertracking.org/) as a casa admin and double check the patch notes in the inbox  
 1. ~~Manually verify in prod - see the logs at [papertrail](https://my.papertrailapp.com/systems/casa-production/events) (login to heroku to auto-login)~~
