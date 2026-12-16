@@ -2,8 +2,6 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-> _Last reviewed: 2026-01-20_
-
 Note: if you click the deploy button, you have responsibility for making sure that any problems that arise are fixed!!
 
 1. If possible, work with a pair!
